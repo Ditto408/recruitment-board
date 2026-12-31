@@ -2,6 +2,7 @@
 const $=id=>document.getElementById(id), DAY=86400000;
 const statuses={open:'报名中',button:'官网可投',soon:'即将报名',verify:'待核实',closed:'已截止',saved:'我的收藏'};
 const types=['公务员与选调','明确事业编','事业单位待核','编外与备案制','国央企','其他企业'];
+const typeCodes=['civil','staff','pending','contract','state','company'];
 const regions=['山东','江苏','浙江','上海','河北','河南','安徽'];
 const titles={board:'近期报名',audit:'公招核验记录',sources:'官方招聘入口'};
 const esc=x=>String(x??'').replace(/[<>&"']/g,c=>({'<':'&lt;','>':'&gt;','&':'&amp;','"':'&quot;',"'":'&#39;'}[c]));
@@ -79,7 +80,24 @@ function article(j){
  const [head,tail,cls]=timing(j);
  return '<article class="job"><div><h3><button data-job="'+esc(j.id)+'">'+esc(j.title)+'</button>'+(j.code?'<small>'+esc(j.code)+'</small>':'')+badge(j)+'</h3><p class="org">'+esc(j.org)+'</p><div class="meta">'+[j.city,j.field,j.degree,j.people?'计划 '+j.people+' 人':'人数未列'].map(t=>'<span>'+esc(t)+'</span>').join('')+'</div></div><div class="when"><b class="'+cls+'">'+esc(head)+'</b>'+esc(tail)+'</div><div class="limit">'+esc(j.major)+'</div><div class="actions">'+mark(j)+'<button data-job="'+esc(j.id)+'" class="primary">要求与报名</button></div></article>';
 }
+function readRoute(){
+ const [section,code]=location.hash.slice(1).split('/');
+ if(!section)return;
+ if($('details').open)$('details').close();
+ reset();offset=0;
+ view=['sources','audit'].includes(section)?section:'board';
+ tab=['open','soon','button','verify','closed'].includes(section)?section:'open';
+ if(view==='board')type=types[typeCodes.indexOf(code)]||'';
+}
+function syncRoute(){
+ const list=tab==='saved'||picked?'open':tab;
+ const category=type&&tab!=='saved'&&!picked?'/'+typeCodes[types.indexOf(type)]:'';
+ const target=view!=='board'?view:list==='open'&&!category?'':list+category;
+ if(location.hash.slice(1)!==target)history.replaceState(null,'',location.pathname+location.search+(target?'#'+target:''));
+}
+window.addEventListener('hashchange',()=>{if(data){reset();view='board';tab='open';offset=0;readRoute();render();window.scrollTo(0,0)}});
 function render(){
+ syncRoute();
  clock=Date.now();drawHeader();if(view!=='board')return;
  calendar();
  $('tabs').innerHTML=Object.keys(statuses).filter(k=>k!=='saved'||tab==='saved').map(k=>selectButton(k,statuses[k],inTab(k).length,tab===k&&!picked)).join('');
@@ -161,11 +179,13 @@ async function load(){
   if(!res.ok)throw Error('data');
   const latest=await res.json();
   if(latest.updated===data?.updated){$('fatal').hidden=true;return}
+  const firstLoad=!data;
   data=latest;
   const v=$('field').value;
   $('field').innerHTML='<option value="">全部岗位方向</option>'+[...new Set(data.jobs.map(j=>j.field))].sort((a,b)=>a.localeCompare(b,'zh-CN')).map(f=>'<option>'+esc(f)+'</option>').join('');
   $('field').value=v;
   if($('fatal').hidden===false&&!inTab('open').length&&inTab('button').length)tab='button';
+  if(firstLoad)readRoute();
   drawInfo();render();$('fatal').hidden=true;$('app').hidden=false;
   if(dialogJob&&$('details').open)show(data.jobs.find(j=>j.id===dialogJob));
  }catch(err){$('fatal').hidden=false;$('fatal').textContent=data?'更新失败，当前显示上次读取的数据。':'暂时无法读取岗位目录，请稍后刷新。'}
