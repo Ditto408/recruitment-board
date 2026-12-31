@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31 18:08",
+  "updated": "2026-12-31 18:33",
   "jobs": [
     {
       "id": "shiep-202612",
@@ -2310,6 +2310,160 @@
       "basis": "海阳市国有资本运营集团全资子公司。",
       "batch": "公告要求提交毕业证及学历备案材料，需确认是否可延后到岗。现场或邮箱报名。",
       "applyLabel": "报名材料与方式"
+    },
+    {
+      "id": "sh-bs-2027",
+      "title": "青年储备人才",
+      "org": "宝山区人才工作局",
+      "regions": [
+        "上海"
+      ],
+      "city": "上海宝山",
+      "degree": "硕士及以上",
+      "people": null,
+      "mode": "dated",
+      "start": "2026-10-12 12:00",
+      "end": "2027-02-16 18:00",
+      "checked": "2026-12-31 18:22",
+      "source": "https://www.shanghai.gov.cn/nw17239/20261012/daca2c7191e74be9b5dee25a9e1fa4e1.html",
+      "apply": "https://www.ecloudexam.com/website/ecloudform/261008155040",
+      "field": "青年储备",
+      "nature": "编外与备案制",
+      "major": "重点产业、城市建设、综合管理及政法方向，专业范围含工学、理学等。",
+      "rule": "2027届全日制硕士及以上，硕士一般不超过30周岁，须在2027年底前取得双证。党员（含预备）、学生干部、荣誉或奖学金等满足公告四项之一。",
+      "basis": "与指定机构或企业签订劳动合同，派遣到相关单位，储备期最长三年。",
+      "batch": "全批约28人，未列分方向计划，不计入已公布岗位人数。预计7月左右报到。",
+      "applyLabel": "报名入口"
+    },
+    {
+      "id": "njust-dec26-1",
+      "title": "管理岗（一）",
+      "org": "南京理工大学",
+      "code": "1",
+      "regions": [
+        "江苏"
+      ],
+      "city": "南京",
+      "degree": "硕士及以上",
+      "people": 6,
+      "mode": "dated",
+      "start": "2026-12-30",
+      "end": "2027-01-09 00:00",
+      "checked": "2026-12-31 18:22",
+      "source": "https://rczp.njust.edu.cn/rsfw/sys/zpglxt/extranet/index.do#/gsxq/1/526d96f13c6f49bea2a6d1453636c5f5",
+      "apply": "https://rczp.njust.edu.cn/rsfw/sys/zpglxt/extranet/index.do",
+      "sheet": "https://rczp.njust.edu.cn/rsfw/sys/zpglxt/extranet/downloadFile.do?fileId=24b3e55b55574321be3b2a41cab6f64e",
+      "field": "高校管理",
+      "nature": "编外与备案制",
+      "major": "专业不限。用人单位为学校党政部门、教学科研单位。",
+      "rule": "硕士一般不超过28周岁，2027年7月31日前取得双证。6人中4人须为党员（含预备）。要求组织协调、文字表达、沟通、办公及计算机应用能力。",
+      "basis": "校聘人员，参照事业编制待遇。只有10号资深管理岗明确入编，另要求至少四年相关高校管理经验。",
+      "batch": "每人限报一岗，公告截止时间为1月8日24时。",
+      "applyLabel": "报名入口"
+    },
+    {
+      "id": "njust-dec26-2",
+      "title": "管理岗（二）",
+      "org": "南京理工大学",
+      "code": "2",
+      "regions": [
+        "江苏"
+      ],
+      "city": "南京",
+      "degree": "硕士及以上",
+      "people": 9,
+      "mode": "dated",
+      "start": "2026-12-30",
+      "end": "2027-01-09 00:00",
+      "checked": "2026-12-31 18:22",
+      "source": "https://rczp.njust.edu.cn/rsfw/sys/zpglxt/extranet/index.do#/gsxq/1/526d96f13c6f49bea2a6d1453636c5f5",
+      "apply": "https://rczp.njust.edu.cn/rsfw/sys/zpglxt/extranet/index.do",
+      "sheet": "https://rczp.njust.edu.cn/rsfw/sys/zpglxt/extranet/downloadFile.do?fileId=24b3e55b55574321be3b2a41cab6f64e",
+      "field": "高校管理",
+      "nature": "编外与备案制",
+      "major": "理工类专业。用人单位为学校党政部门。",
+      "rule": "硕士一般不超过28周岁，2027年7月31日前取得双证。9人中8人须为党员（含预备）。要求组织协调、文字表达、沟通、办公及计算机应用能力。",
+      "basis": "校聘人员，参照事业编制待遇。只有10号资深管理岗明确入编，另要求至少四年相关高校管理经验。",
+      "batch": "每人限报一岗，公告截止时间为1月8日24时。",
+      "applyLabel": "报名入口"
+    },
+    {
+      "id": "njust-dec26-3",
+      "title": "管理岗（三）",
+      "org": "南京理工大学",
+      "code": "3",
+      "regions": [
+        "江苏"
+      ],
+      "city": "南京",
+      "degree": "硕士及以上",
+      "people": 5,
+      "mode": "dated",
+      "start": "2026-12-30",
+      "end": "2027-01-09 00:00",
+      "checked": "2026-12-31 18:22",
+      "source": "https://rczp.njust.edu.cn/rsfw/sys/zpglxt/extranet/index.do#/gsxq/1/526d96f13c6f49bea2a6d1453636c5f5",
+      "apply": "https://rczp.njust.edu.cn/rsfw/sys/zpglxt/extranet/index.do",
+      "sheet": "https://rczp.njust.edu.cn/rsfw/sys/zpglxt/extranet/downloadFile.do?fileId=24b3e55b55574321be3b2a41cab6f64e",
+      "field": "高校管理",
+      "nature": "编外与备案制",
+      "major": "理工类专业。用人单位为学校教学科研单位。",
+      "rule": "硕士一般不超过28周岁，2027年7月31日前取得双证。5人中4人须为党员（含预备）。要求组织协调、文字表达、沟通、办公及计算机应用能力。",
+      "basis": "校聘人员，参照事业编制待遇。只有10号资深管理岗明确入编，另要求至少四年相关高校管理经验。",
+      "batch": "每人限报一岗，公告截止时间为1月8日24时。",
+      "applyLabel": "报名入口"
+    },
+    {
+      "id": "njust-dec26-8",
+      "title": "期刊编辑部编辑",
+      "org": "南京理工大学",
+      "code": "8",
+      "regions": [
+        "江苏"
+      ],
+      "city": "南京",
+      "degree": "硕士及以上",
+      "people": 1,
+      "mode": "dated",
+      "start": "2026-12-30",
+      "end": "2027-01-09 00:00",
+      "checked": "2026-12-31 18:22",
+      "source": "https://rczp.njust.edu.cn/rsfw/sys/zpglxt/extranet/index.do#/gsxq/1/526d96f13c6f49bea2a6d1453636c5f5",
+      "apply": "https://rczp.njust.edu.cn/rsfw/sys/zpglxt/extranet/index.do",
+      "sheet": "https://rczp.njust.edu.cn/rsfw/sys/zpglxt/extranet/downloadFile.do?fileId=24b3e55b55574321be3b2a41cab6f64e",
+      "field": "期刊编辑",
+      "nature": "编外与备案制",
+      "major": "理工类专业。用人单位为科学技术协会秘书处。",
+      "rule": "硕士一般不超过28周岁，2027年7月31日前取得双证。须为党员（含预备）并通过大学英语六级考试。熟悉科技期刊出版法规和标准者优先。",
+      "basis": "校聘人员，参照事业编制待遇。只有10号资深管理岗明确入编，另要求至少四年相关高校管理经验。",
+      "batch": "每人限报一岗，公告截止时间为1月8日24时。",
+      "applyLabel": "报名入口"
+    },
+    {
+      "id": "njust-dec26-9",
+      "title": "创业指导管理岗",
+      "org": "南京理工大学",
+      "code": "9",
+      "regions": [
+        "江苏"
+      ],
+      "city": "南京",
+      "degree": "硕士及以上",
+      "people": 1,
+      "mode": "dated",
+      "start": "2026-12-30",
+      "end": "2027-01-09 00:00",
+      "checked": "2026-12-31 18:22",
+      "source": "https://rczp.njust.edu.cn/rsfw/sys/zpglxt/extranet/index.do#/gsxq/1/526d96f13c6f49bea2a6d1453636c5f5",
+      "apply": "https://rczp.njust.edu.cn/rsfw/sys/zpglxt/extranet/index.do",
+      "sheet": "https://rczp.njust.edu.cn/rsfw/sys/zpglxt/extranet/downloadFile.do?fileId=24b3e55b55574321be3b2a41cab6f64e",
+      "field": "高校管理",
+      "nature": "编外与备案制",
+      "major": "理工类专业。用人单位为创新创业教育学院。",
+      "rule": "硕士一般不超过28周岁，2027年7月31日前取得双证。须为党员（含预备）。要求组织协调、文字表达、沟通、办公及计算机应用能力。",
+      "basis": "校聘人员，参照事业编制待遇。只有10号资深管理岗明确入编，另要求至少四年相关高校管理经验。",
+      "batch": "每人限报一岗，公告截止时间为1月8日24时。",
+      "applyLabel": "报名入口"
     }
   ],
   "audit": [
@@ -2487,7 +2641,7 @@
       "positions": 1
     },
     {
-      "status": "公告核验",
+      "status": "岗位限制",
       "title": "临沂沂河新区管理委员会公开招聘",
       "reason": "实行人员控制数管理、机构编制实名制及全员岗位聘任制。建设服务岗限建筑、土木、城乡规划、土木水利等专业。岗位表未列资源与环境大类或不限专业。",
       "source": "http://www.leda.gov.cn/info/2297/159569.htm",
@@ -2500,7 +2654,7 @@
       "positions": 10
     },
     {
-      "status": "公告核验",
+      "status": "岗位限制",
       "title": "临沂临港经济开发区管理委员会公开招聘",
       "reason": "实行人员控制数管理、机构编制实名制及全员岗位聘任制。安全监管3人限化学、化工等方向，综合管理2人限经济管理等方向。岗位表未列资源与环境大类或不限专业。",
       "source": "http://www.lylgkfq.gov.cn/info/2385/66241.htm",
@@ -2513,7 +2667,7 @@
       "positions": 2
     },
     {
-      "status": "公告核验",
+      "status": "岗位限制",
       "title": "临沂高新区管委会公开招聘",
       "reason": "实行人员控制数管理、机构编制实名制及全员岗位聘任制。经统、机电、材料、电子信息、建筑规划、法学等专业。岗位表未列资源与环境大类或不限专业。",
       "source": "http://www.lyctp.gov.cn/info/1042/87345.htm",
@@ -2778,6 +2932,8 @@
       "title": "中国地质调查局所属单位第一批",
       "reason": "公告只写签订聘用合同及办理接收手续。编制须向具体招聘单位确认。",
       "source": "https://www.mohrss.gov.cn/SYrlzyhshbzb/fwyd/SYkaoshizhaopin/zyhgjjgsydwgkzp/zpgg/202612/t20261225_604490.html",
+      "region": "江苏、河北、河南",
+      "kind": "事业单位",
       "start": "2026-12-25",
       "end": "2027-01-05 17:00",
       "sheet": "https://www.mohrss.gov.cn/SYrlzyhshbzb/fwyd/SYkaoshizhaopin/zyhgjjgsydwgkzp/zpgg/202612/P020261225340003674504.xls"
@@ -2786,7 +2942,9 @@
       "status": "后续选岗",
       "title": "上海市2027年度公务员考试",
       "reason": "首次报名于2026年11月7日12时结束。部分笔试合格者可在2027年1月11日至15日参加第一轮职位报名。",
-      "source": "https://www.shanghai.gov.cn/nw17239/20261104/65c6d594b96342acb7053771d38f1f16.html"
+      "source": "https://www.shanghai.gov.cn/nw17239/20261104/65c6d594b96342acb7053771d38f1f16.html",
+      "region": "上海",
+      "kind": "公务员"
     },
     {
       "status": "国企性质",
@@ -2805,7 +2963,8 @@
       "reason": "2027年1月8日16时截止。规划设计岗分别要求博士，或具备相关工作年限、职称及项目奖项等条件。",
       "source": "https://hrss.qingdao.gov.cn/ztzl_47/sydwzp_47/zpjz_47/202612/t20261230_10813351.shtml",
       "region": "山东·青岛",
-      "kind": "事业单位"
+      "kind": "事业单位",
+      "end": "2027-01-08 16:00"
     },
     {
       "status": "岗位限制",
@@ -2835,7 +2994,9 @@
       "status": "岗位限制",
       "title": "张家港市教育系统2027届教师岗位",
       "reason": "1月3日至8日报名。事业编制教师岗有具体学科要求，岗位表未列环境类或不限专业。",
-      "source": "https://hrss.suzhou.gov.cn/jsszhrss/gsgg/202612/0e3d8c15f4a743499df7310b009ce2e4.shtml"
+      "source": "https://hrss.suzhou.gov.cn/jsszhrss/gsgg/202612/0e3d8c15f4a743499df7310b009ce2e4.shtml",
+      "region": "江苏·张家港",
+      "kind": "事业单位"
     },
     {
       "status": "非新报名",
@@ -2847,31 +3008,41 @@
       "status": "待发公告",
       "title": "南京市2027年事业单位紧缺人才岗位目录",
       "reason": "12月31日发布的目录没有统一报名时间。金陵中学部分竞赛教练岗位研究生专业不限，本科仍要求对应学科。具体招聘条件需等单位公告。",
-      "source": "https://rsj.nanjing.gov.cn/njsrlzyhshbzj/202612/t20261231_6081728.html"
+      "source": "https://rsj.nanjing.gov.cn/njsrlzyhshbzj/202612/t20261231_6081728.html",
+      "region": "江苏·南京",
+      "kind": "紧缺人才"
     },
     {
       "status": "岗位待核",
       "title": "上海黄浦区教育系统2027年首批教师招聘",
       "reason": "平台开放至2027年4月30日，具体岗位须登录查询。学科、教师资格、编制及剩余名额待核，未计入在报数。",
-      "source": "https://www.shanghai.gov.cn/nw17239/20261228/d81570cb679f4199b4121017fae1e42c.html"
+      "source": "https://www.shanghai.gov.cn/nw17239/20261228/d81570cb679f4199b4121017fae1e42c.html",
+      "region": "上海",
+      "kind": "事业单位"
     },
     {
       "status": "岗位限制",
       "title": "江苏省卫健委所属事业单位2027年招聘",
       "reason": "已核对岗位表一、二。省疾控中心 A196 是编内岗，要求劳动卫生与环境卫生等公共卫生专业方向，另须英语六级。",
-      "source": "https://jshrss.jiangsu.gov.cn/art/2026/12/28/art_78506_11880573.html"
+      "source": "https://jshrss.jiangsu.gov.cn/art/2026/12/28/art_78506_11880573.html",
+      "region": "江苏",
+      "kind": "事业单位"
     },
     {
       "status": "岗位限制",
       "title": "杭州北航国际创新研究院12月教师招聘",
       "reason": "2027年3月1日截止。硕士放宽条款限法语、对外汉语、体育、美育等岗位，另有经验或证书要求。",
-      "source": "https://hrss.hangzhou.gov.cn/col/col1229782005/art/2026/art_f35412a5f5044e58b9149619013553a0.html"
+      "source": "https://hrss.hangzhou.gov.cn/col/col1229782005/art/2026/art_f35412a5f5044e58b9149619013553a0.html",
+      "region": "浙江·杭州",
+      "kind": "事业单位"
     },
     {
       "status": "岗位限制",
       "title": "浙江省市场监管局下属单位公开招聘",
       "reason": "战略研究岗可按工学报考但限博士，允许硕士报考的岗位另有专业和副高级职称要求。",
-      "source": "https://rlsbt.zj.gov.cn/col/col1229743683/art/2026/art_b4ab35846bfc4b53bbcf765da3dbb9e3.html"
+      "source": "https://rlsbt.zj.gov.cn/col/col1229743683/art/2026/art_b4ab35846bfc4b53bbcf765da3dbb9e3.html",
+      "region": "浙江",
+      "kind": "事业单位"
     },
     {
       "status": "已截止",
@@ -2885,7 +3056,8 @@
       "reason": "2026年12月28日12时截止，含辅导员岗位。",
       "source": "https://www.qdec.edu.cn/2026/1214/c212a10174/page.htm",
       "region": "山东·青岛",
-      "kind": "事业单位"
+      "kind": "事业单位",
+      "end": "2026-12-28 12:00"
     },
     {
       "status": "已截止",
@@ -2897,13 +3069,17 @@
       "status": "已截止",
       "title": "江苏省气象部门所属事业单位硕士和本科岗位",
       "reason": "2026年11月25日16时截止，改报与初次报名另计。",
-      "source": "https://jshrss.jiangsu.gov.cn/art/2026/11/12/art_78506_11859324.html"
+      "source": "https://jshrss.jiangsu.gov.cn/art/2026/11/12/art_78506_11859324.html",
+      "region": "江苏",
+      "kind": "事业单位"
     },
     {
       "status": "已截止",
       "title": "杭州市各级机关2027年度公务员招录",
       "reason": "2026年11月11日17时截止。",
-      "source": "https://www.hzdj.gov.cn/folder5005/2026-11-05/T7ibplfblp8gbVWH.html"
+      "source": "https://www.hzdj.gov.cn/folder5005/2026-11-05/T7ibplfblp8gbVWH.html",
+      "region": "浙江·杭州",
+      "kind": "公务员"
     },
     {
       "status": "已截止",
@@ -2917,7 +3093,9 @@
       "status": "已截止",
       "title": "江苏省2027年度考试录用公务员",
       "reason": "2026年11月9日16时结束初次报名。",
-      "source": "https://jshrss.jiangsu.gov.cn/art/2026/10/30/art_93730_11852195.html"
+      "source": "https://jshrss.jiangsu.gov.cn/art/2026/10/30/art_93730_11852195.html",
+      "region": "江苏",
+      "kind": "公务员"
     },
     {
       "status": "已截止",
@@ -2941,37 +3119,55 @@
       "status": "已截止",
       "title": "南通市教育局直属学校教师",
       "reason": "12月30日仅接受原报岗位被取消的考生改报。",
-      "source": "https://jyj.nantong.gov.cn/ntsjyj/gggs/content/b34dafbc-bf03-4a4a-9d08-d846f7404aa0.html"
+      "source": "https://jyj.nantong.gov.cn/ntsjyj/gggs/content/b34dafbc-bf03-4a4a-9d08-d846f7404aa0.html",
+      "region": "江苏·南通",
+      "kind": "事业单位"
     },
     {
       "status": "已截止",
       "title": "太仓市教育系统教师招聘",
       "reason": "2026年12月30日16时截止。",
-      "source": "https://hrss.suzhou.gov.cn/jsszhrss/gsgg/202612/0fe4cd440e504cdc83352505f0e8b922.shtml"
+      "source": "https://hrss.suzhou.gov.cn/jsszhrss/gsgg/202612/0fe4cd440e504cdc83352505f0e8b922.shtml",
+      "region": "江苏·太仓",
+      "kind": "事业单位"
     },
     {
       "status": "已截止",
-      "title": "徐州医科大学辅导员招聘",
-      "reason": "2026年12月29日16时结束报名，2027年1月4日为缴费截止日。",
-      "source": "https://jshrss.jiangsu.gov.cn/art/2026/12/23/art_78506_11878793.html"
+      "title": "徐州医科大学2027年专职辅导员",
+      "reason": "03、04岗分男女，各4名，应届硕士以上，党员含预备，专业不限，入住对应性别学生宿舍。1月4日仅缴费，不再受理新报名。",
+      "source": "https://jshrss.jiangsu.gov.cn/art/2026/12/23/art_78506_11878793.html",
+      "region": "江苏·徐州",
+      "kind": "高校事业编",
+      "start": "2026-12-25 09:00",
+      "end": "2026-12-29 16:00",
+      "sheet": "https://jshrss.jiangsu.gov.cn/module/download/downfile.jsp?classid=0&filename=0f83aff79afc4ab1a45221596573a361.xlsx"
     },
     {
       "status": "已截止",
       "title": "宁波市教育局直属学校事业编制教师",
       "reason": "2026年12月22日截止。",
-      "source": "https://rsj.ningbo.gov.cn/col/col1229676740/art/2026/art_ccd744d748064c78a94f65cfb72003d0.html"
+      "source": "https://rsj.ningbo.gov.cn/col/col1229676740/art/2026/art_ccd744d748064c78a94f65cfb72003d0.html",
+      "region": "浙江·宁波",
+      "kind": "事业单位"
     },
     {
       "status": "已截止",
       "title": "宁波市自然资源和规划局直属事业单位",
-      "reason": "2026年12月16日截止。",
-      "source": "https://rsj.ningbo.gov.cn/col/col1229676740/art/2026/art_a32cb263437143c49f3d445e85476369.html"
+      "reason": "高层次人才岗位要求博士，已过报名时间。",
+      "source": "https://rsj.ningbo.gov.cn/col/col1229676740/art/2026/art_a32cb263437143c49f3d445e85476369.html",
+      "region": "浙江·宁波",
+      "kind": "事业单位",
+      "end": "2026-12-16"
     },
     {
       "status": "已截止",
       "title": "宁波市区下半年事业单位统一招聘",
-      "reason": "2026年11月24日截止。",
-      "source": "https://rsj.ningbo.gov.cn/col/col1229676740/art/2026/art_52cae797f88647baac4164470d7764ca.html"
+      "reason": "12月1日为再次报名，12月2日起为缴费确认。",
+      "source": "https://rsj.ningbo.gov.cn/col/col1229676740/art/2026/art_52cae797f88647baac4164470d7764ca.html",
+      "region": "浙江·宁波",
+      "kind": "事业单位",
+      "start": "2026-11-18 09:00",
+      "end": "2026-11-24 16:00"
     },
     {
       "status": "岗位限制",
@@ -3011,13 +3207,19 @@
       "status": "已截止",
       "title": "浙江省数据局下属事业单位2027年公开招聘",
       "reason": "2026年12月15日16时截止。",
-      "source": "https://rlsbt.zj.gov.cn/col/col1229743683/art/2026/art_b4fbff5716994dffa30da93fa0ec3311.html"
+      "source": "https://rlsbt.zj.gov.cn/col/col1229743683/art/2026/art_b4fbff5716994dffa30da93fa0ec3311.html",
+      "region": "浙江",
+      "kind": "事业单位",
+      "start": "2026-12-08 09:00",
+      "end": "2026-12-15 16:00"
     },
     {
       "status": "已截止",
       "title": "上海市气象局2027年度应届毕业生招聘",
       "reason": "要求2026年11月18日前发送简历并填写报名信息。",
-      "source": "https://rsj.sh.gov.cn/tzpgg_17408/20261109/36ea0c3b4da54acbbf412fa147a75701.html"
+      "source": "https://rsj.sh.gov.cn/tzpgg_17408/20261109/36ea0c3b4da54acbbf412fa147a75701.html",
+      "region": "上海",
+      "kind": "事业单位"
     },
     {
       "status": "已截止",
@@ -3043,7 +3245,7 @@
       "reason": "2027年1月5日上午9时至12时资格复审，下午14时30分至17时填报志愿，仅限原考生。参加确认于2026年12月28日18时截止。",
       "source": "https://www.dtdjzx.gov.cn/web/dtdjzx/lyxdszkgg/133411.html",
       "region": "山东·枣庄",
-      "kind": "选调"
+      "kind": "选调后续"
     },
     {
       "status": "已截止",
@@ -3057,6 +3259,514 @@
       "sheet": "https://dyjyzyk.dtdjzx.gov.cn/zyk-shengnei/uploads/ueditor/file/2026-11-04/3852083491525110360.xlsx?downloadName=3852083491525110360",
       "plan": 1,
       "positions": 1
+    },
+    {
+      "status": "岗位待核",
+      "title": "临沂罗庄经济开发区公开招聘工作人员",
+      "reason": "招聘6人，要求本科及以上、学士及以上，40周岁以下。实行人员控制数管理、机构编制实名制管理和全员岗位聘任制。岗位表需验证码，专业及2027届取证期限待核。",
+      "source": "http://www.luozhuang.gov.cn/info/1018/142624.htm",
+      "region": "山东·临沂",
+      "kind": "人员控制数",
+      "start": "2027-01-07 09:00",
+      "end": "2027-01-11 16:00",
+      "sheet": "http://www.luozhuang.gov.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1442451209&wbfileid=8E8D9DA7215E766EF1B93E54331432F1",
+      "plan": 6
+    },
+    {
+      "status": "已截止",
+      "title": "2027年惠民县教体系统公开招聘应届优秀毕业生公告",
+      "reason": "参加滨州市教育系统应届优秀毕业生招聘。网上报名已截止，资格查询时间不延长网报。教师资格和各学科专业要求见附件。",
+      "source": "http://www.huimin.gov.cn/art/2026/12/23/art_118127_10503449.html",
+      "region": "山东·滨州",
+      "kind": "教育招聘",
+      "start": "2026-12-25 09:00",
+      "end": "2026-12-31 16:00",
+      "sheet": "http://www.huimin.gov.cn/module/download/downfile.jsp?classid=0&filename=ab57840607894236bd9409fd7a0891c5.xlsx"
+    },
+    {
+      "status": "已截止",
+      "title": "2027年阳信县教体系统公开招聘应届优秀毕业生公告",
+      "reason": "参加滨州市教育系统应届优秀毕业生招聘。网上报名已截止，资格查询时间不延长网报。教师资格和各学科专业要求见附件。",
+      "source": "http://www.yangxin.gov.cn/art/2026/12/23/art_118189_10472883.html",
+      "region": "山东·滨州",
+      "kind": "教育招聘",
+      "start": "2026-12-25 09:00",
+      "end": "2026-12-31 16:00",
+      "sheet": "http://www.yangxin.gov.cn/module/download/downfile.jsp?classid=0&filename=226dfdac9a9b4fa2bdea0a9e85474ae6.pdf"
+    },
+    {
+      "status": "已截止",
+      "title": "2027年滨州市无棣县教体系统公开招聘应届优秀毕业生公告",
+      "reason": "参加滨州市教育系统应届优秀毕业生招聘。网上报名已截止，资格查询时间不延长网报。教师资格和各学科专业要求见附件。",
+      "source": "http://www.wudi.gov.cn/art/2026/12/23/art_118240_10509041.html",
+      "region": "山东·滨州",
+      "kind": "教育招聘",
+      "start": "2026-12-25 09:00",
+      "end": "2026-12-31 16:00",
+      "sheet": "http://www.wudi.gov.cn/module/download/downfile.jsp?classid=0&filename=ebbfb017770945d4a9d2630915941a80.xls"
+    },
+    {
+      "status": "已截止",
+      "title": "2027年邹平市教育系统公开招聘应届优秀毕业生公告",
+      "reason": "参加滨州市教育系统应届优秀毕业生招聘。网上报名已截止，资格查询时间不延长网报。教师资格和各学科专业要求见附件。",
+      "source": "http://www.zouping.gov.cn/art/2026/12/23/art_118292_10679313.html",
+      "region": "山东·滨州",
+      "kind": "教育招聘",
+      "start": "2026-12-25 09:00",
+      "end": "2026-12-31 16:00",
+      "sheet": "http://www.zouping.gov.cn/module/download/downfile.jsp?classid=0&filename=4ab51c45eb744cc698b7735b499c795e.xls"
+    },
+    {
+      "status": "条件不符",
+      "title": "2026年度日照经济技术开发区奎山街道社区卫生服务中心公开招聘人员公告",
+      "reason": "社区卫生服务岗位，报名之前需取得学历、学位等相关证书。",
+      "source": "http://hrss.rizhao.gov.cn/art/2026/12/25/art_33298_10335373.html",
+      "region": "山东·日照",
+      "kind": "医疗卫生",
+      "start": "2027-01-04 09:00",
+      "end": "2027-01-08 16:00",
+      "sheet": "http://hrss.rizhao.gov.cn/module/download/downfile.jsp?classid=0&filename=59f512b09b414d87878f3ea59aa63b70.xlsx"
+    },
+    {
+      "status": "条件不符",
+      "title": "2026年日照市体育运动学校公开招聘教练员公告",
+      "reason": "体育教练员岗位，学历及学位须在2026年12月31日前取得。",
+      "source": "http://hrss.rizhao.gov.cn/art/2026/12/31/art_33298_10336013.html",
+      "region": "山东·日照",
+      "kind": "教育招聘",
+      "start": "2027-01-04 08:30",
+      "end": "2027-01-11 17:00",
+      "sheet": "http://hrss.rizhao.gov.cn/module/download/downfile.jsp?classid=0&filename=93abcb86881743419f51dcccedacbe13.xls"
+    },
+    {
+      "status": "专业限制",
+      "title": "东明县融媒体中心招聘",
+      "reason": "岗位表仅招播音与主持2人，要求对应本科或研究生专业，普通话一级乙等以上。",
+      "source": "http://www.dmzf.gov.cn/2c9080888317c945018354be76390137/2c90808483d1711c0183ee59bda00030/2136393146819637248.html",
+      "region": "山东·菏泽",
+      "kind": "事业单位",
+      "sheet": "http://www.dmzf.gov.cn/upload-service/2c9080888317c945018354be76390137/2c90808483d1711c0183ee59bda00030/WY2136393121930547200.docx"
+    },
+    {
+      "status": "岗位限制",
+      "title": "济南市教育局所属学校第二批2027届部属公费师范毕业生招聘",
+      "reason": "2026年12月31日9时至2027年1月8日17时报名，限定部属公费师范毕业生，7月31日前取得双证和相应教师资格。",
+      "source": "https://jnedu.jinan.gov.cn/col/col19032/art/2026/art_f201a336ccf1278d185889896eb1a16e.html",
+      "region": "山东·济南",
+      "kind": "教育招聘",
+      "start": "2026-12-31 09:00",
+      "end": "2027-01-08 17:00",
+      "sheet": "https://jnedu.jinan.gov.cn/api-gateway/jpaas-web-server/front/document/download?fileUrl=YW5UzzlvCwcM%2FNHHX%2FtT6D57Mt1vJ7J66tpKEzI2%2B%2BDmtaFXpFFOWhXsL69bwxTuXW95MfJofr537kfFrSgKMQxlG%2FVXxbf%2BYtKR9muZ%2BOyxsMNit%2Fk8NlXc6erccv1sgjzHvi0%2F7nEhsOvtyYS5%2F0aD1WAbFcnoqf1s3GAZMpw%3D&fileName=%E9%99%84%E4%BB%B61%EF%BC%9A%E6%B5%8E%E5%8D%97%E5%B8%82%E6%95%99%E8%82%B2%E5%B1%80%E6%89%80%E5%B1%9E%E5%AD%A6%E6%A0%A1%E5%85%AC%E5%BC%80%E6%8B%9B%E8%81%98%E7%AC%AC%E4%BA%8C%E6%89%B92027%E5%B1%8A%E9%83%A8%E5%B1%9E%E5%85%AC%E8%B4%B9%E5%B8%88%E8%8C%83%E6%AF%95%E4%B8%9A%E7%94%9F%E5%B2%97%E4%BD%8D%E6%B1%87%E6%80%BB%E8%A1%A8.pdf"
+    },
+    {
+      "status": "取证限制",
+      "title": "泰安新泰市卫健事业单位招聘",
+      "reason": "2027年1月4日9时至1月8日16时报名，公告要求2026年12月31日前取得学历和学位等证书。",
+      "source": "http://www.xintai.gov.cn/art/2026/12/29/art_47996_10378217.html",
+      "region": "山东·泰安",
+      "kind": "事业单位",
+      "start": "2027-01-04 09:00",
+      "end": "2027-01-08 16:00",
+      "sheet": "http://www.xintai.gov.cn/module/download/downfile.jsp?classid=0&filename=9502b5b357094c60b3ae4429d94441ed.xls"
+    },
+    {
+      "status": "取证限制",
+      "title": "泰安东平县卫健事业单位招聘",
+      "reason": "2027年1月4日9时至1月8日16时报名，公告要求2026年12月31日前取得学历和学位等证书。",
+      "source": "http://www.dongping.gov.cn/art/2026/12/29/art_174076_10390661.html",
+      "region": "山东·泰安",
+      "kind": "事业单位",
+      "start": "2027-01-04 09:00",
+      "end": "2027-01-08 16:00",
+      "sheet": "http://www.dongping.gov.cn/module/download/downfile.jsp?classid=0&filename=2995b0809ed842948e269a3feac8c74b.pdf"
+    },
+    {
+      "status": "取证限制",
+      "title": "泰安岱岳区卫健事业单位招聘",
+      "reason": "2027年1月4日9时至1月8日16时报名，公告要求2026年12月31日前取得学历和学位等证书。",
+      "source": "http://www.daiyue.gov.cn/art/2026/12/29/art_47154_10423060.html",
+      "region": "山东·泰安",
+      "kind": "事业单位",
+      "start": "2027-01-04 09:00",
+      "end": "2027-01-08 16:00",
+      "sheet": "http://www.daiyue.gov.cn/module/download/downfile.jsp?classid=0&filename=4c1709df42874378a14e6fbe8a6ec6ea.xls"
+    },
+    {
+      "status": "已截止",
+      "title": "济南市2026年泉优计划",
+      "reason": "2026年3月2日9时至3月6日17时报名。岗位表含市生态环境监控中心环境监测岗、市生态环境数字化应用中心环境管理岗。",
+      "source": "https://www.jiyang.gov.cn/gongkai/site_jiyangquqrlzyhshbzjj/channel_j_jiyangquqrlzyhshbzjj_283c/doc_699ff0e1f4793f22d9bae69b.html",
+      "region": "山东·济南",
+      "kind": "人才选聘",
+      "start": "2026-03-02 09:00",
+      "end": "2026-03-06 17:00",
+      "sheet": "https://www.jiyang.gov.cn/resources/public/20260226/699ff096711fe812787c54f7.xlsx"
+    },
+    {
+      "status": "已截止",
+      "title": "枣庄市市中区2026年青年人才优选",
+      "reason": "枣庄学院转发的区级公告显示，2026年3月9日9时至3月13日16时报名。",
+      "source": "https://wxy.uzz.edu.cn/info/1054/4354.htm",
+      "region": "山东·枣庄",
+      "kind": "人才选聘",
+      "start": "2026-03-09 09:00",
+      "end": "2026-03-13 16:00"
+    },
+    {
+      "status": "已截止",
+      "title": "枣庄市峄城区2026年青年人才优选",
+      "reason": "枣庄学院转发的区级公告显示，2026年3月16日9时至3月20日16时报名。",
+      "source": "https://marxism.uzz.edu.cn/info/1124/3316.htm",
+      "region": "山东·枣庄",
+      "kind": "人才选聘",
+      "start": "2026-03-16 09:00",
+      "end": "2026-03-20 16:00"
+    },
+    {
+      "status": "已截止",
+      "title": "枣庄市山亭区2026年青年人才优选",
+      "reason": "枣庄学院转发的区级公告显示，2026年3月9日9时至3月15日16时报名。",
+      "source": "https://marxism.uzz.edu.cn/info/1124/3317.htm",
+      "region": "山东·枣庄",
+      "kind": "人才选聘",
+      "start": "2026-03-09 09:00",
+      "end": "2026-03-15 16:00"
+    },
+    {
+      "status": "已截止",
+      "title": "山东第一医科大学附属省立医院公开招聘",
+      "reason": "报名时间为2026年12月14日9时至12月31日17时。",
+      "source": "https://www.jinan.gov.cn/zt/2025nzt/yhyshj/rcbf/qzzp/art/2026/art_91b987b9c881ef60de0018f9be058468.html",
+      "region": "山东",
+      "kind": "事业单位",
+      "start": "2026-12-14 09:00",
+      "end": "2026-12-31 17:00"
+    },
+    {
+      "status": "已截止",
+      "title": "德州市市直事业单位优秀青年人才选聘",
+      "reason": "2026年该批次已发布第二批拟聘用人员公示。",
+      "source": "http://hrss.dezhou.gov.cn/n49554914/n49555085/c102872046/content.html",
+      "region": "山东·德州",
+      "kind": "人才选聘"
+    },
+    {
+      "status": "已截止",
+      "title": "禹城市事业单位引进优秀青年人才",
+      "reason": "已进入拟聘用人员公示阶段。",
+      "source": "http://www.yuchengshi.gov.cn/n57388147/n57394155/c102584959/content.html",
+      "region": "山东·德州",
+      "kind": "人才选聘"
+    },
+    {
+      "status": "专业限制",
+      "title": "菏泽化工技师学院公开招聘教师",
+      "reason": "官网岗位表为公益二类备案制教师岗，未列资源与环境或不限专业。",
+      "source": "http://www.dmzf.gov.cn/2c9080888317c945018354be76390137/2c90808483d1711c0183ee59bda00030/2138177200401399808.html",
+      "region": "山东·菏泽",
+      "kind": "教育招聘",
+      "sheet": "http://www.dmzf.gov.cn/upload-service/2c9080888317c945018354be76390137/2c90808483d1711c0183ee59bda00030/WY2138190609096249344.xlsx"
+    },
+    {
+      "status": "专业限制",
+      "title": "东明县第二中学公开招聘教师",
+      "reason": "高中化学教师岗要求化学一级学科、课程与教学论（化学）或学科教学（化学），未列资源与环境。",
+      "source": "http://www.dmzf.gov.cn/2c9080888317c945018354be76390137/2c9080888317c945018359f9c88b018d/2137482904920555520.html",
+      "region": "山东·菏泽",
+      "kind": "教育招聘",
+      "sheet": "http://www.dmzf.gov.cn/upload-service/2c9080888317c945018354be76390137/2c9080888317c945018359f9c88b018d/WY2137482844585463808.xlsx"
+    },
+    {
+      "status": "报名中",
+      "title": "宝山区2027年青年储备人才",
+      "reason": "全批约28人，专业含工学、理学等。2027届全日制硕士及以上，硕士一般不超过30周岁。党员（含预备）、学生干部、荣誉、奖学金等四项满足一项。指定机构或企业签约后派遣，最长3年，非直接入编。",
+      "source": "https://www.shanghai.gov.cn/nw17239/20261012/daca2c7191e74be9b5dee25a9e1fa4e1.html",
+      "region": "上海·宝山",
+      "kind": "储备人才",
+      "start": "2026-10-12 12:00",
+      "end": "2027-02-16 18:00",
+      "apply": "https://www.ecloudexam.com/website/ecloudform/261008155040"
+    },
+    {
+      "status": "即将报名",
+      "title": "崇明区2027年青年储备人才",
+      "reason": "生态农旅6人、城市建设4人，均未直接列出资源与环境专业，需向主办方确认能否按相关专业申报。一般要求全日制硕士及以上，1995年7月1日及以后出生，2027年7月底前取得双证。第三方劳动合同，最长3年，非直接入编。",
+      "source": "https://www.ecloudexam.com/website/ecloudform/261202141721",
+      "region": "上海·崇明",
+      "kind": "储备人才",
+      "origin": "上海崇明公开发布，经区人才工作局报名平台核对。岗位表见报名页。",
+      "start": "2027-01-01 10:00",
+      "end": "2027-03-12 18:00",
+      "apply": "https://www.ecloudexam.com/website/ecloudform/261202141721",
+      "plan": 35,
+      "positions": 7
+    },
+    {
+      "status": "报名中",
+      "title": "南京理工大学2026年工作人员招聘",
+      "reason": "10岗49人。1、2、3、8、9号共22人采用校聘。仅10号资深管理岗23人纳入事业编制，要求4年以上本科学校相关管理岗位工作经验。硕士一般不超28岁，2027年7月31日前取得双证。限报一岗。原公告截止为1月8日24时。",
+      "source": "https://rczp.njust.edu.cn/rsfw/sys/zpglxt/extranet/index.do#/gsxq/1/526d96f13c6f49bea2a6d1453636c5f5",
+      "region": "江苏·南京",
+      "kind": "高校混合招聘",
+      "start": "2026-12-30",
+      "end": "2027-01-09 00:00",
+      "sheet": "https://rczp.njust.edu.cn/rsfw/sys/zpglxt/extranet/downloadFile.do?fileId=24b3e55b55574321be3b2a41cab6f64e",
+      "apply": "https://rczp.njust.edu.cn/rsfw/sys/zpglxt/extranet/index.do",
+      "plan": 49,
+      "positions": 10
+    },
+    {
+      "status": "岗位限制",
+      "title": "南京理工大学专职实验岗",
+      "reason": "7岗7人均为校聘，含3个博士岗。其余4岗分别限兵器、能源动力等、光学仪器控制等、能源动力化工材料等专业。",
+      "source": "https://rczp.njust.edu.cn/rsfw/sys/zpglxt/extranet/index.do#/gsxq/1/3f873e5fc1054b45af1395d7d7dbc5cc",
+      "region": "江苏·南京、无锡",
+      "kind": "高校招聘",
+      "start": "2026-12-30",
+      "end": "2027-01-08",
+      "sheet": "https://rczp.njust.edu.cn/rsfw/sys/zpglxt/extranet/downloadFile.do?fileId=8e47655c886a40a6b4070bf2c6e8cdd3",
+      "apply": "https://rczp.njust.edu.cn/rsfw/sys/zpglxt/extranet/index.do"
+    },
+    {
+      "status": "已截止",
+      "title": "虹口区2027年度百人工程储备人才",
+      "reason": "本科及以上，专业不限，有高校范围限制。区委组织部、区人才工作局主办的实际报名平台已关闭报名。",
+      "source": "https://www.shanghai.gov.cn/nw17239/20260910/7a6fa257d1fe4274a6a12947f6f08f71.html",
+      "region": "上海·虹口",
+      "kind": "储备人才",
+      "start": "2026-09-09 10:00",
+      "end": "2026-10-31 12:00",
+      "apply": "https://www.ecloudexam.com/website/ecloudform/260909153221"
+    },
+    {
+      "status": "已截止",
+      "title": "沭阳县部分事业单位招录",
+      "reason": "7人正式事业编。一般要求报名前取得证书，见南京林业大学研究生就业网转载。",
+      "source": "https://gsnfu.njfu.edu.cn/jyw/jyxx/zpgg/20261218/i369422.html",
+      "region": "江苏·宿迁",
+      "kind": "事业编",
+      "start": "2026-12-17 09:00",
+      "end": "2026-12-23 16:00"
+    },
+    {
+      "status": "已截止",
+      "title": "姜堰区事业单位公开招聘",
+      "reason": "部分岗位允许2027年毕业，报名已经结束。",
+      "source": "https://www.jiangyan.gov.cn/bmgg/art/2026/art_8eb86bc70e9d484dad37dc5e854fdf1e.html",
+      "region": "江苏·泰州",
+      "kind": "事业单位",
+      "start": "2026-09-17 09:00",
+      "end": "2026-09-21 16:00"
+    },
+    {
+      "status": "已截止",
+      "title": "山东省2027年度第一批定向选调生",
+      "reason": "第一批面向指定21所高校。两批共计划选调1562名，第二批另行报名。",
+      "source": "https://www.nudt.edu.cn/jy/detail/news?id=1840046&menu_id=&type_id=9571737",
+      "region": "山东",
+      "kind": "选调生",
+      "origin": "省委组织部公告 · 国防科技大学就业网",
+      "start": "2026-10-09 09:00",
+      "end": "2026-10-15 16:00"
+    },
+    {
+      "status": "已截止",
+      "title": "山东省2027年度第二批定向选调与常规选调",
+      "reason": "定向选调须在提交报名信息期间上传审核资料。资格复审、确认及填报志愿只面向已有报考资格的人员。",
+      "source": "https://webplus.chd.edu.cn/_s158/2026/1106/c6082a263478/page.psp",
+      "region": "山东",
+      "kind": "选调生",
+      "origin": "长安大学选调生专栏",
+      "start": "2026-11-09 09:00",
+      "end": "2026-11-13 16:00"
+    },
+    {
+      "status": "已截止",
+      "title": "浙江省2027年度党政机关选调应届优秀大学毕业生",
+      "reason": "常规选调与定向紧缺专业选调同时报名，须按院校范围、专业目录及推荐程序核实。",
+      "source": "https://www.nudt.edu.cn/jy/detail/news?id=1840136&menu_id=&type_id=9571737",
+      "region": "浙江",
+      "kind": "选调生",
+      "origin": "浙江选调公告 · 国防科技大学就业网",
+      "start": "2026-10-10 09:00",
+      "end": "2026-10-16 17:00",
+      "plan": 850
+    },
+    {
+      "status": "已截止",
+      "title": "上海市2027年度选调应届优秀大学毕业生",
+      "reason": "约450名，限公告所列高校及相应学科。须留意学校推荐的校内截止时间。",
+      "source": "https://www.nudt.edu.cn/jy/detail/news?id=1828299&menu_id=&type_id=9571737",
+      "region": "上海",
+      "kind": "选调生",
+      "origin": "上海选调公告 · 国防科技大学就业网",
+      "start": "2026-09-09 10:00",
+      "end": "2026-09-24 12:00"
+    },
+    {
+      "status": "已截止",
+      "title": "江苏省2027年名校优生选调（县级以上机关）",
+      "reason": "学校须在11月1日前报送名册，早于网报截止。11月3日淮安市县机关三（0086）由2人减至1人，按本次变更计算为629人。",
+      "source": "https://www.jszzb.gov.cn/tzgg/art/2026/art_06122f61eef24054b136a55aa116fc0d.html",
+      "region": "江苏",
+      "kind": "选调生",
+      "start": "2026-10-26",
+      "end": "2026-11-02 16:00",
+      "change": "https://www.jszzb.gov.cn/tzgg/art/2026/art_663b4a6e70ae429fb25c0b9e81d7ec0b.html",
+      "plan": 630,
+      "revised": 629
+    },
+    {
+      "status": "已截止",
+      "title": "江苏省2027年应届优秀大学毕业生选调（乡镇街道）",
+      "reason": "第二批须经学校推荐并参加省考，11月12日为缴费截止日。",
+      "source": "https://www.jszzb.gov.cn/tzgg/art/2026/art_e57bbc5ce42c49c288cbec425f749986.html",
+      "region": "江苏",
+      "kind": "选调生",
+      "start": "2026-11-03",
+      "end": "2026-11-09 16:00",
+      "plan": 578
+    },
+    {
+      "status": "已截止",
+      "title": "浙江大学2027年专职辅导员、行政专员与技术专员",
+      "reason": "约30名专职辅导员纳入事业编制。约58名行政专员、14名技术专员采用派遣方式。",
+      "source": "https://hr.zju.edu.cn/cn/2026/1201/c29598a3232832/page.htm",
+      "region": "浙江·杭州",
+      "kind": "事业单位",
+      "start": "2026-12-01",
+      "end": "2026-12-10 17:00"
+    },
+    {
+      "status": "已截止",
+      "title": "绍兴市生态环境局公开选调事业单位工作人员",
+      "reason": "限绍兴市行政区域内在职在编事业单位工作人员，不属于面向应届生的选调生招录。",
+      "source": "https://rsj.sx.gov.cn/col/col1229454481/art/2026/art_4f0e3fad4cfa4af88072409873499ea1.html",
+      "region": "浙江·绍兴",
+      "kind": "在职选调",
+      "start": "2026-09-07",
+      "end": "2026-09-18"
+    },
+    {
+      "status": "已截止",
+      "title": "台州科技职业学院2026年下半年公开招聘计划二",
+      "reason": "硕士岗位已结束。12月31日截止的是另一批博士或正高岗位。",
+      "source": "https://rsj.zjtz.gov.cn/col/col1229045970/art/2026/art_0412725898924ea5aac7ed90f20ef339.html",
+      "region": "浙江·台州",
+      "kind": "事业单位",
+      "start": "2026-10-29 09:00",
+      "end": "2026-11-19 16:30",
+      "plan": 6
+    },
+    {
+      "status": "已截止",
+      "title": "浙江省教育厅部分直属事业单位公开招聘",
+      "reason": "邮件报名已结束，12月下旬或次年1月初是考试安排。",
+      "source": "https://rlsbt.zj.gov.cn/col/col1229743683/art/2026/art_5e43937084f742d5baa9dfe4f4e4855a.html",
+      "region": "浙江",
+      "kind": "事业单位",
+      "end": "2026-12-15 17:00",
+      "plan": 9,
+      "positions": 8
+    },
+    {
+      "status": "已截止",
+      "title": "浙江省气象部门2027年度事业单位公开招聘应届毕业生",
+      "reason": "限报一岗，需同时网上报名和投送纸质材料。跟踪是否另发补招。",
+      "source": "https://rlsbt.zj.gov.cn/col/col1229743683/art/2026/art_f99367c807a24c24bab35df411e83bad.html",
+      "region": "浙江",
+      "kind": "事业单位",
+      "start": "2026-11-14",
+      "end": "2026-11-24"
+    },
+    {
+      "status": "已截止",
+      "title": "浙江大学舟山海洋研究中心下半年公开招聘",
+      "reason": "下半年面向社会公开招聘事业单位工作人员，已过报名期。",
+      "source": "https://zsrls.zhoushan.gov.cn/col/col1229335114/art/2026/art_e2320ad9244a421bae14e5f6f4cc2248.html",
+      "region": "浙江·舟山",
+      "kind": "事业单位",
+      "end": "2026-11-23 16:30"
+    },
+    {
+      "status": "已截止",
+      "title": "绍兴理工学院公开招聘工作人员",
+      "reason": "公告要求2027年1月31日前报到并正式上岗。",
+      "source": "https://rsj.sx.gov.cn/col/col1229454481/art/2026/art_ce5f15dc95024238b6ecdb84001284b8.html",
+      "region": "浙江·绍兴",
+      "kind": "事业单位",
+      "start": "2026-11-02 10:00",
+      "end": "2026-11-10 10:00"
+    },
+    {
+      "status": "余量待核",
+      "title": "上海大学2027年公开招聘岗位（第一批）",
+      "reason": "含教学科研189名、实验技术13名，招满即止。附件暂未完整读取，需按校招聘网逐岗核对学历、专业和空缺，不计入可报名岗位。",
+      "source": "https://rsj.sh.gov.cn/tzpgg_17408/20261225/t0035_1445400.html",
+      "region": "上海",
+      "kind": "事业单位",
+      "start": "2026-12-29",
+      "end": "2027-12-31",
+      "apply": "https://jobs.shu.edu.cn/",
+      "plan": 202
+    },
+    {
+      "status": "已截止",
+      "title": "烟台市2026年青年干部人才“菁英计划”选聘",
+      "reason": "上届面向指定高校，以全日制最高学历报考。菁英计划栏目已进入拟聘阶段，尚未见2027年公告。",
+      "source": "https://ytdangjian.yantai.gov.cn/col/col101342/art/2026/art_b78dbc5792174543a6232c903bcc3c52.html",
+      "region": "山东·烟台",
+      "kind": "人才引进",
+      "start": "2026-01-17 09:00",
+      "end": "2026-01-25 16:00"
+    },
+    {
+      "status": "已截止",
+      "title": "滨州市2026年滨选优秀人才拟聘用公示",
+      "reason": "本届为拟聘用公示。新一轮请跟踪已迁移的滨州党建通知公告。",
+      "source": "http://www.bzzzb.gov.cn/contents/14/34812.html",
+      "region": "山东·滨州",
+      "kind": "人才引进"
+    },
+    {
+      "status": "已截止",
+      "title": "威海市2026年引进急需紧缺专业高校优秀毕业生",
+      "reason": "上届计划30名，分院校和专业要求，公告附岗位计划和高校专业名单。",
+      "source": "https://wh.dtdjzx.gov.cn/cmsx/p1012/gggs/75701.html",
+      "region": "山东·威海",
+      "kind": "人才引进",
+      "start": "2026-04-07 09:00",
+      "end": "2026-04-11 16:00",
+      "sheet": "https://v.dyjyzyk.dtdjzx.gov.cn/zyk-shengnei/uploads/ueditor/file/2026-03-30/3811484653336920647.xlsx?downloadName=3811484653336920647"
+    },
+    {
+      "status": "已截止",
+      "title": "2026年“才聚沂蒙·京彩未来”临沂市公开引进优秀青年人才",
+      "reason": "上届75名，其中综合12个、职教19个、卫生44个。网报5月18日16时结束，5月20日另有现场报名。",
+      "source": "http://www.linyidj.gov.cn/cmsx/p883/bddt/78542.html",
+      "region": "山东·临沂",
+      "kind": "人才引进",
+      "start": "2026-05-12 09:00",
+      "end": "2026-05-18 16:00",
+      "sheet": "https://v.dyjyzyk.dtdjzx.gov.cn/zyk-shengnei/uploads/ueditor/file/2026-05-09/3818922207074065773.pdf?downloadName=3818922207074065773"
+    },
+    {
+      "status": "已截止",
+      "title": "2026年度“逐日追梦·照亮未来”日照市事业单位优秀青年人才招聘",
+      "reason": "上届计划100个，现场报名，硕士限2024至2026届急需紧缺专业。",
+      "source": "http://hrss.rizhao.gov.cn/art/2026/4/11/art_33298_10328074.html",
+      "region": "山东·日照",
+      "kind": "人才引进",
+      "sheet": "http://hrss.rizhao.gov.cn/module/download/downfile.jsp?classid=0&filename=f18a7d9f1a5c465d9a6e642b7363f404.xlsx"
+    },
+    {
+      "status": "已截止",
+      "title": "2026年度“逐日追梦·照亮未来”日照高新区优秀青年人才招聘",
+      "reason": "上届3人。公告明确实行聘任制管理，不纳入编制管理。",
+      "source": "http://hrss.rizhao.gov.cn/art/2026/4/11/art_31320_10328073.html",
+      "region": "山东·日照",
+      "kind": "人才引进",
+      "sheet": "http://hrss.rizhao.gov.cn/module/download/downfile.jsp?classid=0&filename=cc0a59ebf7e44ecfaf34d494708f6ec4.pdf"
     }
   ],
   "sources": [
@@ -3529,6 +4239,3248 @@
       "name": "山东省录用选调生",
       "region": "山东",
       "url": "https://dtdjzx.gov.cn/web/dtdjzx/gwygzlyxds.html"
+    }
+  ],
+  "regions": [
+    {
+      "province": "山东",
+      "city": "青岛",
+      "area": "市级",
+      "name": "事业单位简章",
+      "checked": "2026-12-31 18:24",
+      "status": "栏目可读",
+      "url": "https://hrss.qingdao.gov.cn/ztzl_47/sydwzp_47/zpjz_47/index.shtml"
+    },
+    {
+      "province": "山东",
+      "city": "青岛",
+      "area": "市级",
+      "name": "青选计划",
+      "checked": "2026-12-31 18:32",
+      "status": "栏目可读",
+      "url": "http://zzb.qingdao.gov.cn/ztzl/qxjh/"
+    },
+    {
+      "province": "山东",
+      "city": "青岛",
+      "area": "市级",
+      "name": "事业单位招聘",
+      "checked": "2026-12-31 18:24",
+      "status": "栏目可读",
+      "url": "https://hrss.qingdao.gov.cn/ztzl_47/sydwzp_47/"
+    },
+    {
+      "province": "山东",
+      "city": "青岛",
+      "area": "市级",
+      "name": "公告公示",
+      "checked": "2026-12-31 18:31",
+      "status": "栏目可读",
+      "url": "http://www.qingdao.gov.cn/ywdt/gggs/"
+    },
+    {
+      "province": "山东",
+      "city": "青岛",
+      "area": "市级",
+      "name": "公务员考试",
+      "checked": "2026-12-31 18:32",
+      "status": "栏目可读",
+      "url": "http://zzb.qingdao.gov.cn/ztzl/gwykszl/"
+    },
+    {
+      "province": "山东",
+      "city": "青岛",
+      "area": "市级",
+      "name": "组工通知",
+      "checked": "2026-12-31 18:15",
+      "status": "栏目可读",
+      "url": "http://zzb.qingdao.gov.cn/qwfb/"
+    },
+    {
+      "province": "山东",
+      "city": "青岛",
+      "area": "市南区",
+      "name": "通知公告",
+      "checked": "2026-12-31 18:15",
+      "status": "栏目可读",
+      "url": "http://www.qdsn.gov.cn/zwgk_8/ywdt_8/tzgg_8/"
+    },
+    {
+      "province": "山东",
+      "city": "青岛",
+      "area": "市北区",
+      "name": "通知公告",
+      "checked": "2026-12-31 18:19",
+      "status": "栏目可读",
+      "url": "http://www.qingdaoshibei.gov.cn/qzfxxgkmlx_9/ywxx_9/tzgg_9/"
+    },
+    {
+      "province": "山东",
+      "city": "青岛",
+      "area": "李沧区",
+      "name": "公告公示",
+      "checked": "2026-12-31 18:16",
+      "status": "栏目可读",
+      "url": "http://www.qdlc.gov.cn/gggs_10/"
+    },
+    {
+      "province": "山东",
+      "city": "青岛",
+      "area": "崂山区",
+      "name": "通知公告",
+      "checked": "2026-12-31 18:15",
+      "status": "栏目可读",
+      "url": "http://www.laoshan.gov.cn/ywdt/tzgg/"
+    },
+    {
+      "province": "山东",
+      "city": "青岛",
+      "area": "黄岛区",
+      "name": "事业单位招聘",
+      "checked": "2026-12-31 18:24",
+      "status": "栏目可读",
+      "url": "https://www.xihaian.gov.cn/zwfw/zdfwlyzl/rsks/sydw/"
+    },
+    {
+      "province": "山东",
+      "city": "青岛",
+      "area": "黄岛区",
+      "name": "通知公告",
+      "checked": "2026-12-31 18:24",
+      "status": "栏目可读",
+      "url": "https://www.xihaian.gov.cn/ywdt/tzgg/"
+    },
+    {
+      "province": "山东",
+      "city": "青岛",
+      "area": "城阳区",
+      "name": "公告公示",
+      "checked": "2026-12-31 18:16",
+      "status": "栏目可读",
+      "url": "http://www.chengyang.gov.cn/dtyw/gggs/"
+    },
+    {
+      "province": "山东",
+      "city": "青岛",
+      "area": "即墨区",
+      "name": "事业单位招聘",
+      "checked": "2026-12-31 18:31",
+      "status": "栏目可读",
+      "url": "http://www.jimo.gov.cn/zwzt/jycy/zpxx/sydwzp/"
+    },
+    {
+      "province": "山东",
+      "city": "青岛",
+      "area": "即墨区",
+      "name": "招聘信息",
+      "checked": "2026-12-31 18:31",
+      "status": "栏目可读",
+      "url": "http://www.jimo.gov.cn/zwzt/jycy/?mddw=1"
+    },
+    {
+      "province": "山东",
+      "city": "青岛",
+      "area": "即墨区",
+      "name": "教师招聘",
+      "checked": "2026-12-31 18:31",
+      "status": "栏目可读",
+      "url": "http://www.jimo.gov.cn/zwzt/jyxx/jszp/"
+    },
+    {
+      "province": "山东",
+      "city": "青岛",
+      "area": "即墨区",
+      "name": "医疗卫生招聘",
+      "checked": "2026-12-31 18:31",
+      "status": "栏目可读",
+      "url": "http://www.jimo.gov.cn/zwzt/jycy/zpxx/ylwszp/"
+    },
+    {
+      "province": "山东",
+      "city": "青岛",
+      "area": "即墨区",
+      "name": "公务员招录",
+      "checked": "2026-12-31 18:32",
+      "status": "栏目可读",
+      "url": "http://zzb.qingdao.gov.cn/ztzl/gwykszl/"
+    },
+    {
+      "province": "山东",
+      "city": "青岛",
+      "area": "即墨区",
+      "name": "通知公告",
+      "checked": "2026-12-31 18:31",
+      "status": "栏目可读",
+      "url": "http://www.jimo.gov.cn/zwzt/jycy/tzgg/"
+    },
+    {
+      "province": "山东",
+      "city": "青岛",
+      "area": "即墨区",
+      "name": "通知公告",
+      "checked": "2026-12-31 18:31",
+      "status": "栏目可读",
+      "url": "http://www.jimo.gov.cn/zwzt/jyxx/tzgg/"
+    },
+    {
+      "province": "山东",
+      "city": "青岛",
+      "area": "胶州市",
+      "name": "公告公示",
+      "checked": "2026-12-31 18:15",
+      "status": "栏目可读",
+      "url": "http://www.jiaozhou.gov.cn/sy/ywdt/gggs/"
+    },
+    {
+      "province": "山东",
+      "city": "青岛",
+      "area": "胶州市",
+      "name": "公务员招录",
+      "checked": "2026-12-31 18:32",
+      "status": "栏目可读",
+      "url": "http://zzb.qingdao.gov.cn/ztzl/gwykszl/"
+    },
+    {
+      "province": "山东",
+      "city": "青岛",
+      "area": "平度市",
+      "name": "招考招聘公示",
+      "checked": "2026-12-31 18:15",
+      "status": "栏目可读",
+      "url": "http://www.pingdu.gov.cn/jrsd_15/gggs_15/zkzpgs_15/"
+    },
+    {
+      "province": "山东",
+      "city": "青岛",
+      "area": "莱西市",
+      "name": "公告公示",
+      "checked": "2026-12-31 18:15",
+      "status": "栏目可读",
+      "url": "http://www.laixi.gov.cn/xxgk_16/szfxxgk_16/xxgkml_16/ywdt/tzgg/"
+    },
+    {
+      "province": "山东",
+      "city": "烟台",
+      "area": "市级",
+      "name": "事业单位招聘简章",
+      "checked": "2026-12-31 18:24",
+      "status": "栏目可读",
+      "url": "https://rshj.yantai.gov.cn/col/col117627/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "烟台",
+      "area": "市级",
+      "name": "菁英计划",
+      "checked": "2026-12-31 18:22",
+      "status": "栏目可读",
+      "url": "https://ytdangjian.yantai.gov.cn/col/col101342/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "烟台",
+      "area": "市级",
+      "name": "事业单位公开招聘",
+      "checked": "2026-12-31 18:24",
+      "status": "栏目可读",
+      "url": "https://rshj.yantai.gov.cn/col/col117626/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "烟台",
+      "area": "市级",
+      "name": "人事信息",
+      "checked": "2026-12-31 18:24",
+      "status": "栏目可读",
+      "url": "https://www.yantai.gov.cn/col/col43339/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "烟台",
+      "area": "芝罘区",
+      "name": "通知公告",
+      "checked": "2026-12-31 18:24",
+      "status": "栏目可读",
+      "url": "https://www.zhifu.gov.cn/col/col15596/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "烟台",
+      "area": "芝罘区",
+      "name": "公务员招考",
+      "checked": "2026-12-31 18:24",
+      "status": "栏目可读",
+      "url": "https://ytdangjian.yantai.gov.cn/col/col101367/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "烟台",
+      "area": "福山区",
+      "name": "人事信息",
+      "checked": "2026-12-31 18:24",
+      "status": "栏目可读",
+      "url": "https://www.ytfushan.gov.cn/col/col29863/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "烟台",
+      "area": "牟平区",
+      "name": "招考录用",
+      "checked": "2026-12-31 18:24",
+      "status": "栏目可读",
+      "url": "https://www.muping.gov.cn/col/col56652/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "烟台",
+      "area": "莱山区",
+      "name": "公示公告",
+      "checked": "2026-12-31 18:24",
+      "status": "栏目可读",
+      "url": "http://www.ytlaishan.gov.cn/col/col70751/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "烟台",
+      "area": "莱山区",
+      "name": "通知公告",
+      "checked": "2026-12-31 18:24",
+      "status": "栏目可读",
+      "url": "https://www.ytlaishan.gov.cn/col/col48069/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "烟台",
+      "area": "莱山区",
+      "name": "人事信息",
+      "checked": "2026-12-31 18:24",
+      "status": "栏目可读",
+      "url": "https://www.ytlaishan.gov.cn/col/col29688/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "烟台",
+      "area": "莱山区",
+      "name": "通知公告",
+      "checked": "2026-12-31 18:24",
+      "status": "栏目可读",
+      "url": "https://www.ytlaishan.gov.cn/col/col23663/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "烟台",
+      "area": "莱山区",
+      "name": "招考录用",
+      "checked": "2026-12-31 18:24",
+      "status": "栏目可读",
+      "url": "https://www.ytlaishan.gov.cn/col/col29687/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "烟台",
+      "area": "蓬莱区",
+      "name": "招考录用",
+      "checked": "2026-12-31 18:24",
+      "status": "栏目可读",
+      "url": "https://www.penglai.gov.cn/col/col34506/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "烟台",
+      "area": "龙口市",
+      "name": "人事信息",
+      "checked": "2026-12-31 18:24",
+      "status": "栏目可读",
+      "url": "https://www.longkou.gov.cn/col/col48382/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "烟台",
+      "area": "莱阳市",
+      "name": "通知公告",
+      "checked": "2026-12-31 18:24",
+      "status": "栏目可读",
+      "url": "http://www.laiyang.gov.cn/col/col43630/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "烟台",
+      "area": "莱州市",
+      "name": "通知公告",
+      "checked": "2026-12-31 18:24",
+      "status": "栏目可读",
+      "url": "http://www.laizhou.gov.cn/col/col23203/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "烟台",
+      "area": "招远市",
+      "name": "通知公告",
+      "checked": "2026-12-31 18:24",
+      "status": "栏目可读",
+      "url": "http://www.zhaoyuan.gov.cn/col/col16751/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "烟台",
+      "area": "栖霞市",
+      "name": "通知公告",
+      "checked": "2026-12-31 18:24",
+      "status": "栏目可读",
+      "url": "https://www.sdqixia.gov.cn/col/col31313/index.html?vc_xxgkarea=113706860042344370A&number=QXC10"
+    },
+    {
+      "province": "山东",
+      "city": "烟台",
+      "area": "栖霞市",
+      "name": "招考录用",
+      "checked": "2026-12-31 18:24",
+      "status": "栏目可读",
+      "url": "https://www.sdqixia.gov.cn/col/col31310/index.html?vc_xxgkarea=113706860042344370A&number=QXC08"
+    },
+    {
+      "province": "山东",
+      "city": "烟台",
+      "area": "栖霞市",
+      "name": "通知公告",
+      "checked": "2026-12-31 18:24",
+      "status": "栏目可读",
+      "url": "https://www.sdqixia.gov.cn/col/col31313/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "烟台",
+      "area": "海阳市",
+      "name": "通知公告",
+      "checked": "2026-12-31 18:24",
+      "status": "栏目可读",
+      "url": "https://www.haiyang.gov.cn/col/col14046/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "烟台",
+      "area": "海阳市",
+      "name": "人事信息",
+      "checked": "2026-12-31 18:24",
+      "status": "栏目可读",
+      "url": "https://www.haiyang.gov.cn/col/col41261/index.html?vc_xxgkarea=113706000042603877U&number=A00017&jh=263"
+    },
+    {
+      "province": "山东",
+      "city": "威海",
+      "area": "市级",
+      "name": "事业单位招考",
+      "checked": "2026-12-31 18:24",
+      "status": "栏目可读",
+      "url": "http://www.weihai.gov.cn/col/col74500/index.html?vc_xxgkarea=11371000004359010J&jh=263&number=WHA3303"
+    },
+    {
+      "province": "山东",
+      "city": "威海",
+      "area": "市级",
+      "name": "通知公告",
+      "checked": "2026-12-31 18:24",
+      "status": "栏目可读",
+      "url": "http://www.weihai.gov.cn/col/col51863/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "威海",
+      "area": "环翠区",
+      "name": "公告",
+      "checked": "2026-12-31 18:16",
+      "status": "栏目可读",
+      "url": "http://www.huancui.gov.cn/col/col62303/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "威海",
+      "area": "文登区",
+      "name": "考试招录",
+      "checked": "2026-12-31 18:31",
+      "status": "栏目可读",
+      "url": "http://www.wendeng.gov.cn/col/col75405/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "威海",
+      "area": "文登区",
+      "name": "公告公示",
+      "checked": "2026-12-31 18:31",
+      "status": "栏目可读",
+      "url": "http://www.wendeng.gov.cn/col/col57345/index.html?number=WDA3901"
+    },
+    {
+      "province": "山东",
+      "city": "威海",
+      "area": "荣成市",
+      "name": "公示公告",
+      "checked": "2026-12-31 18:24",
+      "status": "栏目可读",
+      "url": "https://www.rongcheng.gov.cn/col/col40961/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "威海",
+      "area": "荣成市",
+      "name": "人事信息",
+      "checked": "2026-12-31 18:24",
+      "status": "栏目可读",
+      "url": "https://www.rongcheng.gov.cn/col/col40501/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "威海",
+      "area": "荣成市",
+      "name": "招考信息",
+      "checked": "2026-12-31 18:14",
+      "status": "栏目可读",
+      "url": "http://www.rongcheng.gov.cn/"
+    },
+    {
+      "province": "山东",
+      "city": "威海",
+      "area": "乳山市",
+      "name": "通知公告",
+      "checked": "2026-12-31 18:31",
+      "status": "栏目可读",
+      "url": "http://www.rushan.gov.cn/col/col68544/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "威海",
+      "area": "乳山市",
+      "name": "招聘公告",
+      "checked": "2026-12-31 18:15",
+      "status": "栏目可读",
+      "url": "http://www.rushan.gov.cn/col/col79883/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "潍坊",
+      "area": "市级",
+      "name": "人社通知公告",
+      "checked": "2026-12-31 18:24",
+      "status": "栏目可读",
+      "url": "https://rsj.weifang.gov.cn/rsjzxzx/rsjtzgg/"
+    },
+    {
+      "province": "山东",
+      "city": "潍坊",
+      "area": "潍城区",
+      "name": "通知公告",
+      "checked": "2026-12-31 18:31",
+      "status": "栏目可读",
+      "url": "http://www.weicheng.gov.cn/WCQZWGK/tzgggs.html"
+    },
+    {
+      "province": "山东",
+      "city": "潍坊",
+      "area": "寒亭区",
+      "name": "门户首页",
+      "checked": "2026-12-31 18:14",
+      "status": "仅能打开首页",
+      "url": "http://www.hanting.gov.cn/"
+    },
+    {
+      "province": "山东",
+      "city": "潍坊",
+      "area": "寒亭区",
+      "name": "公告公示",
+      "checked": "2026-12-31 18:15",
+      "status": "待核",
+      "url": "http://www.hanting.gov.cn/htlist/?gggs"
+    },
+    {
+      "province": "山东",
+      "city": "潍坊",
+      "area": "坊子区",
+      "name": "公示公告",
+      "checked": "2026-12-31 18:31",
+      "status": "栏目可读",
+      "url": "http://www.fangzi.gov.cn/gsgg/"
+    },
+    {
+      "province": "山东",
+      "city": "潍坊",
+      "area": "奎文区",
+      "name": "通知公告",
+      "checked": "2026-12-31 18:24",
+      "status": "栏目可读",
+      "url": "https://www.kuiwen.gov.cn/kwlist?ch=2"
+    },
+    {
+      "province": "山东",
+      "city": "潍坊",
+      "area": "青州市",
+      "name": "门户首页",
+      "checked": "2026-12-31 18:14",
+      "status": "仅能打开首页",
+      "url": "http://www.qingzhou.gov.cn/"
+    },
+    {
+      "province": "山东",
+      "city": "潍坊",
+      "area": "诸城市",
+      "name": "通知公告",
+      "checked": "2026-12-31 18:31",
+      "status": "栏目可读",
+      "url": "http://www.zhucheng.gov.cn/zcdt_1/tzgg/"
+    },
+    {
+      "province": "山东",
+      "city": "潍坊",
+      "area": "寿光市",
+      "name": "公示公告",
+      "checked": "2026-12-31 18:24",
+      "status": "栏目可读",
+      "url": "https://www.shouguang.gov.cn/news/gsgg/"
+    },
+    {
+      "province": "山东",
+      "city": "潍坊",
+      "area": "寿光市",
+      "name": "招聘信息",
+      "checked": "2026-12-31 18:24",
+      "status": "栏目可读",
+      "url": "https://www.shouguang.gov.cn/sgrsj/ztzl/sydwzp/"
+    },
+    {
+      "province": "山东",
+      "city": "潍坊",
+      "area": "寿光市",
+      "name": "人事信息",
+      "checked": "2026-12-31 18:24",
+      "status": "栏目可读",
+      "url": "https://www.shouguang.gov.cn/zwgk/3933/3959/index_11558.html"
+    },
+    {
+      "province": "山东",
+      "city": "潍坊",
+      "area": "安丘市",
+      "name": "公告公示",
+      "checked": "2026-12-31 18:31",
+      "status": "栏目可读",
+      "url": "http://www.anqiu.gov.cn/yw/gggs/"
+    },
+    {
+      "province": "山东",
+      "city": "潍坊",
+      "area": "高密市",
+      "name": "门户首页",
+      "checked": "2026-12-31 18:14",
+      "status": "仅能打开首页",
+      "url": "http://www.gaomi.gov.cn/"
+    },
+    {
+      "province": "山东",
+      "city": "潍坊",
+      "area": "昌邑市",
+      "name": "通知公告",
+      "checked": "2026-12-31 18:31",
+      "status": "栏目可读",
+      "url": "http://www.changyi.gov.cn/cydt/tzgg/"
+    },
+    {
+      "province": "山东",
+      "city": "潍坊",
+      "area": "临朐县",
+      "name": "通知公告",
+      "checked": "2026-12-31 18:24",
+      "status": "栏目可读",
+      "url": "http://www.linqu.gov.cn/lqdt/tzgg/"
+    },
+    {
+      "province": "山东",
+      "city": "潍坊",
+      "area": "昌乐县",
+      "name": "门户首页",
+      "checked": "2026-12-31 18:14",
+      "status": "未读到",
+      "url": "http://www.changle.gov.cn/"
+    },
+    {
+      "province": "山东",
+      "city": "日照",
+      "area": "市级",
+      "name": "事业单位公开招聘",
+      "checked": "2026-12-31 18:24",
+      "status": "栏目可读",
+      "url": "http://hrss.rizhao.gov.cn/col/col33298/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "日照",
+      "area": "市级",
+      "name": "通知公告",
+      "checked": "2026-12-31 18:15",
+      "status": "栏目可读",
+      "url": "http://www.rizhao.gov.cn/col/col207870/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "日照",
+      "area": "市级",
+      "name": "招考招聘",
+      "checked": "2026-12-31 18:25",
+      "status": "栏目可读",
+      "url": "http://hrss.rizhao.gov.cn/col/col31320/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "日照",
+      "area": "东港区",
+      "name": "通知公告",
+      "checked": "2026-12-31 18:15",
+      "status": "栏目可读",
+      "url": "http://www.rzdonggang.gov.cn/col/col33467/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "日照",
+      "area": "岚山区",
+      "name": "政务公告",
+      "checked": "2026-12-31 18:15",
+      "status": "栏目可读",
+      "url": "http://www.rzlanshan.gov.cn/col/col32573/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "日照",
+      "area": "岚山区",
+      "name": "招考招聘",
+      "checked": "2026-12-31 18:15",
+      "status": "栏目可读",
+      "url": "http://www.rzlanshan.gov.cn/col/col32659/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "日照",
+      "area": "五莲县",
+      "name": "通知公告",
+      "checked": "2026-12-31 18:19",
+      "status": "栏目可读",
+      "url": "http://www.wulian.gov.cn/col/col32413/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "日照",
+      "area": "莒县",
+      "name": "公告公示",
+      "checked": "2026-12-31 18:15",
+      "status": "栏目可读",
+      "url": "http://www.juxian.gov.cn/col/col163432/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "日照",
+      "area": "莒县",
+      "name": "招考招录",
+      "checked": "2026-12-31 18:31",
+      "status": "栏目可读",
+      "url": "http://www.juxian.gov.cn/col/col163424/index.html?number=JU0014"
+    },
+    {
+      "province": "山东",
+      "city": "临沂",
+      "area": "市级",
+      "name": "事业单位公开招聘",
+      "checked": "2026-12-31 18:25",
+      "status": "栏目可读",
+      "url": "https://rsj.linyi.gov.cn/index/kstd/sydwgkzp.htm"
+    },
+    {
+      "province": "山东",
+      "city": "临沂",
+      "area": "市级",
+      "name": "公示公告",
+      "checked": "2026-12-31 18:25",
+      "status": "栏目可读",
+      "url": "https://www.linyi.gov.cn/xw/gsgg.htm"
+    },
+    {
+      "province": "山东",
+      "city": "临沂",
+      "area": "兰山区",
+      "name": "通知公告",
+      "checked": "2026-12-31 18:31",
+      "status": "栏目可读",
+      "url": "http://www.lyls.gov.cn/xw/tzgg.htm"
+    },
+    {
+      "province": "山东",
+      "city": "临沂",
+      "area": "兰山区",
+      "name": "招考招聘",
+      "checked": "2026-12-31 18:31",
+      "status": "栏目可读",
+      "url": "http://www.lyls.gov.cn/xw/zkzp.htm"
+    },
+    {
+      "province": "山东",
+      "city": "临沂",
+      "area": "罗庄区",
+      "name": "公示公告",
+      "checked": "2026-12-31 18:31",
+      "status": "栏目可读",
+      "url": "http://www.luozhuang.gov.cn/zwyw/tzgg.htm"
+    },
+    {
+      "province": "山东",
+      "city": "临沂",
+      "area": "河东区",
+      "name": "通知公告",
+      "checked": "2026-12-31 18:31",
+      "status": "栏目可读",
+      "url": "http://www.hedong.gov.cn/tzgg.htm"
+    },
+    {
+      "province": "山东",
+      "city": "临沂",
+      "area": "沂南县",
+      "name": "通知公告",
+      "checked": "2026-12-31 18:31",
+      "status": "栏目可读",
+      "url": "http://www.yinan.gov.cn/xwzx/zwxw1/tzgg.htm"
+    },
+    {
+      "province": "山东",
+      "city": "临沂",
+      "area": "郯城县",
+      "name": "公示公告",
+      "checked": "2026-12-31 18:31",
+      "status": "栏目可读",
+      "url": "http://www.tancheng.gov.cn/zwyw/gsgg.htm"
+    },
+    {
+      "province": "山东",
+      "city": "临沂",
+      "area": "郯城县",
+      "name": "政府信息公开",
+      "checked": "2026-12-31 18:31",
+      "status": "栏目可读",
+      "url": "http://www.tancheng.gov.cn/zfxxgkpt/xzbmxxgk/xxgkml/gsgg.htm"
+    },
+    {
+      "province": "山东",
+      "city": "临沂",
+      "area": "沂水县",
+      "name": "事业单位招聘",
+      "checked": "2026-12-31 18:25",
+      "status": "栏目可读",
+      "url": "http://www.yishui.gov.cn/zwgk1/ztzl/rsxxgk/sydwzp.htm"
+    },
+    {
+      "province": "山东",
+      "city": "临沂",
+      "area": "沂水县",
+      "name": "人事信息",
+      "checked": "2026-12-31 18:25",
+      "status": "栏目可读",
+      "url": "http://www.yishui.gov.cn/zwgk1/ztzl/rsxxgk.htm"
+    },
+    {
+      "province": "山东",
+      "city": "临沂",
+      "area": "沂水县",
+      "name": "其他招考招聘信息",
+      "checked": "2026-12-31 18:25",
+      "status": "栏目可读",
+      "url": "http://www.yishui.gov.cn/zwgk1/ztzl/rsxxgk/qtzkzpxx.htm"
+    },
+    {
+      "province": "山东",
+      "city": "临沂",
+      "area": "兰陵县",
+      "name": "通知公告",
+      "checked": "2026-12-31 18:25",
+      "status": "栏目可读",
+      "url": "http://www.lanling.gov.cn/xw/tzgg.htm"
+    },
+    {
+      "province": "山东",
+      "city": "临沂",
+      "area": "费县",
+      "name": "通知公告",
+      "checked": "2026-12-31 18:31",
+      "status": "栏目可读",
+      "url": "http://www.feixian.gov.cn/xwzx/tzgg.htm"
+    },
+    {
+      "province": "山东",
+      "city": "临沂",
+      "area": "平邑县",
+      "name": "公示公告",
+      "checked": "2026-12-31 18:31",
+      "status": "栏目可读",
+      "url": "http://www.pingyi.gov.cn/index/xwxx/gsgg.htm"
+    },
+    {
+      "province": "山东",
+      "city": "临沂",
+      "area": "莒南县",
+      "name": "公示公告",
+      "checked": "2026-12-31 18:31",
+      "status": "栏目可读",
+      "url": "http://www.junan.gov.cn/gk/zfxxgk/fdzdgknr/gggs.htm"
+    },
+    {
+      "province": "山东",
+      "city": "临沂",
+      "area": "莒南县",
+      "name": "通知公告",
+      "checked": "2026-12-31 18:31",
+      "status": "栏目可读",
+      "url": "http://www.junan.gov.cn/gk/zfxxgk/fdzdgknr/gggs/tzgg.htm"
+    },
+    {
+      "province": "山东",
+      "city": "临沂",
+      "area": "蒙阴县",
+      "name": "公示公告",
+      "checked": "2026-12-31 18:31",
+      "status": "栏目可读",
+      "url": "http://www.mengyin.gov.cn/gk/tzgg.htm"
+    },
+    {
+      "province": "山东",
+      "city": "临沂",
+      "area": "临沭县",
+      "name": "公示公告",
+      "checked": "2026-12-31 18:25",
+      "status": "栏目可读",
+      "url": "https://www.linshu.gov.cn/yw/gsgg.htm"
+    },
+    {
+      "province": "山东",
+      "city": "东营",
+      "area": "市级",
+      "name": "事业单位公开招聘",
+      "checked": "2026-12-31 18:15",
+      "status": "栏目可读",
+      "url": "http://dylss.dongying.gov.cn/col/col112240/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "东营",
+      "area": "市级",
+      "name": "通知公告",
+      "checked": "2026-12-31 18:15",
+      "status": "栏目可读",
+      "url": "http://www.dongying.gov.cn/col/col38799/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "东营",
+      "area": "市级",
+      "name": "公务员招考",
+      "checked": "2026-12-31 18:31",
+      "status": "栏目可读",
+      "url": "http://www.dongying.gov.cn/col/col242538/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "东营",
+      "area": "市级",
+      "name": "人社公告",
+      "checked": "2026-12-31 18:15",
+      "status": "栏目可读",
+      "url": "http://dylss.dongying.gov.cn/col/col39508/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "东营",
+      "area": "东营区",
+      "name": "东营区事业单位招聘考试专栏",
+      "checked": "2026-12-31 18:31",
+      "status": "栏目可读",
+      "url": "http://www.dyq.gov.cn/col/col40990/index.html?vc_xxgkarea=00450726-3&jh=263&number=DQ08"
+    },
+    {
+      "province": "山东",
+      "city": "东营",
+      "area": "河口区",
+      "name": "政务公开",
+      "checked": "2026-12-31 18:31",
+      "status": "栏目可读",
+      "url": "http://www.hekou.gov.cn/col/col37066/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "东营",
+      "area": "河口区",
+      "name": "公示公告",
+      "checked": "2026-12-31 18:31",
+      "status": "栏目可读",
+      "url": "http://www.hekou.gov.cn/col/col38763/index.html?vc_xxgkarea=4509322&jh=263&number=H2904"
+    },
+    {
+      "province": "山东",
+      "city": "东营",
+      "area": "垦利区",
+      "name": "企事业单位人才引进",
+      "checked": "2026-12-31 18:15",
+      "status": "栏目可读",
+      "url": "http://www.kenli.gov.cn/col/col259464/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "东营",
+      "area": "垦利区",
+      "name": "企事业单位招聘考试",
+      "checked": "2026-12-31 18:17",
+      "status": "栏目可读",
+      "url": "http://www.kenli.gov.cn/col/col251145/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "东营",
+      "area": "垦利区",
+      "name": "通知公告",
+      "checked": "2026-12-31 18:15",
+      "status": "栏目可读",
+      "url": "http://www.kenli.gov.cn/col/col39604/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "东营",
+      "area": "利津县",
+      "name": "通知公告",
+      "checked": "2026-12-31 18:15",
+      "status": "栏目可读",
+      "url": "http://www.lijin.gov.cn/col/col37305/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "东营",
+      "area": "广饶县",
+      "name": "公告公示",
+      "checked": "2026-12-31 18:15",
+      "status": "栏目可读",
+      "url": "http://www.guangrao.gov.cn/col/col39943/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "滨州",
+      "area": "市级",
+      "name": "事业单位公开招聘",
+      "checked": "2026-12-31 18:15",
+      "status": "栏目可读",
+      "url": "http://rs.binzhou.gov.cn/col/col258222/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "滨州",
+      "area": "市级",
+      "name": "通知公告",
+      "checked": "2026-12-31 18:15",
+      "status": "栏目可读",
+      "url": "http://www.binzhou.gov.cn/col/col356640/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "滨州",
+      "area": "市级",
+      "name": "人社通知公告",
+      "checked": "2026-12-31 18:15",
+      "status": "栏目可读",
+      "url": "http://rs.binzhou.gov.cn/col/col120545/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "滨州",
+      "area": "滨城区",
+      "name": "通知公告",
+      "checked": "2026-12-31 18:15",
+      "status": "栏目可读",
+      "url": "http://www.bincheng.gov.cn/col/col117993/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "滨州",
+      "area": "沾化区",
+      "name": "通知公告",
+      "checked": "2026-12-31 18:15",
+      "status": "栏目可读",
+      "url": "http://www.zhanhua.gov.cn/col/col118071/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "滨州",
+      "area": "惠民县",
+      "name": "通知公告",
+      "checked": "2026-12-31 18:15",
+      "status": "栏目可读",
+      "url": "http://www.huimin.gov.cn/col/col118127/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "滨州",
+      "area": "阳信县",
+      "name": "通知公告",
+      "checked": "2026-12-31 18:15",
+      "status": "栏目可读",
+      "url": "http://www.yangxin.gov.cn/col/col118189/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "滨州",
+      "area": "无棣县",
+      "name": "通知公告",
+      "checked": "2026-12-31 18:15",
+      "status": "栏目可读",
+      "url": "http://www.wudi.gov.cn/col/col118240/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "滨州",
+      "area": "博兴县",
+      "name": "通知公告",
+      "checked": "2026-12-31 18:15",
+      "status": "栏目可读",
+      "url": "http://www.boxing.gov.cn/col/col117915/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "滨州",
+      "area": "邹平市",
+      "name": "通知公告",
+      "checked": "2026-12-31 18:15",
+      "status": "栏目可读",
+      "url": "http://www.zouping.gov.cn/col/col118292/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "烟台",
+      "area": "黄渤海新区",
+      "name": "事业单位招聘",
+      "checked": "2026-12-31 18:25",
+      "status": "栏目可读",
+      "url": "https://www.yeda.gov.cn/col/col33801/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "烟台",
+      "area": "黄渤海新区",
+      "name": "教师招聘",
+      "checked": "2026-12-31 18:25",
+      "status": "栏目可读",
+      "url": "https://www.yeda.gov.cn/col/col117878/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "淄博",
+      "area": "淄川区",
+      "name": "通知公告",
+      "checked": "2026-12-31 18:23",
+      "status": "栏目可读",
+      "url": "http://www.zichuan.gov.cn/col/col4627/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "淄博",
+      "area": "淄川区",
+      "name": "淄川区事业单位招聘",
+      "checked": "2026-12-31 18:31",
+      "status": "栏目可读",
+      "url": "http://www.zichuan.gov.cn/gongkai/channel_c_5f9f696d489871774b4da7e4_n_1605765548.6494/"
+    },
+    {
+      "province": "山东",
+      "city": "淄博",
+      "area": "博山区",
+      "name": "通知公告",
+      "checked": "2026-12-31 18:23",
+      "status": "栏目可读",
+      "url": "http://www.boshan.gov.cn/col/col4428/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "淄博",
+      "area": "临淄区",
+      "name": "通知公告",
+      "checked": "2026-12-31 18:23",
+      "status": "栏目可读",
+      "url": "http://www.linzi.gov.cn/col/col5304/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "淄博",
+      "area": "周村区",
+      "name": "通知公告",
+      "checked": "2026-12-31 18:23",
+      "status": "栏目可读",
+      "url": "http://www.zhoucun.gov.cn/col/col5352/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "淄博",
+      "area": "周村区",
+      "name": "事业单位考试招聘",
+      "checked": "2026-12-31 18:31",
+      "status": "栏目可读",
+      "url": "http://www.zhoucun.gov.cn/gongkai/channel_c_5f9f696d489871774b4da7ec_n_1605682154.3231/"
+    },
+    {
+      "province": "山东",
+      "city": "淄博",
+      "area": "桓台县",
+      "name": "通知公告：",
+      "checked": "2026-12-31 18:23",
+      "status": "栏目可读",
+      "url": "http://www.huantai.gov.cn/col/col4861/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "淄博",
+      "area": "高青县",
+      "name": "通知公告",
+      "checked": "2026-12-31 18:23",
+      "status": "栏目可读",
+      "url": "http://www.gaoqing.gov.cn/col/col4600/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "济宁",
+      "area": "任城区",
+      "name": "人才引进",
+      "checked": "2026-12-31 18:23",
+      "status": "栏目可读",
+      "url": "http://www.rencheng.gov.cn/col/col77207/index.html?number=RCA1002"
+    },
+    {
+      "province": "山东",
+      "city": "济宁",
+      "area": "鱼台县",
+      "name": "事业单位公开招聘更多",
+      "checked": "2026-12-31 18:31",
+      "status": "栏目可读",
+      "url": "http://www.yutai.gov.cn/col/col103837/index.html?vc_xxgkarea=jnsytx&number=YTA010201&jh=263"
+    },
+    {
+      "province": "山东",
+      "city": "济宁",
+      "area": "金乡县",
+      "name": "公告公示",
+      "checked": "2026-12-31 18:23",
+      "status": "栏目可读",
+      "url": "http://www.jinxiang.gov.cn/col/col26409/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "济宁",
+      "area": "金乡县",
+      "name": "公开招聘",
+      "checked": "2026-12-31 18:31",
+      "status": "栏目可读",
+      "url": "http://www.jinxiang.gov.cn/col/col71185/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "济宁",
+      "area": "金乡县",
+      "name": "人事考试信息查询",
+      "checked": "2026-12-31 18:25",
+      "status": "栏目可读",
+      "url": "http://hrss.shandong.gov.cn/rsks/"
+    },
+    {
+      "province": "山东",
+      "city": "济宁",
+      "area": "嘉祥县",
+      "name": "通知公告",
+      "checked": "2026-12-31 18:31",
+      "status": "栏目可读",
+      "url": "http://www.jiaxiang.gov.cn/col/col25965/index.html?number=J45&jh=263"
+    },
+    {
+      "province": "山东",
+      "city": "泰安",
+      "area": "岱岳区",
+      "name": "公开招聘",
+      "checked": "2026-12-31 18:23",
+      "status": "栏目可读",
+      "url": "http://www.daiyue.gov.cn/col/col47154/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "泰安",
+      "area": "岱岳区",
+      "name": "公示公告",
+      "checked": "2026-12-31 18:23",
+      "status": "栏目可读",
+      "url": "http://www.daiyue.gov.cn/col/col347579/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "泰安",
+      "area": "岱岳区",
+      "name": "公开招聘",
+      "checked": "2026-12-31 18:23",
+      "status": "栏目可读",
+      "url": "http://www.daiyue.gov.cn/col/col47154/index.html?number=TAB4902"
+    },
+    {
+      "province": "山东",
+      "city": "泰安",
+      "area": "新泰市",
+      "name": "通知公告",
+      "checked": "2026-12-31 18:23",
+      "status": "栏目可读",
+      "url": "http://www.xintai.gov.cn/col/col47996/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "泰安",
+      "area": "东平县",
+      "name": "通知公告",
+      "checked": "2026-12-31 18:23",
+      "status": "栏目可读",
+      "url": "http://www.dongping.gov.cn/col/col65248/index.html?number=TAC09"
+    },
+    {
+      "province": "山东",
+      "city": "德州",
+      "area": "德城区",
+      "name": "最新信息公开 人事信息 会议公开",
+      "checked": "2026-12-31 18:31",
+      "status": "栏目可读",
+      "url": "http://www.decheng.gov.cn/n30631877/n32460833/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "德州",
+      "area": "德城区",
+      "name": "最新信息公开 人事信息 会议公开",
+      "checked": "2026-12-31 18:23",
+      "status": "栏目可读",
+      "url": "http://www.decheng.gov.cn/n30631877/n49598364/n49600792/n49718592/n49718607/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "德州",
+      "area": "陵城区",
+      "name": "通知公告",
+      "checked": "2026-12-31 18:31",
+      "status": "栏目可读",
+      "url": "http://www.dzlc.gov.cn/n30888572/n31109385/n31125884/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "德州",
+      "area": "乐陵市",
+      "name": "通知公告",
+      "checked": "2026-12-31 18:31",
+      "status": "栏目可读",
+      "url": "http://www.laoling.gov.cn/n30203422/n30204105/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "德州",
+      "area": "禹城市",
+      "name": "通知公告",
+      "checked": "2026-12-31 18:31",
+      "status": "栏目可读",
+      "url": "http://www.yuchengshi.gov.cn/n57388147/n57394155/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "德州",
+      "area": "禹城市",
+      "name": "人事信息",
+      "checked": "2026-12-31 18:31",
+      "status": "栏目可读",
+      "url": "http://www.yuchengshi.gov.cn/n54811230/n54811290/n54811348/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "德州",
+      "area": "宁津县",
+      "name": "通知公告",
+      "checked": "2026-12-31 18:31",
+      "status": "栏目可读",
+      "url": "http://www.sdningjin.gov.cn/n51633263/n51633286/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "德州",
+      "area": "宁津县",
+      "name": "事业单位招考信息",
+      "checked": "2026-12-31 18:31",
+      "status": "栏目可读",
+      "url": "http://www.sdningjin.gov.cn/n50593881/n50593903/n50593937/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "德州",
+      "area": "平原县",
+      "name": "通知公告",
+      "checked": "2026-12-31 18:25",
+      "status": "栏目可读",
+      "url": "http://www.zgpingyuan.gov.cn/n30446770/n84207328/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "德州",
+      "area": "夏津县",
+      "name": "通知公告",
+      "checked": "2026-12-31 18:31",
+      "status": "栏目可读",
+      "url": "http://www.xiajin.gov.cn/n31121408/n31122705/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "济宁",
+      "area": "市级",
+      "name": "济宁市事业单位招聘",
+      "checked": "2026-12-31 18:25",
+      "status": "栏目可读",
+      "url": "https://hrss.jining.gov.cn/col/col71291/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "德州",
+      "area": "市级",
+      "name": "德州市事业单位招考",
+      "checked": "2026-12-31 18:25",
+      "status": "栏目可读",
+      "url": "http://hrss.dezhou.gov.cn/n49554914/n49555085/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "淄博",
+      "area": "市级",
+      "name": "淄博事业单位动态汇总",
+      "checked": "2026-12-31 18:25",
+      "status": "栏目可读",
+      "url": "https://hrss.zibo.gov.cn/art/2024/3/7/art_2387_2049085.html"
+    },
+    {
+      "province": "山东",
+      "city": "枣庄",
+      "area": "市级",
+      "name": "枣庄市直事业单位招聘信息",
+      "checked": "2026-12-31 18:32",
+      "status": "栏目可读",
+      "url": "http://zzhrss.zaozhuang.gov.cn/ztzl/sydwgkzpzt/zpxx/"
+    },
+    {
+      "province": "山东",
+      "city": "枣庄",
+      "area": "市级",
+      "name": "枣庄市人社局通知公告",
+      "checked": "2026-12-31 18:32",
+      "status": "栏目可读",
+      "url": "http://zzhrss.zaozhuang.gov.cn/ywdt/tzgg/"
+    },
+    {
+      "province": "山东",
+      "city": "枣庄",
+      "area": "市级",
+      "name": "枣庄市教育局公告公示",
+      "checked": "2026-12-31 18:32",
+      "status": "栏目可读",
+      "url": "http://edu.zaozhuang.gov.cn/xxgk/gggs/"
+    },
+    {
+      "province": "山东",
+      "city": "枣庄",
+      "area": "市级",
+      "name": "枣庄市教育局直属教师招聘",
+      "checked": "2026-12-31 18:31",
+      "status": "栏目可读",
+      "url": "http://edu.zaozhuang.gov.cn/jyzt/jzsxxjszp/"
+    },
+    {
+      "province": "山东",
+      "city": "枣庄",
+      "area": "台儿庄区",
+      "name": "台儿庄区通知公告",
+      "checked": "2026-12-31 18:31",
+      "status": "栏目可读",
+      "url": "http://www.tez.gov.cn/xwzx/tzgg/"
+    },
+    {
+      "province": "山东",
+      "city": "枣庄",
+      "area": "峄城区",
+      "name": "峄城区通知公告",
+      "checked": "2026-12-31 18:31",
+      "status": "栏目可读",
+      "url": "http://www.ycq.gov.cn/ywdt/tzgg/"
+    },
+    {
+      "province": "山东",
+      "city": "枣庄",
+      "area": "滕州市",
+      "name": "滕州市人社局公告通知",
+      "checked": "2026-12-31 18:32",
+      "status": "栏目可读",
+      "url": "http://www.tengzhou.gov.cn/zzq/zfbm/rsj/ggtz/"
+    },
+    {
+      "province": "山东",
+      "city": "枣庄",
+      "area": "滕州市",
+      "name": "滕州市教体局公告通知",
+      "checked": "2026-12-31 18:31",
+      "status": "栏目可读",
+      "url": "http://www.tengzhou.gov.cn/zzq/zfbm/jyhtyj/ggtz/"
+    },
+    {
+      "province": "山东",
+      "city": "枣庄",
+      "area": "高新区",
+      "name": "枣庄高新区通知公告",
+      "checked": "2026-12-31 18:31",
+      "status": "栏目可读",
+      "url": "http://www.zzctp.gov.cn/tzgg/"
+    },
+    {
+      "province": "山东",
+      "city": "枣庄",
+      "area": "市级",
+      "name": "枣庄学院人事处",
+      "checked": "2026-12-31 18:23",
+      "status": "栏目可读",
+      "url": "https://rsc.uzz.edu.cn/"
+    },
+    {
+      "province": "山东",
+      "city": "枣庄",
+      "area": "市级",
+      "name": "枣庄学院公开招聘",
+      "checked": "2026-12-31 18:25",
+      "status": "栏目可读",
+      "url": "https://rsc.uzz.edu.cn/gkzp.htm"
+    },
+    {
+      "province": "山东",
+      "city": "淄博",
+      "area": "淄川区",
+      "name": "事业单位招聘",
+      "checked": "2026-12-31 18:25",
+      "status": "栏目可读",
+      "url": "http://hrss.zibo.gov.cn/col/col2387/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "淄博",
+      "area": "博山区",
+      "name": "企事业单位招聘",
+      "checked": "2026-12-31 18:31",
+      "status": "栏目可读",
+      "url": "http://www.boshan.gov.cn/gongkai/channel_c_5f9f696d489871774b4da7e7_n_1605682024.36/"
+    },
+    {
+      "province": "山东",
+      "city": "济宁",
+      "area": "任城区",
+      "name": "事业单位公开招聘",
+      "checked": "2026-12-31 18:23",
+      "status": "栏目可读",
+      "url": "http://www.rencheng.gov.cn/col/col72499/index.html?number=RCA1002"
+    },
+    {
+      "province": "山东",
+      "city": "德州",
+      "area": "陵城区",
+      "name": "公务员招考",
+      "checked": "2026-12-31 18:23",
+      "status": "栏目可读",
+      "url": "http://www.dzlc.gov.cn/n55189606/n55189618/n55189890/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "济南",
+      "area": "济阳区",
+      "name": "通知公告：",
+      "checked": "2026-12-31 18:26",
+      "status": "栏目可读",
+      "url": "http://www.jiyang.gov.cn/col/col16653/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "济南",
+      "area": "市级",
+      "name": "济南事业单位公开招聘",
+      "checked": "2026-12-31 18:26",
+      "status": "栏目可读",
+      "url": "https://jnhrss.jinan.gov.cn/col/col18625/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "济南",
+      "area": "市级",
+      "name": "济南教育局教师招聘",
+      "checked": "2026-12-31 18:26",
+      "status": "栏目可读",
+      "url": "https://jnedu.jinan.gov.cn/col/col19032/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "菏泽",
+      "area": "牡丹区",
+      "name": "通知公告",
+      "checked": "2026-12-31 18:23",
+      "status": "栏目可读",
+      "url": "http://www.mudan.gov.cn/mdlist/?ch=通知公告"
+    },
+    {
+      "province": "山东",
+      "city": "菏泽",
+      "area": "定陶区",
+      "name": "通知公告",
+      "checked": "2026-12-31 18:23",
+      "status": "栏目可读",
+      "url": "http://www.dingtao.gov.cn/dtlby/?pid=1767357919680151553&catas=1767357919860506624"
+    },
+    {
+      "province": "山东",
+      "city": "菏泽",
+      "area": "定陶区",
+      "name": "事业单位招聘",
+      "checked": "2026-12-31 18:23",
+      "status": "栏目可读",
+      "url": "http://www.dingtao.gov.cn/dtlby/?pid=1767357928072953856&catas=1767357928156839936"
+    },
+    {
+      "province": "山东",
+      "city": "菏泽",
+      "area": "曹县",
+      "name": "通知公告",
+      "checked": "2026-12-31 18:23",
+      "status": "栏目可读",
+      "url": "http://www.caoxian.gov.cn/cxlist/?catas=1590299564160716800"
+    },
+    {
+      "province": "山东",
+      "city": "菏泽",
+      "area": "单县",
+      "name": "通知公告",
+      "checked": "2026-12-31 18:23",
+      "status": "栏目可读",
+      "url": "http://www.shanxian.gov.cn/sxlbzs/index.html?name=通知公告"
+    },
+    {
+      "province": "山东",
+      "city": "菏泽",
+      "area": "成武县",
+      "name": "通知公告",
+      "checked": "2026-12-31 18:23",
+      "status": "栏目可读",
+      "url": "http://www.chengwu.gov.cn/cwlbzs/index.html?name=通知公告"
+    },
+    {
+      "province": "山东",
+      "city": "菏泽",
+      "area": "巨野县",
+      "name": "通知公告",
+      "checked": "2026-12-31 18:23",
+      "status": "栏目可读",
+      "url": "http://www.juye.gov.cn/jylist/?ch=通知公告"
+    },
+    {
+      "province": "山东",
+      "city": "菏泽",
+      "area": "郓城县",
+      "name": "通知公告",
+      "checked": "2026-12-31 18:23",
+      "status": "栏目可读",
+      "url": "http://www.cnyc.gov.cn/ycx_list/?ch=通知公告"
+    },
+    {
+      "province": "山东",
+      "city": "菏泽",
+      "area": "鄄城县",
+      "name": "通知公告",
+      "checked": "2026-12-31 18:23",
+      "status": "栏目可读",
+      "url": "http://www.juancheng.gov.cn/jclist/?ch=通知公告"
+    },
+    {
+      "province": "山东",
+      "city": "菏泽",
+      "area": "东明县",
+      "name": "通知公告",
+      "checked": "2026-12-31 18:23",
+      "status": "栏目可读",
+      "url": "http://www.dmzf.gov.cn/dmx_list/?ch=通知公告"
+    },
+    {
+      "province": "山东",
+      "city": "菏泽",
+      "area": "市级",
+      "name": "菏泽市人社局",
+      "checked": "2026-12-31 18:23",
+      "status": "栏目可读",
+      "url": "http://hzrsj.heze.gov.cn/rslist/?catas=1582925303477571584"
+    },
+    {
+      "province": "山东",
+      "city": "济南",
+      "area": "天桥区",
+      "name": "通知公告更多",
+      "checked": "2026-12-31 18:23",
+      "status": "栏目可读",
+      "url": "http://www.tianqiao.gov.cn/col/col19174/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "济南",
+      "area": "天桥区",
+      "name": "公示公告更多",
+      "checked": "2026-12-31 18:23",
+      "status": "栏目可读",
+      "url": "http://www.tianqiao.gov.cn/col/col45518/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "济南",
+      "area": "长清区",
+      "name": "公告公示",
+      "checked": "2026-12-31 18:23",
+      "status": "栏目可读",
+      "url": "http://www.jncq.gov.cn/col/col21721/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "济南",
+      "area": "章丘区",
+      "name": "通知公告",
+      "checked": "2026-12-31 18:23",
+      "status": "栏目可读",
+      "url": "http://www.jnzq.gov.cn/col/col21750/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "济南",
+      "area": "莱芜区",
+      "name": "公示公告更多",
+      "checked": "2026-12-31 18:23",
+      "status": "栏目可读",
+      "url": "http://www.laiwu.gov.cn/col/col35262/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "济南",
+      "area": "钢城区",
+      "name": "通知公告",
+      "checked": "2026-12-31 18:23",
+      "status": "栏目可读",
+      "url": "http://www.gangcheng.gov.cn/col/col34240/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "济南",
+      "area": "平阴县",
+      "name": "通知公告",
+      "checked": "2026-12-31 18:23",
+      "status": "栏目可读",
+      "url": "http://www.pingyin.gov.cn/col/col15524/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "济南",
+      "area": "平阴县",
+      "name": "人社招聘信息专栏",
+      "checked": "2026-12-31 18:23",
+      "status": "栏目可读",
+      "url": "http://www.pingyin.gov.cn/col/col50374/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "济南",
+      "area": "商河县",
+      "name": "通知公告",
+      "checked": "2026-12-31 18:23",
+      "status": "栏目可读",
+      "url": "http://www.shanghe.gov.cn/col/col22822/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "枣庄",
+      "area": "市级",
+      "name": "政府招考目录",
+      "checked": "2026-12-31 18:23",
+      "status": "栏目可读",
+      "url": "http://www.zaozhuang.gov.cn/index_3508.html?ClassInfoId=556"
+    },
+    {
+      "province": "山东",
+      "city": "枣庄",
+      "area": "市中区",
+      "name": "政府招考目录",
+      "checked": "2026-12-31 18:23",
+      "status": "栏目可读",
+      "url": "http://www.zzszq.gov.cn/index_3720.html?ClassInfoId=4045"
+    },
+    {
+      "province": "山东",
+      "city": "枣庄",
+      "area": "薛城区",
+      "name": "政府招考目录",
+      "checked": "2026-12-31 18:23",
+      "status": "栏目可读",
+      "url": "http://www.xuecheng.gov.cn/index_5467.html?ClassInfoId=4851"
+    },
+    {
+      "province": "山东",
+      "city": "枣庄",
+      "area": "山亭区",
+      "name": "政府招考目录",
+      "checked": "2026-12-31 18:23",
+      "status": "栏目可读",
+      "url": "http://www.shanting.gov.cn/index_3721.html?ClassInfoId=5448"
+    },
+    {
+      "province": "山东",
+      "city": "枣庄",
+      "area": "峄城区",
+      "name": "政府招考目录",
+      "checked": "2026-12-31 18:23",
+      "status": "栏目可读",
+      "url": "http://www.ycq.gov.cn/index_6356.html?ClassInfoId=7539"
+    },
+    {
+      "province": "山东",
+      "city": "枣庄",
+      "area": "滕州市",
+      "name": "政府招考目录",
+      "checked": "2026-12-31 18:23",
+      "status": "栏目可读",
+      "url": "http://www.tengzhou.gov.cn/index_5822.html?ClassInfoId=4160"
+    },
+    {
+      "province": "山东",
+      "city": "枣庄",
+      "area": "台儿庄区",
+      "name": "政府招考目录",
+      "checked": "2026-12-31 18:23",
+      "status": "栏目可读",
+      "url": "http://www.tez.gov.cn/index_5609.html?ClassInfoId=1628"
+    },
+    {
+      "province": "山东",
+      "city": "济南",
+      "area": "历下区",
+      "name": "政府门户",
+      "checked": "2026-12-31 18:23",
+      "status": "仅能打开首页",
+      "url": "http://www.lixia.gov.cn/"
+    },
+    {
+      "province": "山东",
+      "city": "济南",
+      "area": "市中区",
+      "name": "政府门户",
+      "checked": "2026-12-31 18:23",
+      "status": "仅能打开首页",
+      "url": "http://www.shizhong.gov.cn/"
+    },
+    {
+      "province": "山东",
+      "city": "济南",
+      "area": "槐荫区",
+      "name": "政府门户",
+      "checked": "2026-12-31 18:23",
+      "status": "仅能打开首页",
+      "url": "http://www.huaiyin.gov.cn/"
+    },
+    {
+      "province": "山东",
+      "city": "济南",
+      "area": "历城区",
+      "name": "政府门户",
+      "checked": "2026-12-31 18:23",
+      "status": "仅能打开首页",
+      "url": "http://www.licheng.gov.cn/"
+    },
+    {
+      "province": "山东",
+      "city": "淄博",
+      "area": "张店区",
+      "name": "政府门户",
+      "checked": "2026-12-31 18:23",
+      "status": "仅能打开首页",
+      "url": "http://www.zhangdian.gov.cn/"
+    },
+    {
+      "province": "山东",
+      "city": "淄博",
+      "area": "沂源县",
+      "name": "政府门户",
+      "checked": "2026-12-31 18:23",
+      "status": "仅能打开首页",
+      "url": "http://www.yiyuan.gov.cn/"
+    },
+    {
+      "province": "山东",
+      "city": "济宁",
+      "area": "兖州区",
+      "name": "政府门户",
+      "checked": "2026-12-31 18:23",
+      "status": "未读到",
+      "url": "http://www.yanzhou.gov.cn/"
+    },
+    {
+      "province": "山东",
+      "city": "济宁",
+      "area": "曲阜市",
+      "name": "政府门户",
+      "checked": "2026-12-31 18:23",
+      "status": "未读到",
+      "url": "http://www.qufu.gov.cn/"
+    },
+    {
+      "province": "山东",
+      "city": "济宁",
+      "area": "泗水县",
+      "name": "政府门户",
+      "checked": "2026-12-31 18:23",
+      "status": "未读到",
+      "url": "http://www.sishui.gov.cn/"
+    },
+    {
+      "province": "山东",
+      "city": "济宁",
+      "area": "邹城市",
+      "name": "政府门户",
+      "checked": "2026-12-31 18:23",
+      "status": "未读到",
+      "url": "http://www.zoucheng.gov.cn/"
+    },
+    {
+      "province": "山东",
+      "city": "济宁",
+      "area": "微山县",
+      "name": "政府门户",
+      "checked": "2026-12-31 18:23",
+      "status": "未读到",
+      "url": "http://www.weishan.gov.cn/"
+    },
+    {
+      "province": "山东",
+      "city": "济宁",
+      "area": "汶上县",
+      "name": "政府门户",
+      "checked": "2026-12-31 18:23",
+      "status": "未读到",
+      "url": "http://www.wenshang.gov.cn/"
+    },
+    {
+      "province": "山东",
+      "city": "济宁",
+      "area": "梁山县",
+      "name": "政府门户",
+      "checked": "2026-12-31 18:23",
+      "status": "未读到",
+      "url": "http://www.liangshan.gov.cn/"
+    },
+    {
+      "province": "山东",
+      "city": "泰安",
+      "area": "泰山区",
+      "name": "政府门户",
+      "checked": "2026-12-31 18:23",
+      "status": "未读到",
+      "url": "http://www.sdtaishan.gov.cn/"
+    },
+    {
+      "province": "山东",
+      "city": "泰安",
+      "area": "肥城市",
+      "name": "政府门户",
+      "checked": "2026-12-31 18:23",
+      "status": "未读到",
+      "url": "http://www.feicheng.gov.cn/"
+    },
+    {
+      "province": "山东",
+      "city": "泰安",
+      "area": "宁阳县",
+      "name": "政府门户",
+      "checked": "2026-12-31 18:23",
+      "status": "未读到",
+      "url": "http://www.ny.gov.cn/"
+    },
+    {
+      "province": "山东",
+      "city": "德州",
+      "area": "庆云县",
+      "name": "政府门户",
+      "checked": "2026-12-31 18:23",
+      "status": "仅能打开首页",
+      "url": "http://www.qingyun.gov.cn/"
+    },
+    {
+      "province": "山东",
+      "city": "德州",
+      "area": "临邑县",
+      "name": "政府门户",
+      "checked": "2026-12-31 18:23",
+      "status": "仅能打开首页",
+      "url": "http://www.linyixian.gov.cn/"
+    },
+    {
+      "province": "山东",
+      "city": "德州",
+      "area": "齐河县",
+      "name": "政府门户",
+      "checked": "2026-12-31 18:23",
+      "status": "仅能打开首页",
+      "url": "http://www.qihe.gov.cn/"
+    },
+    {
+      "province": "山东",
+      "city": "德州",
+      "area": "武城县",
+      "name": "政府门户",
+      "checked": "2026-12-31 18:23",
+      "status": "仅能打开首页",
+      "url": "http://www.wucheng.gov.cn/"
+    },
+    {
+      "province": "山东",
+      "city": "聊城",
+      "area": "东昌府区",
+      "name": "政府门户",
+      "checked": "2026-12-31 18:23",
+      "status": "未读到",
+      "url": "http://www.dongchangfu.gov.cn/"
+    },
+    {
+      "province": "山东",
+      "city": "聊城",
+      "area": "茌平区",
+      "name": "政府门户",
+      "checked": "2026-12-31 18:23",
+      "status": "未读到",
+      "url": "http://www.chiping.gov.cn/"
+    },
+    {
+      "province": "山东",
+      "city": "聊城",
+      "area": "临清市",
+      "name": "政府门户",
+      "checked": "2026-12-31 18:23",
+      "status": "未读到",
+      "url": "http://www.linqing.gov.cn/"
+    },
+    {
+      "province": "山东",
+      "city": "聊城",
+      "area": "阳谷县",
+      "name": "政府门户",
+      "checked": "2026-12-31 18:23",
+      "status": "未读到",
+      "url": "http://www.yanggu.gov.cn/"
+    },
+    {
+      "province": "山东",
+      "city": "聊城",
+      "area": "莘县",
+      "name": "政府门户",
+      "checked": "2026-12-31 18:23",
+      "status": "未读到",
+      "url": "http://www.sdsx.gov.cn/"
+    },
+    {
+      "province": "山东",
+      "city": "聊城",
+      "area": "东阿县",
+      "name": "政府门户",
+      "checked": "2026-12-31 18:23",
+      "status": "未读到",
+      "url": "http://www.sdde.gov.cn/"
+    },
+    {
+      "province": "山东",
+      "city": "聊城",
+      "area": "冠县",
+      "name": "政府门户",
+      "checked": "2026-12-31 18:23",
+      "status": "未读到",
+      "url": "http://www.guanxian.gov.cn/"
+    },
+    {
+      "province": "山东",
+      "city": "聊城",
+      "area": "高唐县",
+      "name": "政府门户",
+      "checked": "2026-12-31 18:23",
+      "status": "未读到",
+      "url": "http://www.gaotang.gov.cn/"
+    },
+    {
+      "province": "山东",
+      "city": "聊城",
+      "area": "市级",
+      "name": "聊城人社通知公告",
+      "checked": "2026-12-31 18:23",
+      "status": "未读到",
+      "url": "http://rsj.liaocheng.gov.cn/channel_t_190_13627/"
+    },
+    {
+      "province": "山东",
+      "city": "泰安",
+      "area": "市级",
+      "name": "泰安事业单位招聘",
+      "checked": "2026-12-31 18:23",
+      "status": "未读到",
+      "url": "http://rsj.taian.gov.cn/col/col317827/index.html"
+    },
+    {
+      "province": "江苏",
+      "city": "江苏",
+      "area": "省级",
+      "name": "省属事业单位招聘",
+      "checked": "2026-12-31 18:26",
+      "status": "栏目可读",
+      "url": "https://jshrss.jiangsu.gov.cn/col/col78506/index.html"
+    },
+    {
+      "province": "江苏",
+      "city": "江苏",
+      "area": "省级",
+      "name": "江苏先锋通知公告",
+      "checked": "2026-12-31 18:26",
+      "status": "栏目可读",
+      "url": "https://www.jsxf.gov.cn/tzgg/index.html"
+    },
+    {
+      "province": "江苏",
+      "city": "南京",
+      "area": "市级",
+      "name": "市人社局",
+      "checked": "2026-12-31 18:16",
+      "status": "栏目可读",
+      "url": "https://rsj.nanjing.gov.cn/"
+    },
+    {
+      "province": "江苏",
+      "city": "无锡",
+      "area": "市级",
+      "name": "市人社局",
+      "checked": "2026-12-31 18:16",
+      "status": "栏目可读",
+      "url": "https://hrss.wuxi.gov.cn/"
+    },
+    {
+      "province": "江苏",
+      "city": "徐州",
+      "area": "市级",
+      "name": "市人社局",
+      "checked": "2026-12-31 18:16",
+      "status": "栏目可读",
+      "url": "https://hrss.xz.gov.cn/"
+    },
+    {
+      "province": "江苏",
+      "city": "常州",
+      "area": "市级",
+      "name": "市人社局",
+      "checked": "2026-12-31 18:16",
+      "status": "仅能打开首页",
+      "url": "https://rsj.changzhou.gov.cn/"
+    },
+    {
+      "province": "江苏",
+      "city": "苏州",
+      "area": "市级",
+      "name": "市人社局",
+      "checked": "2026-12-31 18:16",
+      "status": "栏目可读",
+      "url": "https://hrss.suzhou.gov.cn/"
+    },
+    {
+      "province": "江苏",
+      "city": "南通",
+      "area": "市级",
+      "name": "市人社局",
+      "checked": "2026-12-31 18:16",
+      "status": "栏目可读",
+      "url": "https://rsj.nantong.gov.cn/"
+    },
+    {
+      "province": "江苏",
+      "city": "连云港",
+      "area": "市级",
+      "name": "市人社局",
+      "checked": "2026-12-31 18:15",
+      "status": "未读到",
+      "url": "https://rsj.lyg.gov.cn/"
+    },
+    {
+      "province": "江苏",
+      "city": "淮安",
+      "area": "市级",
+      "name": "市人社局",
+      "checked": "2026-12-31 18:16",
+      "status": "栏目可读",
+      "url": "https://rsj.huaian.gov.cn/"
+    },
+    {
+      "province": "江苏",
+      "city": "盐城",
+      "area": "市级",
+      "name": "市人社局",
+      "checked": "2026-12-31 18:15",
+      "status": "未读到",
+      "url": "https://jsychrss.yancheng.gov.cn/"
+    },
+    {
+      "province": "江苏",
+      "city": "扬州",
+      "area": "市级",
+      "name": "市人社局",
+      "checked": "2026-12-31 18:16",
+      "status": "栏目可读",
+      "url": "https://hrss.yangzhou.gov.cn/"
+    },
+    {
+      "province": "江苏",
+      "city": "镇江",
+      "area": "市级",
+      "name": "市人社局",
+      "checked": "2026-12-31 18:16",
+      "status": "栏目可读",
+      "url": "https://hrss.zhenjiang.gov.cn/"
+    },
+    {
+      "province": "江苏",
+      "city": "泰州",
+      "area": "市级",
+      "name": "市人社局",
+      "checked": "2026-12-31 18:16",
+      "status": "栏目可读",
+      "url": "https://rsj.taizhou.gov.cn/"
+    },
+    {
+      "province": "江苏",
+      "city": "宿迁",
+      "area": "市级",
+      "name": "市人社局",
+      "checked": "2026-12-31 18:15",
+      "status": "未读到",
+      "url": "https://rsj.suqian.gov.cn/"
+    },
+    {
+      "province": "江苏",
+      "city": "苏州",
+      "area": "市级",
+      "name": "人社通知公告",
+      "checked": "2026-12-31 18:26",
+      "status": "栏目可读",
+      "url": "https://hrss.suzhou.gov.cn/jsszhrss/gsgg/list.shtml"
+    },
+    {
+      "province": "上海",
+      "city": "上海",
+      "area": "市级",
+      "name": "全市事业单位招聘公告（搜索快照可读，直连受限）",
+      "checked": "2026-12-31 18:28",
+      "status": "未读到",
+      "url": "https://rsj.sh.gov.cn/tzpgg_17408/index.html"
+    },
+    {
+      "province": "上海",
+      "city": "上海",
+      "area": "市级",
+      "name": "市人社公示公告",
+      "checked": "2026-12-31 18:15",
+      "status": "未读到",
+      "url": "https://rsj.sh.gov.cn/tgsgg_17341/index.html"
+    },
+    {
+      "province": "上海",
+      "city": "上海",
+      "area": "浦东新区",
+      "name": "区政府门户",
+      "checked": "2026-12-31 18:15",
+      "status": "未读到",
+      "url": "https://www.pudong.gov.cn/"
+    },
+    {
+      "province": "上海",
+      "city": "上海",
+      "area": "黄浦区",
+      "name": "区政府门户",
+      "checked": "2026-12-31 18:15",
+      "status": "未读到",
+      "url": "https://www.shhuangpu.gov.cn/"
+    },
+    {
+      "province": "上海",
+      "city": "上海",
+      "area": "徐汇区",
+      "name": "区政府门户",
+      "checked": "2026-12-31 18:17",
+      "status": "仅能打开首页",
+      "url": "https://www.xuhui.gov.cn/"
+    },
+    {
+      "province": "上海",
+      "city": "上海",
+      "area": "长宁区",
+      "name": "区政府门户",
+      "checked": "2026-12-31 18:17",
+      "status": "仅能打开首页",
+      "url": "https://www.shcn.gov.cn/"
+    },
+    {
+      "province": "上海",
+      "city": "上海",
+      "area": "静安区",
+      "name": "区政府门户",
+      "checked": "2026-12-31 18:15",
+      "status": "仅能打开首页",
+      "url": "https://www.jingan.gov.cn/"
+    },
+    {
+      "province": "上海",
+      "city": "上海",
+      "area": "普陀区",
+      "name": "区政府门户",
+      "checked": "2026-12-31 18:17",
+      "status": "仅能打开首页",
+      "url": "https://www.shpt.gov.cn/"
+    },
+    {
+      "province": "上海",
+      "city": "上海",
+      "area": "虹口区",
+      "name": "区政府门户",
+      "checked": "2026-12-31 18:15",
+      "status": "未读到",
+      "url": "https://www.shhk.gov.cn/"
+    },
+    {
+      "province": "上海",
+      "city": "上海",
+      "area": "杨浦区",
+      "name": "区政府门户",
+      "checked": "2026-12-31 18:15",
+      "status": "未读到",
+      "url": "https://www.shyp.gov.cn/"
+    },
+    {
+      "province": "上海",
+      "city": "上海",
+      "area": "闵行区",
+      "name": "区政府门户",
+      "checked": "2026-12-31 18:15",
+      "status": "未读到",
+      "url": "https://www.mh.gov.cn/"
+    },
+    {
+      "province": "上海",
+      "city": "上海",
+      "area": "宝山区",
+      "name": "区政府门户",
+      "checked": "2026-12-31 18:15",
+      "status": "未读到",
+      "url": "https://www.shbs.gov.cn/"
+    },
+    {
+      "province": "上海",
+      "city": "上海",
+      "area": "嘉定区",
+      "name": "区政府门户",
+      "checked": "2026-12-31 18:17",
+      "status": "仅能打开首页",
+      "url": "https://www.jiading.gov.cn/"
+    },
+    {
+      "province": "上海",
+      "city": "上海",
+      "area": "金山区",
+      "name": "区政府门户",
+      "checked": "2026-12-31 18:17",
+      "status": "仅能打开首页",
+      "url": "https://www.jinshan.gov.cn/"
+    },
+    {
+      "province": "上海",
+      "city": "上海",
+      "area": "松江区",
+      "name": "区政府门户",
+      "checked": "2026-12-31 18:17",
+      "status": "仅能打开首页",
+      "url": "https://www.songjiang.gov.cn/"
+    },
+    {
+      "province": "上海",
+      "city": "上海",
+      "area": "青浦区",
+      "name": "区政府门户",
+      "checked": "2026-12-31 18:17",
+      "status": "待核",
+      "url": "https://www.shqp.gov.cn/"
+    },
+    {
+      "province": "上海",
+      "city": "上海",
+      "area": "奉贤区",
+      "name": "区政府门户",
+      "checked": "2026-12-31 18:17",
+      "status": "仅能打开首页",
+      "url": "https://www.fengxian.gov.cn/"
+    },
+    {
+      "province": "上海",
+      "city": "上海",
+      "area": "崇明区",
+      "name": "区政府门户",
+      "checked": "2026-12-31 18:17",
+      "status": "栏目可读",
+      "url": "https://www.shcm.gov.cn/"
+    },
+    {
+      "province": "江苏",
+      "city": "江苏",
+      "area": "省级",
+      "name": "公示公告",
+      "checked": "2026-12-31 18:26",
+      "status": "栏目可读",
+      "url": "https://jshrss.jiangsu.gov.cn/col/col78503/index.html"
+    },
+    {
+      "province": "江苏",
+      "city": "江苏",
+      "area": "省级",
+      "name": "江苏人事考试网",
+      "checked": "2026-12-31 18:26",
+      "status": "栏目可读",
+      "url": "http://jshrss.jiangsu.gov.cn/col/col57253/index.html"
+    },
+    {
+      "province": "江苏",
+      "city": "江苏",
+      "area": "省级",
+      "name": "省委组织部通知公告",
+      "checked": "2026-12-31 18:29",
+      "status": "栏目可读",
+      "url": "https://www.jszzb.gov.cn/tzgg/index.html"
+    },
+    {
+      "province": "江苏",
+      "city": "无锡",
+      "area": "市级",
+      "name": "事业单位招聘",
+      "checked": "2026-12-31 18:26",
+      "status": "栏目可读",
+      "url": "https://hrss.wuxi.gov.cn/zfxxgk/xxgkml/rsxx/sydwzp/index.shtml"
+    },
+    {
+      "province": "江苏",
+      "city": "徐州",
+      "area": "市级",
+      "name": "事业招聘",
+      "checked": "2026-12-31 18:26",
+      "status": "栏目可读",
+      "url": "https://hrss.xz.gov.cn/001/001004/subPage.html"
+    },
+    {
+      "province": "江苏",
+      "city": "徐州",
+      "area": "市级",
+      "name": "通知公告",
+      "checked": "2026-12-31 18:26",
+      "status": "栏目可读",
+      "url": "https://hrss.xz.gov.cn/dynamic/zwgk/govInfoPub.html?categorynum=003017"
+    },
+    {
+      "province": "江苏",
+      "city": "淮安",
+      "area": "市级",
+      "name": "事业单位招聘",
+      "checked": "2026-12-31 18:26",
+      "status": "栏目可读",
+      "url": "https://rsj.huaian.gov.cn/col/4587_383646/index.html"
+    },
+    {
+      "province": "江苏",
+      "city": "淮安",
+      "area": "市级",
+      "name": "公示公告",
+      "checked": "2026-12-31 18:17",
+      "status": "待核",
+      "url": "https://rsj.huaian.gov.cn/col/3937_835478/index.html"
+    },
+    {
+      "province": "江苏",
+      "city": "扬州",
+      "area": "市级",
+      "name": "招录招聘",
+      "checked": "2026-12-31 18:26",
+      "status": "栏目可读",
+      "url": "https://hrss.yangzhou.gov.cn/ztzl/zlzp/index.html"
+    },
+    {
+      "province": "江苏",
+      "city": "扬州",
+      "area": "市级",
+      "name": "通知公告",
+      "checked": "2026-12-31 18:26",
+      "status": "栏目可读",
+      "url": "https://hrss.yangzhou.gov.cn/zfxxgk/fdzdgk/tzgg/index.html"
+    },
+    {
+      "province": "江苏",
+      "city": "泰州",
+      "area": "市级",
+      "name": "公示公告",
+      "checked": "2026-12-31 18:26",
+      "status": "栏目可读",
+      "url": "https://rsj.taizhou.gov.cn/xwzx/gsgg/index.html"
+    },
+    {
+      "province": "上海",
+      "city": "上海",
+      "area": "徐汇区",
+      "name": "招考",
+      "checked": "2026-12-31 18:17",
+      "status": "待核",
+      "url": "http://www.xuhui.gov.cn/egov/"
+    },
+    {
+      "province": "上海",
+      "city": "上海",
+      "area": "普陀区",
+      "name": "公示公告",
+      "checked": "2026-12-31 18:17",
+      "status": "待核",
+      "url": "https://www.shpt.gov.cn/zhengwu/gsgg/index.html"
+    },
+    {
+      "province": "上海",
+      "city": "上海",
+      "area": "嘉定区",
+      "name": "社会招聘",
+      "checked": "2026-12-31 18:26",
+      "status": "栏目可读",
+      "url": "https://www.jiading.gov.cn/mspd/shzp"
+    },
+    {
+      "province": "上海",
+      "city": "上海",
+      "area": "嘉定区",
+      "name": "社会招聘",
+      "checked": "2026-12-31 18:17",
+      "status": "待核",
+      "url": "https://www.jiading.gov.cn/mspd/wxjzz"
+    },
+    {
+      "province": "上海",
+      "city": "上海",
+      "area": "金山区",
+      "name": "上海公共招聘",
+      "checked": "2026-12-31 18:17",
+      "status": "未读到",
+      "url": "https://jobs.rsj.sh.gov.cn/ggzp-shrs/index.html#/"
+    },
+    {
+      "province": "上海",
+      "city": "上海",
+      "area": "青浦区",
+      "name": "公示公告",
+      "checked": "2026-12-31 18:26",
+      "status": "栏目可读",
+      "url": "https://www.shqp.gov.cn/shqp/gsgg/"
+    },
+    {
+      "province": "上海",
+      "city": "上海",
+      "area": "奉贤区",
+      "name": "通知公告",
+      "checked": "2026-12-31 18:17",
+      "status": "待核",
+      "url": "https://www.fengxian.gov.cn/tzgg/index.html"
+    },
+    {
+      "province": "上海",
+      "city": "上海",
+      "area": "崇明区",
+      "name": "公示公告",
+      "checked": "2026-12-31 18:26",
+      "status": "栏目可读",
+      "url": "https://www.shcm.gov.cn/xwzx/002008/newSec.html"
+    },
+    {
+      "province": "江苏",
+      "city": "常州",
+      "area": "市级",
+      "name": "市人社局招聘公告",
+      "checked": "2026-12-31 18:26",
+      "status": "栏目可读",
+      "url": "https://rsj.changzhou.gov.cn/class/IQCNPLQO/1"
+    },
+    {
+      "province": "江苏",
+      "city": "宿迁",
+      "area": "沭阳县",
+      "name": "县政府门户",
+      "checked": "2026-12-31 18:21",
+      "status": "栏目可读",
+      "url": "https://www.shuyang.gov.cn/"
+    },
+    {
+      "province": "江苏",
+      "city": "盐城",
+      "area": "市级",
+      "name": "市人社局通知公告",
+      "checked": "2026-12-31 18:26",
+      "status": "栏目可读",
+      "url": "https://jsychrss.yancheng.gov.cn/col/col3431/index.html"
+    },
+    {
+      "province": "江苏",
+      "city": "盐城",
+      "area": "经开区",
+      "name": "管委会通知公告",
+      "checked": "2026-12-31 18:21",
+      "status": "待核",
+      "url": "https://kfq.yancheng.gov.cn/col/col12624/index.html"
+    },
+    {
+      "province": "江苏",
+      "city": "南通",
+      "area": "市级",
+      "name": "市教育局",
+      "checked": "2026-12-31 18:21",
+      "status": "栏目可读",
+      "url": "https://jyj.nantong.gov.cn/"
+    },
+    {
+      "province": "江苏",
+      "city": "镇江",
+      "area": "市级",
+      "name": "市政府门户",
+      "checked": "2026-12-31 18:21",
+      "status": "栏目可读",
+      "url": "https://www.zhenjiang.gov.cn/"
+    },
+    {
+      "province": "上海",
+      "city": "上海",
+      "area": "虹口区",
+      "name": "区政府门户",
+      "checked": "2026-12-31 18:21",
+      "status": "未读到",
+      "url": "https://www.shhk.gov.cn/shhk/"
+    },
+    {
+      "province": "上海",
+      "city": "上海",
+      "area": "浦东新区",
+      "name": "区政府门户",
+      "checked": "2026-12-31 18:21",
+      "status": "未读到",
+      "url": "https://www.pudong.gov.cn/zwgk/"
+    },
+    {
+      "province": "上海",
+      "city": "上海",
+      "area": "杨浦区",
+      "name": "区政府门户",
+      "checked": "2026-12-31 18:26",
+      "status": "栏目可读",
+      "url": "https://www.shyp.gov.cn/shypq/index.html"
+    },
+    {
+      "province": "江苏",
+      "city": "常州",
+      "area": "市级",
+      "name": "事业单位公开招聘专栏",
+      "checked": "2026-12-31 18:26",
+      "status": "栏目可读",
+      "url": "https://rsj.changzhou.gov.cn/class/HOEIPLQN"
+    },
+    {
+      "province": "江苏",
+      "city": "宿迁",
+      "area": "沭阳县",
+      "name": "公示公告",
+      "checked": "2026-12-31 18:26",
+      "status": "栏目可读",
+      "url": "https://www.shuyang.gov.cn/shuyang/gsgg/list.shtml"
+    },
+    {
+      "province": "上海",
+      "city": "上海",
+      "area": "宝山区",
+      "name": "区人才工作部门报名平台",
+      "checked": "2026-12-31 18:19",
+      "status": "栏目可读",
+      "url": "https://www.ecloudexam.com/website/ecloudform/261008155040"
+    },
+    {
+      "province": "上海",
+      "city": "上海",
+      "area": "崇明区",
+      "name": "区人才工作部门报名平台",
+      "checked": "2026-12-31 18:19",
+      "status": "栏目可读",
+      "url": "https://www.ecloudexam.com/website/ecloudform/261202141721"
+    },
+    {
+      "province": "上海",
+      "city": "上海",
+      "area": "虹口区",
+      "name": "区人才工作部门报名平台",
+      "checked": "2026-12-31 18:19",
+      "status": "栏目可读",
+      "url": "https://www.ecloudexam.com/website/ecloudform/260909153221"
+    },
+    {
+      "province": "浙江",
+      "city": "浙江",
+      "area": "省级",
+      "name": "省属事业单位招聘公告",
+      "checked": "2026-12-31 18:26",
+      "status": "栏目可读",
+      "url": "https://rlsbt.zj.gov.cn/col/col1229743683/index.html"
+    },
+    {
+      "province": "浙江",
+      "city": "杭州",
+      "area": "市级",
+      "name": "招聘公告",
+      "checked": "2026-12-31 18:26",
+      "status": "栏目可读",
+      "url": "https://hrss.hangzhou.gov.cn/col/col1229782005/index.html"
+    },
+    {
+      "province": "浙江",
+      "city": "宁波",
+      "area": "市级",
+      "name": "事业单位进人公告",
+      "checked": "2026-12-31 18:26",
+      "status": "栏目可读",
+      "url": "https://rsj.ningbo.gov.cn/col/col1229676740/index.html"
+    },
+    {
+      "province": "浙江",
+      "city": "湖州",
+      "area": "市级",
+      "name": "机关事业单位公开招录（聘）",
+      "checked": "2026-12-31 18:27",
+      "status": "栏目可读",
+      "url": "https://hrss.huzhou.gov.cn/col/col1229208499/index.html"
+    },
+    {
+      "province": "浙江",
+      "city": "金华",
+      "area": "市级",
+      "name": "人事招考",
+      "checked": "2026-12-31 18:27",
+      "status": "栏目可读",
+      "url": "https://rsj.jinhua.gov.cn/col/col1229708695/index.html"
+    },
+    {
+      "province": "浙江",
+      "city": "丽水",
+      "area": "市级",
+      "name": "事业单位招聘专栏",
+      "checked": "2026-12-31 18:27",
+      "status": "栏目可读",
+      "url": "https://rsj.lishui.gov.cn/col/col1229574716/index.html"
+    },
+    {
+      "province": "浙江",
+      "city": "绍兴",
+      "area": "市级",
+      "name": "事业单位公开招聘",
+      "checked": "2026-12-31 18:27",
+      "status": "栏目可读",
+      "url": "https://rsj.sx.gov.cn/col/col1229454481/index.html"
+    },
+    {
+      "province": "浙江",
+      "city": "温州",
+      "area": "市级",
+      "name": "公务员招录、选调",
+      "checked": "2026-12-31 18:27",
+      "status": "栏目可读",
+      "url": "https://hrss.wenzhou.gov.cn/col/col1330495/index.html"
+    },
+    {
+      "province": "浙江",
+      "city": "嘉兴",
+      "area": "市级",
+      "name": "事业单位招聘",
+      "checked": "2026-12-31 18:27",
+      "status": "栏目可读",
+      "url": "https://rlsbj.jiaxing.gov.cn/col/col1229289160/index.html"
+    },
+    {
+      "province": "浙江",
+      "city": "台州",
+      "area": "市级",
+      "name": "市级招聘公告",
+      "checked": "2026-12-31 18:27",
+      "status": "栏目可读",
+      "url": "https://rsj.zjtz.gov.cn/col/col1229045970/index.html"
+    },
+    {
+      "province": "浙江",
+      "city": "衢州",
+      "area": "市级",
+      "name": "事业单位招聘",
+      "checked": "2026-12-31 18:27",
+      "status": "栏目可读",
+      "url": "https://rsj.qz.gov.cn/col/col1532416/index.html"
+    },
+    {
+      "province": "浙江",
+      "city": "温州",
+      "area": "市级",
+      "name": "温州党建",
+      "checked": "2026-12-31 18:16",
+      "status": "仅能打开首页",
+      "url": "https://www.wzdj.gov.cn/"
+    },
+    {
+      "province": "浙江",
+      "city": "浙江",
+      "area": "省级",
+      "name": "浙江组织工作网",
+      "checked": "2026-12-31 18:16",
+      "status": "仅能打开首页",
+      "url": "https://www.zjzzgz.gov.cn/"
+    },
+    {
+      "province": "浙江",
+      "city": "温州",
+      "area": "市级",
+      "name": "事业单位招录、选调",
+      "checked": "2026-12-31 18:27",
+      "status": "栏目可读",
+      "url": "https://hrss.wenzhou.gov.cn/col/col1330496/index.html"
+    },
+    {
+      "province": "浙江",
+      "city": "舟山",
+      "area": "市级",
+      "name": "事业单位招聘",
+      "checked": "2026-12-31 18:27",
+      "status": "栏目可读",
+      "url": "https://zsrls.zhoushan.gov.cn/col/col1229335114/index.html"
+    },
+    {
+      "province": "江苏",
+      "city": "宿迁",
+      "area": "市级",
+      "name": "市政府人事考试",
+      "checked": "2026-12-31 18:31",
+      "status": "栏目可读",
+      "url": "https://www.suqian.gov.cn/cnsq/xxgkrsks/xxgk_list2.shtml"
+    },
+    {
+      "province": "江苏",
+      "city": "宿迁",
+      "area": "市级",
+      "name": "市政府公示公告",
+      "checked": "2026-12-31 18:31",
+      "status": "栏目可读",
+      "url": "https://www.suqian.gov.cn/cnsq/sygsgg/list.shtml"
+    },
+    {
+      "province": "山东",
+      "city": "山东",
+      "area": "省级",
+      "name": "省属事业单位公开招聘服务平台",
+      "checked": "2026-12-31 18:31",
+      "status": "栏目可读",
+      "url": "https://hrss.shandong.gov.cn/channels/ch00232/"
+    },
+    {
+      "province": "山东",
+      "city": "山东",
+      "area": "省级",
+      "name": "灯塔党建在线 · 录用选调生",
+      "checked": "2026-12-31 18:29",
+      "status": "栏目可读",
+      "url": "https://www.dtdjzx.gov.cn/web/dtdjzx/gwygzlyxds.html"
+    },
+    {
+      "province": "山东",
+      "city": "烟台",
+      "area": "市级",
+      "name": "市委组织部通知公告",
+      "checked": "2026-12-31 18:27",
+      "status": "栏目可读",
+      "url": "https://ytdangjian.yantai.gov.cn/col/col101633/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "烟台",
+      "area": "市级",
+      "name": "党务公示公告",
+      "checked": "2026-12-31 18:27",
+      "status": "栏目可读",
+      "url": "https://www.yantai.gov.cn/col/col51398/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "日照",
+      "area": "市级",
+      "name": "日照先锋公务员考录",
+      "checked": "2026-12-31 18:31",
+      "status": "栏目可读",
+      "url": "http://www.rzzzb.gov.cn/web/webModules?category=83"
+    },
+    {
+      "province": "山东",
+      "city": "东营",
+      "area": "市级",
+      "name": "市教育局公示公告",
+      "checked": "2026-12-31 18:26",
+      "status": "栏目可读",
+      "url": "http://dyjy.dongying.gov.cn/col/col38611/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "东营",
+      "area": "市级",
+      "name": "东营党建通知公告",
+      "checked": "2026-12-31 18:27",
+      "status": "栏目可读",
+      "url": "http://dongyingdj.gov.cn/home/list/index"
+    },
+    {
+      "province": "山东",
+      "city": "威海",
+      "area": "市级",
+      "name": "威海组工在线公告公示",
+      "checked": "2026-12-31 18:26",
+      "status": "栏目可读",
+      "url": "https://wh.dtdjzx.gov.cn/cmsx/p1012/gggs.html"
+    },
+    {
+      "province": "山东",
+      "city": "临沂",
+      "area": "市级",
+      "name": "市委组织部党建要闻及人才引进",
+      "checked": "2026-12-31 18:27",
+      "status": "栏目可读",
+      "url": "http://www.linyidj.gov.cn/cmsx/p883/bddt.html"
+    },
+    {
+      "province": "山东",
+      "city": "临沂",
+      "area": "市级",
+      "name": "组织部通知公告",
+      "checked": "2026-12-31 18:27",
+      "status": "栏目可读",
+      "url": "http://www.linyidj.gov.cn/cmsx/p883/tzgg.html"
+    },
+    {
+      "province": "山东",
+      "city": "滨州",
+      "area": "市级",
+      "name": "滨州党建通知公告",
+      "checked": "2026-12-31 18:27",
+      "status": "栏目可读",
+      "url": "https://bz.dtdjzx.gov.cn/cmsx/p1049/bztzgg.html"
+    },
+    {
+      "province": "山东",
+      "city": "潍坊",
+      "area": "市级",
+      "name": "潍坊党建通知公告",
+      "checked": "2026-12-31 18:27",
+      "status": "栏目可读",
+      "url": "http://www.wfzzb.gov.cn/wfzzbweb/tzgglist/Cate-4BD4619D8D434D949F91B30EEC79EFEA.html"
+    },
+    {
+      "province": "山东",
+      "city": "潍坊",
+      "area": "市级",
+      "name": "潍坊党建人才工作",
+      "checked": "2026-12-31 18:27",
+      "status": "栏目可读",
+      "url": "http://www.wfzzb.gov.cn/wfzzbweb/rcgzlist/Cate-C5940B88F4404E4E8181C19CCCFF12ED.html"
+    },
+    {
+      "province": "山东",
+      "city": "济南",
+      "area": "历城区",
+      "name": "历城教育公示公告",
+      "checked": "2026-12-31 18:31",
+      "status": "栏目可读",
+      "url": "http://www.licheng.gov.cn/gongkai/channel_j_lichengqu_1044b/"
+    },
+    {
+      "province": "山东",
+      "city": "聊城",
+      "area": "市级",
+      "name": "市属院校 · 聊城职业技术学院通知公告",
+      "checked": "2026-12-31 18:31",
+      "status": "栏目可读",
+      "url": "https://www.lcvtc.edu.cn/"
+    },
+    {
+      "province": "山东",
+      "city": "泰安",
+      "area": "市级",
+      "name": "灯塔泰山先锋·录用公务员",
+      "checked": "2026-12-31 18:29",
+      "status": "栏目可读",
+      "url": "https://taian.dtdjzx.gov.cn/cmsx/p896/gzdt22.html?siteId=896"
+    },
+    {
+      "province": "山东",
+      "city": "泰安",
+      "area": "市级",
+      "name": "泰山学院人事处",
+      "checked": "2026-12-31 18:31",
+      "status": "栏目可读",
+      "url": "https://rsc.tsu.edu.cn/"
+    },
+    {
+      "province": "上海",
+      "city": "上海",
+      "area": "长宁区",
+      "name": "区人社局通知公告",
+      "checked": "2026-12-31 18:31",
+      "status": "栏目可读",
+      "url": "https://www.shcn.gov.cn/col7455/index.html"
+    },
+    {
+      "province": "上海",
+      "city": "上海",
+      "area": "普陀区",
+      "name": "区事业单位公开招聘",
+      "checked": "2026-12-31 18:27",
+      "status": "栏目可读",
+      "url": "https://www.shpt.gov.cn/zhengwu/sydwgkzp-rsjzdgz/index.html"
+    },
+    {
+      "province": "上海",
+      "city": "上海",
+      "area": "奉贤区",
+      "name": "区人社局通知公告",
+      "checked": "2026-12-31 18:27",
+      "status": "栏目可读",
+      "url": "https://www.fengxian.gov.cn/rsj/tzgg/index.html"
+    },
+    {
+      "province": "上海",
+      "city": "上海",
+      "area": "浦东新区",
+      "name": "区公共人力招聘",
+      "checked": "2026-12-31 18:27",
+      "status": "栏目可读",
+      "url": "https://ggzp.pudong.gov.cn/"
+    },
+    {
+      "province": "上海",
+      "city": "上海",
+      "area": "徐汇区",
+      "name": "区人社局",
+      "checked": "2026-12-31 18:27",
+      "status": "栏目可读",
+      "url": "https://www.xuhui.gov.cn/laobaoju/"
+    },
+    {
+      "province": "上海",
+      "city": "上海",
+      "area": "黄浦区",
+      "name": "区教育系统2027年教师招聘登录平台，岗位需登录",
+      "checked": "2026-12-31 18:27",
+      "status": "待核",
+      "url": "https://jszp.hpe.cn/"
+    },
+    {
+      "province": "上海",
+      "city": "上海",
+      "area": "松江区",
+      "name": "区人社局2026年度第二批事业单位招录平台（已结束）",
+      "checked": "2026-12-31 18:27",
+      "status": "待核",
+      "url": "https://www.ecloudexam.com/website/ecloudform/261014131500"
+    },
+    {
+      "province": "上海",
+      "city": "上海",
+      "area": "闵行区",
+      "name": "教育局教师招聘",
+      "checked": "2026-12-31 18:27",
+      "status": "待核",
+      "url": "https://zwgk.shmh.gov.cn/mh-xxgk-cms/website/mh_xxgk/xxgk_jyj_ywxx_028/index.htm"
+    },
+    {
+      "province": "上海",
+      "city": "上海",
+      "area": "静安区",
+      "name": "区卫健委招聘公告单篇，非总栏目",
+      "checked": "2026-12-31 18:27",
+      "status": "待核",
+      "url": "https://www.jingan.gov.cn/zmhd/007008/007008001/20260708/ed935b8d-0b3c-4864-956f-2c4201aff204.html"
+    },
+    {
+      "province": "上海",
+      "city": "上海",
+      "area": "金山区",
+      "name": "区政府信息公开",
+      "checked": "2026-12-31 18:27",
+      "status": "仅能打开首页",
+      "url": "https://www.jinshan.gov.cn/zhengwu/"
+    },
+    {
+      "province": "江苏",
+      "city": "连云港",
+      "area": "市级",
+      "name": "市政府门户",
+      "checked": "2026-12-31 18:27",
+      "status": "仅能打开首页",
+      "url": "https://www.lyg.gov.cn/"
+    },
+    {
+      "province": "江苏",
+      "city": "连云港",
+      "area": "市级",
+      "name": "连云港网上报名系统",
+      "checked": "2026-12-31 18:27",
+      "status": "未读到",
+      "url": "https://bm.rsj.lyg.gov.cn/"
+    },
+    {
+      "province": "江苏",
+      "city": "连云港",
+      "area": "市级",
+      "name": "市卫健委",
+      "checked": "2026-12-31 18:27",
+      "status": "未读到",
+      "url": "https://wjw.lyg.gov.cn/"
+    },
+    {
+      "province": "江苏",
+      "city": "连云港",
+      "area": "市级",
+      "name": "市教育局",
+      "checked": "2026-12-31 18:27",
+      "status": "未读到",
+      "url": "https://jyj.lyg.gov.cn/"
+    },
+    {
+      "province": "江苏",
+      "city": "连云港",
+      "area": "市级",
+      "name": "市政府公示通告（综合栏目，未读到相关招聘标题）",
+      "checked": "2026-12-31 18:28",
+      "status": "栏目可读",
+      "url": "https://www.lyg.gov.cn/zglygzfmhwz/gsgg/gsgg.html"
+    },
+    {
+      "province": "江苏",
+      "city": "连云港",
+      "area": "市级",
+      "name": "市人社局事业单位招聘（按原文路径定位，直连403，待验证）",
+      "checked": "2026-12-31 18:27",
+      "status": "未读到",
+      "url": "http://rsj.lyg.gov.cn/hrzxzx/sydwzp/sydwzp.html"
+    },
+    {
+      "province": "上海",
+      "city": "上海",
+      "area": "徐汇区",
+      "name": "区人社局公共服务",
+      "checked": "2026-12-31 18:28",
+      "status": "栏目可读",
+      "url": "https://www.xuhui.gov.cn/zhengwu/gkxx/wbj/xhqrlzyshbzj/zhzw/ggfw/ggfw/index.html"
+    },
+    {
+      "province": "山东",
+      "city": "潍坊",
+      "area": "寒亭区",
+      "name": "政府公告栏目",
+      "checked": "2026-12-31 18:23",
+      "status": "栏目可读",
+      "url": "https://www.hanting.gov.cn/htlist/?gggs"
+    },
+    {
+      "province": "上海",
+      "city": "上海",
+      "area": "虹口区",
+      "name": "政府公告栏目",
+      "checked": "2026-12-31 18:24",
+      "status": "栏目可读",
+      "url": "https://www.shhk.gov.cn/xwzx/002002/moreinfo.html"
+    },
+    {
+      "province": "山东",
+      "city": "威海",
+      "area": "荣成市",
+      "name": "政府公告栏目",
+      "checked": "2026-12-31 18:24",
+      "status": "栏目可读",
+      "url": "https://www.rongcheng.gov.cn/col/col61226/index.html?number=RCA21"
+    },
+    {
+      "province": "山东",
+      "city": "威海",
+      "area": "荣成市",
+      "name": "政府公告栏目",
+      "checked": "2026-12-31 18:24",
+      "status": "栏目可读",
+      "url": "https://www.rongcheng.gov.cn/col/col61403/index.html?number=RCA22"
+    },
+    {
+      "province": "江苏",
+      "city": "无锡",
+      "area": "市级",
+      "name": "政府公告栏目",
+      "checked": "2026-12-31 18:26",
+      "status": "栏目可读",
+      "url": "http://hrss.wuxi.gov.cn/zfxxgk/xxgkml/rsxx/sydwzp/index.shtml"
+    },
+    {
+      "province": "江苏",
+      "city": "无锡",
+      "area": "市级",
+      "name": "政府公告栏目",
+      "checked": "2026-12-31 18:26",
+      "status": "栏目可读",
+      "url": "https://hrss.wuxi.gov.cn/gggs/tzgg/index.shtml"
+    },
+    {
+      "province": "江苏",
+      "city": "淮安",
+      "area": "市级",
+      "name": "政府公告栏目",
+      "checked": "2026-12-31 18:26",
+      "status": "栏目可读",
+      "url": "https://rsj.huaian.gov.cn/col/4729_463783/index.html"
+    },
+    {
+      "province": "江苏",
+      "city": "镇江",
+      "area": "市级",
+      "name": "政府公告栏目",
+      "checked": "2026-12-31 18:31",
+      "status": "栏目可读",
+      "url": "https://hrss.zhenjiang.gov.cn/hrss/tzgg/list.shtml"
+    },
+    {
+      "province": "江苏",
+      "city": "镇江",
+      "area": "市级",
+      "name": "政府公告栏目",
+      "checked": "2026-12-31 18:31",
+      "status": "栏目可读",
+      "url": "https://www.zhenjiang.gov.cn/zhenjiang/tztg/list.shtml"
+    },
+    {
+      "province": "江苏",
+      "city": "南通",
+      "area": "市级",
+      "name": "政府公告栏目",
+      "checked": "2026-12-31 18:31",
+      "status": "栏目可读",
+      "url": "https://jyj.nantong.gov.cn/ntsjyj/rsxx/rsxx.html"
     }
   ]
 }
