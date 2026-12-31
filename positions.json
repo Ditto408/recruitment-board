@@ -1,0 +1,2049 @@
+{
+  "updated": "2026-12-31 17:21",
+  "jobs": [
+    {
+      "id": "shiep-202612",
+      "title": "辅导员",
+      "org": "上海电力大学",
+      "regions": [
+        "上海"
+      ],
+      "city": "上海",
+      "degree": "硕士及以上",
+      "people": 6,
+      "mode": "verify",
+      "start": null,
+      "end": "2026-12-31",
+      "checked": "2026-12-31 17:01",
+      "source": "https://rsj.sh.gov.cn/tzpgg_17408/20261130/t0035_1444962.html",
+      "apply": "https://xsc.shiep.edu.cn/3499/list.htm",
+      "field": "教育与学生工作",
+      "nature": "明确事业编",
+      "major": "专业不限，须为中共正式党员。",
+      "rule": "须有相应荣誉、学生干部或兼职辅导员经历，入驻学生社区两年。毕业取证时间未明确，请先向校方确认。",
+      "basis": "上海市人社局发布的校方公告明确辅导员为事业编制。",
+      "batch": "",
+      "applyLabel": "材料下载"
+    },
+    {
+      "id": "suda27-1",
+      "title": "专职辅导员岗（男）",
+      "org": "苏州大学",
+      "code": "1",
+      "regions": [
+        "江苏"
+      ],
+      "city": "苏州",
+      "degree": "硕士及以上",
+      "people": 12,
+      "mode": "dated",
+      "start": "2026-12-28 09:00",
+      "end": "2027-01-04 16:00",
+      "checked": "2026-12-31 16:50",
+      "source": "https://rsc.suda.edu.cn/25/24/c27048a730404/page.htm",
+      "apply": "https://rs.jshrss.jiangsu.gov.cn/index/f/RCRS_0056",
+      "sheet": "https://rsc.suda.edu.cn/_upload/article/files/d2/dc/a1942abd4ffdb36cce67bec31235/dfcf3e63-f23e-444d-9db4-84e4f4828b0e.xlsx",
+      "field": "教育与学生工作",
+      "nature": "明确事业编",
+      "major": "不限专业，须为中共党员（含预备党员）。",
+      "rule": "限男性，须入住男生宿舍。2026年12月25日前须已任学校认可的主要学生干部满一年，并能提供证明。 两岗限选一个。",
+      "basis": "岗位表的其他说明明确纳入编制管理。",
+      "batch": "2027届须在报名时无工作单位，8月底前取得双证，1989年1月1日及以后出生。初审后于1月7日12时前缴费，需提供党员及任职证明。",
+      "applyLabel": ""
+    },
+    {
+      "id": "suda27-2",
+      "title": "专职辅导员岗（女）",
+      "org": "苏州大学",
+      "code": "2",
+      "regions": [
+        "江苏"
+      ],
+      "city": "苏州",
+      "degree": "硕士及以上",
+      "people": 8,
+      "mode": "dated",
+      "start": "2026-12-28 09:00",
+      "end": "2027-01-04 16:00",
+      "checked": "2026-12-31 16:50",
+      "source": "https://rsc.suda.edu.cn/25/24/c27048a730404/page.htm",
+      "apply": "https://rs.jshrss.jiangsu.gov.cn/index/f/RCRS_0056",
+      "sheet": "https://rsc.suda.edu.cn/_upload/article/files/d2/dc/a1942abd4ffdb36cce67bec31235/dfcf3e63-f23e-444d-9db4-84e4f4828b0e.xlsx",
+      "field": "教育与学生工作",
+      "nature": "明确事业编",
+      "major": "不限专业，须为中共党员（含预备党员）。",
+      "rule": "限女性，须入住女生宿舍。2026年12月25日前须已任学校认可的主要学生干部满一年，并能提供证明。 两岗限选一个。",
+      "basis": "岗位表的其他说明明确纳入编制管理。",
+      "batch": "2027届须在报名时无工作单位，8月底前取得双证，1989年1月1日及以后出生。初审后于1月7日12时前缴费，需提供党员及任职证明。",
+      "applyLabel": ""
+    },
+    {
+      "id": "cgs27-243",
+      "title": "钻探岗 A",
+      "org": "中国地质调查局地球物理调查中心",
+      "code": "表序 243",
+      "regions": [
+        "河北"
+      ],
+      "city": "廊坊",
+      "degree": "硕士及以上",
+      "people": 1,
+      "mode": "dated",
+      "start": "2026-12-25",
+      "end": "2027-01-05 17:00",
+      "checked": "2026-12-31 16:52",
+      "source": "https://www.mohrss.gov.cn/SYrlzyhshbzb/fwyd/SYkaoshizhaopin/zyhgjjgsydwgkzp/zpgg/202612/t20261225_604490.html",
+      "apply": "https://www.sydwgkzp.cn/cgs/",
+      "sheet": "https://www.mohrss.gov.cn/SYrlzyhshbzb/fwyd/SYkaoshizhaopin/zyhgjjgsydwgkzp/zpgg/202612/P020261225340003674504.xls",
+      "field": "地质与矿业",
+      "nature": "事业单位待核",
+      "major": "资源与环境（0857）等。",
+      "rule": "四级须达到425分，需掌握钻探工程知识，能管理野外钻探现场并编写钻探施工设计。 地调局本批限报一岗。",
+      "basis": "事业单位公开招聘。公告说明聘用及试用流程，未明确对应编制。",
+      "batch": "地调局第一批应届岗。1987年12月1日后出生，非定向、非委培，在校及择业期内无社保缴存记录，2027年底前取得双证。编号为岗位表序号。",
+      "applyLabel": ""
+    },
+    {
+      "id": "cgs27-23",
+      "title": "地球化学勘查技术岗",
+      "org": "中国地质调查局南京地质调查中心",
+      "code": "表序 23",
+      "regions": [
+        "江苏"
+      ],
+      "city": "南京",
+      "degree": "硕士及以上",
+      "people": 1,
+      "mode": "dated",
+      "start": "2026-12-25",
+      "end": "2027-01-05 17:00",
+      "checked": "2026-12-31 16:52",
+      "source": "https://www.mohrss.gov.cn/SYrlzyhshbzb/fwyd/SYkaoshizhaopin/zyhgjjgsydwgkzp/zpgg/202612/t20261225_604490.html",
+      "apply": "https://www.sydwgkzp.cn/cgs/",
+      "sheet": "https://www.mohrss.gov.cn/SYrlzyhshbzb/fwyd/SYkaoshizhaopin/zyhgjjgsydwgkzp/zpgg/202612/P020261225340003674504.xls",
+      "field": "地质与矿业",
+      "nature": "事业单位待核",
+      "major": "列出资源与环境（0857），另要求本硕均为地质类。",
+      "rule": "先核实本科专业和硕士方向是否均属地质类。有地球化学调查或勘查经历者优先。 地调局本批限报一岗。",
+      "basis": "事业单位公开招聘。公告说明聘用及试用流程，未明确对应编制。",
+      "batch": "地调局第一批应届岗。1987年12月1日后出生，非定向、非委培，在校及择业期内无社保缴存记录，2027年底前取得双证。编号为岗位表序号。",
+      "applyLabel": ""
+    },
+    {
+      "id": "cgs27-169",
+      "title": "浮选药剂研发岗 B",
+      "org": "中国地质科学院郑州矿产综合利用研究所",
+      "code": "表序 169",
+      "regions": [
+        "河南"
+      ],
+      "city": "郑州",
+      "degree": "硕士",
+      "people": 1,
+      "mode": "dated",
+      "start": "2026-12-25",
+      "end": "2027-01-05 17:00",
+      "checked": "2026-12-31 16:52",
+      "source": "https://www.mohrss.gov.cn/SYrlzyhshbzb/fwyd/SYkaoshizhaopin/zyhgjjgsydwgkzp/zpgg/202612/t20261225_604490.html",
+      "apply": "https://www.sydwgkzp.cn/cgs/",
+      "sheet": "https://www.mohrss.gov.cn/SYrlzyhshbzb/fwyd/SYkaoshizhaopin/zyhgjjgsydwgkzp/zpgg/202612/P020261225340003674504.xls",
+      "field": "地质与矿业",
+      "nature": "事业单位待核",
+      "major": "列出资源与环境（0857），要求本硕专业一致或相近。",
+      "rule": "只接受有机化合物或浮选药剂的结构设计与合成方向。选矿药剂合成项目经验优先。 地调局本批限报一岗。",
+      "basis": "事业单位公开招聘。公告说明聘用及试用流程，未明确对应编制。",
+      "batch": "地调局第一批应届岗。1987年12月1日后出生，非定向、非委培，在校及择业期内无社保缴存记录，2027年底前取得双证。编号为岗位表序号。",
+      "applyLabel": ""
+    },
+    {
+      "id": "cgs27-170",
+      "title": "选矿试验研究岗 B",
+      "org": "中国地质科学院郑州矿产综合利用研究所",
+      "code": "表序 170",
+      "regions": [
+        "河南"
+      ],
+      "city": "郑州",
+      "degree": "硕士",
+      "people": 1,
+      "mode": "dated",
+      "start": "2026-12-25",
+      "end": "2027-01-05 17:00",
+      "checked": "2026-12-31 16:52",
+      "source": "https://www.mohrss.gov.cn/SYrlzyhshbzb/fwyd/SYkaoshizhaopin/zyhgjjgsydwgkzp/zpgg/202612/t20261225_604490.html",
+      "apply": "https://www.sydwgkzp.cn/cgs/",
+      "sheet": "https://www.mohrss.gov.cn/SYrlzyhshbzb/fwyd/SYkaoshizhaopin/zyhgjjgsydwgkzp/zpgg/202612/P020261225340003674504.xls",
+      "field": "地质与矿业",
+      "nature": "事业单位待核",
+      "major": "列出资源与环境（0857），要求本硕专业一致或相近。",
+      "rule": "研究方向须为矿物加工工程。有矿产资源综合利用相关项目经历者优先。 地调局本批限报一岗。",
+      "basis": "事业单位公开招聘。公告说明聘用及试用流程，未明确对应编制。",
+      "batch": "地调局第一批应届岗。1987年12月1日后出生，非定向、非委培，在校及择业期内无社保缴存记录，2027年底前取得双证。编号为岗位表序号。",
+      "applyLabel": ""
+    },
+    {
+      "id": "cgs27-22",
+      "title": "高光谱地质调查岗",
+      "org": "中国地质调查局南京地质调查中心",
+      "code": "表序 22",
+      "regions": [
+        "江苏"
+      ],
+      "city": "南京",
+      "degree": "硕士及以上",
+      "people": 2,
+      "mode": "dated",
+      "start": "2026-12-25",
+      "end": "2027-01-05 17:00",
+      "checked": "2026-12-31 16:52",
+      "source": "https://www.mohrss.gov.cn/SYrlzyhshbzb/fwyd/SYkaoshizhaopin/zyhgjjgsydwgkzp/zpgg/202612/t20261225_604490.html",
+      "apply": "https://www.sydwgkzp.cn/cgs/",
+      "sheet": "https://www.mohrss.gov.cn/SYrlzyhshbzb/fwyd/SYkaoshizhaopin/zyhgjjgsydwgkzp/zpgg/202612/P020261225340003674504.xls",
+      "field": "地质与矿业",
+      "nature": "事业单位待核",
+      "major": "专硕列地质工程（085703），未列整个0857大类。",
+      "rule": "本科须为遥感或地质类，硕士专业须符合岗位表。遥感地质调查及相关软件经验优先。 地调局本批限报一岗。",
+      "basis": "事业单位公开招聘。公告说明聘用及试用流程，未明确对应编制。",
+      "batch": "地调局第一批应届岗。1987年12月1日后出生，非定向、非委培，在校及择业期内无社保缴存记录，2027年底前取得双证。编号为岗位表序号。",
+      "applyLabel": ""
+    },
+    {
+      "id": "cgs27-25",
+      "title": "地球物理勘查岗 C1",
+      "org": "中国地质调查局南京地质调查中心",
+      "code": "表序 25",
+      "regions": [
+        "江苏"
+      ],
+      "city": "南京",
+      "degree": "硕士及以上",
+      "people": 1,
+      "mode": "dated",
+      "start": "2026-12-25",
+      "end": "2027-01-05 17:00",
+      "checked": "2026-12-31 16:52",
+      "source": "https://www.mohrss.gov.cn/SYrlzyhshbzb/fwyd/SYkaoshizhaopin/zyhgjjgsydwgkzp/zpgg/202612/t20261225_604490.html",
+      "apply": "https://www.sydwgkzp.cn/cgs/",
+      "sheet": "https://www.mohrss.gov.cn/SYrlzyhshbzb/fwyd/SYkaoshizhaopin/zyhgjjgsydwgkzp/zpgg/202612/P020261225340003674504.xls",
+      "field": "地质与矿业",
+      "nature": "事业单位待核",
+      "major": "专硕列地质工程（085703），未列整个0857大类。",
+      "rule": "本硕专业须为地球物理类。需先确认目录和方向，野外物探、计算机编程经验优先。 地调局本批限报一岗。",
+      "basis": "事业单位公开招聘。公告说明聘用及试用流程，未明确对应编制。",
+      "batch": "地调局第一批应届岗。1987年12月1日后出生，非定向、非委培，在校及择业期内无社保缴存记录，2027年底前取得双证。编号为岗位表序号。",
+      "applyLabel": ""
+    },
+    {
+      "id": "sdg27-dk",
+      "title": "环保技术员",
+      "org": "山东省地矿工程集团有限公司",
+      "regions": [
+        "山东"
+      ],
+      "city": "济南、东营、青岛、烟台",
+      "degree": "本科及以上",
+      "people": 2,
+      "mode": "dated",
+      "start": null,
+      "end": "2027-01-05",
+      "checked": "2026-12-31 16:54",
+      "source": "https://jnhrss.jinan.gov.cn/col/col18309/art/2026/art_f74856cb86b44c2b9b91fc32b2d4271f.html",
+      "apply": "https://sdhjjt.zhaopin.com/zk/#/notice_new?prantMenuid=77df7adf440249be84fbff8d8fec6609",
+      "field": "生态与环境治理",
+      "nature": "国央企",
+      "major": "环境科学与工程、环境工程、资源环境科学等相关专业。",
+      "rule": "负责水、气、声、土监测和环保项目监督，四市合计2人。专业以用人单位认定为准。 本批仅限报一岗。",
+      "basis": "山东黄金集团及权属单位企业招聘。",
+      "batch": "山东黄金集团秋季校招。2027年8月31日前取得双证，网上报名时进入「校园招聘」下的「招聘岗位」按单位筛选。",
+      "applyLabel": ""
+    },
+    {
+      "id": "sdg27-jc",
+      "title": "环保技术员",
+      "org": "山东黄金金创集团有限公司",
+      "regions": [
+        "山东"
+      ],
+      "city": "烟台蓬莱",
+      "degree": "本科及以上",
+      "people": 1,
+      "mode": "dated",
+      "start": null,
+      "end": "2027-01-05",
+      "checked": "2026-12-31 16:54",
+      "source": "https://jnhrss.jinan.gov.cn/col/col18309/art/2026/art_f74856cb86b44c2b9b91fc32b2d4271f.html",
+      "apply": "https://sdhjjt.zhaopin.com/zk/#/notice_new?prantMenuid=77df7adf440249be84fbff8d8fec6609",
+      "field": "生态与环境治理",
+      "nature": "国央企",
+      "major": "环境科学与工程、环境工程、资源环境科学等相关专业。",
+      "rule": "负责监测上报及环保档案管理。专业以用人单位认定为准。 本批仅限报一岗。",
+      "basis": "山东黄金集团及权属单位企业招聘。",
+      "batch": "山东黄金集团秋季校招。2027年8月31日前取得双证，网上报名时进入「校园招聘」下的「招聘岗位」按单位筛选。",
+      "applyLabel": ""
+    },
+    {
+      "id": "sdg27-yn",
+      "title": "环保技术员",
+      "org": "山东黄金矿业（沂南）有限公司",
+      "regions": [
+        "山东"
+      ],
+      "city": "临沂沂南",
+      "degree": "本科及以上",
+      "people": 2,
+      "mode": "dated",
+      "start": null,
+      "end": "2027-01-05",
+      "checked": "2026-12-31 16:54",
+      "source": "https://jnhrss.jinan.gov.cn/col/col18309/art/2026/art_f74856cb86b44c2b9b91fc32b2d4271f.html",
+      "apply": "https://sdhjjt.zhaopin.com/zk/#/notice_new?prantMenuid=77df7adf440249be84fbff8d8fec6609",
+      "field": "生态与环境治理",
+      "nature": "国央企",
+      "major": "环境科学与工程、环境工程、资源环境科学等相关专业。",
+      "rule": "负责环保检查及档案管理。专业以用人单位认定为准。 本批仅限报一岗。",
+      "basis": "山东黄金集团及权属单位企业招聘。",
+      "batch": "山东黄金集团秋季校招。2027年8月31日前取得双证，网上报名时进入「校园招聘」下的「招聘岗位」按单位筛选。",
+      "applyLabel": ""
+    },
+    {
+      "id": "sdg27-zg",
+      "title": "环保技术员",
+      "org": "山金重工有限公司",
+      "regions": [
+        "山东"
+      ],
+      "city": "烟台莱州",
+      "degree": "本科及以上",
+      "people": 1,
+      "mode": "dated",
+      "start": null,
+      "end": "2027-01-05",
+      "checked": "2026-12-31 16:54",
+      "source": "https://jnhrss.jinan.gov.cn/col/col18309/art/2026/art_f74856cb86b44c2b9b91fc32b2d4271f.html",
+      "apply": "https://sdhjjt.zhaopin.com/zk/#/notice_new?prantMenuid=77df7adf440249be84fbff8d8fec6609",
+      "field": "生态与环境治理",
+      "nature": "国央企",
+      "major": "环境科学与工程、环境工程、资源环境科学等相关专业。",
+      "rule": "负责环保材料、培训及应急演练。专业以用人单位认定为准。 本批仅限报一岗。",
+      "basis": "山东黄金集团及权属单位企业招聘。",
+      "batch": "山东黄金集团秋季校招。2027年8月31日前取得双证，网上报名时进入「校园招聘」下的「招聘岗位」按单位筛选。",
+      "applyLabel": ""
+    },
+    {
+      "id": "sdg27-sx",
+      "title": "环保技术员",
+      "org": "嵩县山金矿业有限公司",
+      "regions": [
+        "河南"
+      ],
+      "city": "洛阳嵩县",
+      "degree": "本科及以上",
+      "people": 1,
+      "mode": "dated",
+      "start": null,
+      "end": "2027-01-05",
+      "checked": "2026-12-31 16:54",
+      "source": "https://jnhrss.jinan.gov.cn/col/col18309/art/2026/art_f74856cb86b44c2b9b91fc32b2d4271f.html",
+      "apply": "https://sdhjjt.zhaopin.com/zk/#/notice_new?prantMenuid=77df7adf440249be84fbff8d8fec6609",
+      "field": "生态与环境治理",
+      "nature": "国央企",
+      "major": "环境科学与工程、环境工程、资源环境科学等相关专业。",
+      "rule": "负责土壤污染隐患排查与三废台账。专业以用人单位认定为准。 本批仅限报一岗。",
+      "basis": "山东黄金集团及权属单位企业招聘。",
+      "batch": "山东黄金集团秋季校招。2027年8月31日前取得双证，网上报名时进入「校园招聘」下的「招聘岗位」按单位筛选。",
+      "applyLabel": ""
+    },
+    {
+      "id": "sdg27-dom",
+      "title": "“试金石”管培生",
+      "org": "山东黄金集团有限公司",
+      "regions": [
+        "山东"
+      ],
+      "city": "济南及权属公司所在地",
+      "degree": "硕士及以上",
+      "people": 15,
+      "mode": "dated",
+      "start": null,
+      "end": "2027-01-05",
+      "checked": "2026-12-31 16:54",
+      "source": "https://jnhrss.jinan.gov.cn/col/col18309/art/2026/art_f74856cb86b44c2b9b91fc32b2d4271f.html",
+      "apply": "https://sdhjjt.zhaopin.com/zk/#/notice_new?prantMenuid=77df7adf440249be84fbff8d8fec6609",
+      "field": "综合与管理",
+      "nature": "国央企",
+      "major": "国内高校2027年优秀应届毕业生，含工学、理学等大类。",
+      "rule": "国内方向，多岗位轮岗，工作地可能在省外。先核实优秀毕业生条件及院校要求。 本批仅限报一岗。",
+      "basis": "山东黄金集团及权属单位企业招聘。",
+      "batch": "山东黄金集团秋季校招。2027年8月31日前取得双证，网上报名时进入「校园招聘」下的「招聘岗位」按单位筛选。",
+      "applyLabel": ""
+    },
+    {
+      "id": "sdg27-geo",
+      "title": "地质技术员",
+      "org": "山东黄金地质矿产勘查有限公司",
+      "regions": [
+        "山东"
+      ],
+      "city": "烟台莱州及项目驻地",
+      "degree": "硕士及以上",
+      "people": 1,
+      "mode": "dated",
+      "start": null,
+      "end": "2027-01-05",
+      "checked": "2026-12-31 16:54",
+      "source": "https://jnhrss.jinan.gov.cn/col/col18309/art/2026/art_f74856cb86b44c2b9b91fc32b2d4271f.html",
+      "apply": "https://sdhjjt.zhaopin.com/zk/#/notice_new?prantMenuid=77df7adf440249be84fbff8d8fec6609",
+      "field": "地质与矿业",
+      "nature": "国央企",
+      "major": "资源与环境专业学位限地质工程领域等相关专业。",
+      "rule": "确认硕士是否为地质工程方向，需接受项目驻地安排。 本批仅限报一岗。",
+      "basis": "山东黄金集团及权属单位企业招聘。",
+      "batch": "山东黄金集团秋季校招。2027年8月31日前取得双证，网上报名时进入「校园招聘」下的「招聘岗位」按单位筛选。",
+      "applyLabel": ""
+    },
+    {
+      "id": "yrcc27-1229",
+      "title": "河势水质监测",
+      "org": "长垣黄河河务局运行观测科",
+      "code": "1229",
+      "regions": [
+        "河南"
+      ],
+      "city": "新乡长垣",
+      "degree": "硕士及以上",
+      "people": 1,
+      "mode": "dated",
+      "start": "2027-01-08 12:00",
+      "end": "2027-01-15 12:00",
+      "checked": "2026-12-31 16:53",
+      "source": "http://www.yrcc.gov.cn/rcgkzpzl/zpgg/202612/t20261225_456850.html",
+      "apply": "http://www.yrcc.gov.cn/rcgkzpzl/index.html",
+      "sheet": "http://www.yrcc.gov.cn/rcgkzpzl/zpgg/202612/P020261225429619986495.xls",
+      "field": "水利与测绘",
+      "nature": "事业单位待核",
+      "major": "硕士专业明列资源与环境（0857）。",
+      "rule": "河势、水位观测及水质监测。外语和政治面貌不限。 黄委本批限报一岗。",
+      "basis": "黄委所属事业单位招聘，具体岗位编制以招聘单位确认为准。",
+      "batch": "非定向、非委培，1987年12月1日后出生，在校及择业期间无社保缴存记录。报到时须有双证，按最高学历报考。",
+      "applyLabel": "招聘专栏"
+    },
+    {
+      "id": "yrcc27-1215",
+      "title": "河势水位观测及信息化建设",
+      "org": "惠金黄河河务局运行观测科",
+      "code": "1215",
+      "regions": [
+        "河南"
+      ],
+      "city": "郑州",
+      "degree": "本科及以上",
+      "people": 1,
+      "mode": "dated",
+      "start": "2027-01-08 12:00",
+      "end": "2027-01-15 12:00",
+      "checked": "2026-12-31 16:53",
+      "source": "http://www.yrcc.gov.cn/rcgkzpzl/zpgg/202612/t20261225_456850.html",
+      "apply": "http://www.yrcc.gov.cn/rcgkzpzl/index.html",
+      "sheet": "http://www.yrcc.gov.cn/rcgkzpzl/zpgg/202612/P020261225429619986495.xls",
+      "field": "水利与测绘",
+      "nature": "事业单位待核",
+      "major": "研究生专业明列资源与环境（0857）。",
+      "rule": "河势、水位观测及防汛通讯设备运行管理。外语和政治面貌不限。 黄委本批限报一岗。",
+      "basis": "黄委所属事业单位招聘，具体岗位编制以招聘单位确认为准。",
+      "batch": "非定向、非委培，1987年12月1日后出生，在校及择业期间无社保缴存记录。报到时须有双证，按最高学历报考。",
+      "applyLabel": "招聘专栏"
+    },
+    {
+      "id": "yrcc27-1105",
+      "title": "引水生产",
+      "org": "山东黄河河口管理局经济发展管理局宫家闸管所",
+      "code": "1105",
+      "regions": [
+        "山东"
+      ],
+      "city": "宫家闸管所",
+      "degree": "本科及以上",
+      "people": 1,
+      "mode": "dated",
+      "start": "2027-01-08 12:00",
+      "end": "2027-01-15 12:00",
+      "checked": "2026-12-31 16:53",
+      "source": "http://www.yrcc.gov.cn/rcgkzpzl/zpgg/202612/t20261225_456850.html",
+      "apply": "http://www.yrcc.gov.cn/rcgkzpzl/index.html",
+      "sheet": "http://www.yrcc.gov.cn/rcgkzpzl/zpgg/202612/P020261225429619986495.xls",
+      "field": "水利与测绘",
+      "nature": "事业单位待核",
+      "major": "专硕方向列测绘工程（085704）等。",
+      "rule": "未列整个0857大类，须按最高学历确认专业。工作含供水管理、测量和调度。 黄委本批限报一岗。",
+      "basis": "黄委所属事业单位招聘，具体岗位编制以招聘单位确认为准。",
+      "batch": "非定向、非委培，1987年12月1日后出生，在校及择业期间无社保缴存记录。报到时须有双证，按最高学历报考。",
+      "applyLabel": "招聘专栏"
+    },
+    {
+      "id": "yrcc27-1115",
+      "title": "工程勘测",
+      "org": "历城黄河河务局遥墙管理段",
+      "code": "1115",
+      "regions": [
+        "山东"
+      ],
+      "city": "济南历城",
+      "degree": "硕士及以上",
+      "people": 1,
+      "mode": "dated",
+      "start": "2027-01-08 12:00",
+      "end": "2027-01-15 12:00",
+      "checked": "2026-12-31 16:53",
+      "source": "http://www.yrcc.gov.cn/rcgkzpzl/zpgg/202612/t20261225_456850.html",
+      "apply": "http://www.yrcc.gov.cn/rcgkzpzl/index.html",
+      "sheet": "http://www.yrcc.gov.cn/rcgkzpzl/zpgg/202612/P020261225429619986495.xls",
+      "field": "水利与测绘",
+      "nature": "事业单位待核",
+      "major": "专硕方向列测绘工程（085704）等。",
+      "rule": "未列整个0857大类，须按最高学历确认专业。 黄委本批限报一岗。",
+      "basis": "黄委所属事业单位招聘，具体岗位编制以招聘单位确认为准。",
+      "batch": "非定向、非委培，1987年12月1日后出生，在校及择业期间无社保缴存记录。报到时须有双证，按最高学历报考。",
+      "applyLabel": "招聘专栏"
+    },
+    {
+      "id": "yrcc27-1141",
+      "title": "工程勘测",
+      "org": "高青黄河河务局大刘家管理段",
+      "code": "1141",
+      "regions": [
+        "山东"
+      ],
+      "city": "淄博高青",
+      "degree": "硕士及以上",
+      "people": 1,
+      "mode": "dated",
+      "start": "2027-01-08 12:00",
+      "end": "2027-01-15 12:00",
+      "checked": "2026-12-31 16:53",
+      "source": "http://www.yrcc.gov.cn/rcgkzpzl/zpgg/202612/t20261225_456850.html",
+      "apply": "http://www.yrcc.gov.cn/rcgkzpzl/index.html",
+      "sheet": "http://www.yrcc.gov.cn/rcgkzpzl/zpgg/202612/P020261225429619986495.xls",
+      "field": "水利与测绘",
+      "nature": "事业单位待核",
+      "major": "专硕方向列测绘工程（085704）等。",
+      "rule": "未列整个0857大类，须按最高学历确认专业。 黄委本批限报一岗。",
+      "basis": "黄委所属事业单位招聘，具体岗位编制以招聘单位确认为准。",
+      "batch": "非定向、非委培，1987年12月1日后出生，在校及择业期间无社保缴存记录。报到时须有双证，按最高学历报考。",
+      "applyLabel": "招聘专栏"
+    },
+    {
+      "id": "yrcc27-1234",
+      "title": "工程运行管理",
+      "org": "温县黄河河务局运行观测科",
+      "code": "1234",
+      "regions": [
+        "河南"
+      ],
+      "city": "焦作温县",
+      "degree": "硕士及以上",
+      "people": 1,
+      "mode": "dated",
+      "start": "2027-01-08 12:00",
+      "end": "2027-01-15 12:00",
+      "checked": "2026-12-31 16:53",
+      "source": "http://www.yrcc.gov.cn/rcgkzpzl/zpgg/202612/t20261225_456850.html",
+      "apply": "http://www.yrcc.gov.cn/rcgkzpzl/index.html",
+      "sheet": "http://www.yrcc.gov.cn/rcgkzpzl/zpgg/202612/P020261225429619986495.xls",
+      "field": "水利与测绘",
+      "nature": "事业单位待核",
+      "major": "专硕列地质工程（085703）。环境工程列的是学硕代码。",
+      "rule": "未列整个0857大类，需按最高学历核实专业代码。 黄委本批限报一岗。",
+      "basis": "黄委所属事业单位招聘，具体岗位编制以招聘单位确认为准。",
+      "batch": "非定向、非委培，1987年12月1日后出生，在校及择业期间无社保缴存记录。报到时须有双证，按最高学历报考。",
+      "applyLabel": "招聘专栏"
+    },
+    {
+      "id": "sdg27-analysis-jc",
+      "title": "化学分析技术员",
+      "org": "山东黄金金创集团有限公司",
+      "regions": [
+        "山东"
+      ],
+      "city": "烟台蓬莱",
+      "degree": "本科及以上",
+      "people": 1,
+      "mode": "dated",
+      "start": null,
+      "end": "2027-01-05",
+      "checked": "2026-12-31 16:54",
+      "source": "https://jnhrss.jinan.gov.cn/col/col18309/art/2026/art_f74856cb86b44c2b9b91fc32b2d4271f.html",
+      "apply": "https://sdhjjt.zhaopin.com/zk/#/notice_new?prantMenuid=77df7adf440249be84fbff8d8fec6609",
+      "field": "化验与检测",
+      "nature": "国央企",
+      "major": "含环境工程等相关专业。",
+      "rule": "需核对专业方向和化学分析实验要求。 本批仅限报一岗。",
+      "basis": "山东黄金集团及权属单位企业招聘。",
+      "batch": "山东黄金集团秋季校招。2027年8月31日前取得双证，网上报名时进入「校园招聘」下的「招聘岗位」按单位筛选。",
+      "applyLabel": ""
+    },
+    {
+      "id": "sdg27-analysis-jz",
+      "title": "化学分析技术员",
+      "org": "山东金洲矿业集团有限公司",
+      "regions": [
+        "山东"
+      ],
+      "city": "威海乳山",
+      "degree": "本科及以上",
+      "people": 1,
+      "mode": "dated",
+      "start": null,
+      "end": "2027-01-05",
+      "checked": "2026-12-31 16:54",
+      "source": "https://jnhrss.jinan.gov.cn/col/col18309/art/2026/art_f74856cb86b44c2b9b91fc32b2d4271f.html",
+      "apply": "https://sdhjjt.zhaopin.com/zk/#/notice_new?prantMenuid=77df7adf440249be84fbff8d8fec6609",
+      "field": "化验与检测",
+      "nature": "国央企",
+      "major": "含环境工程等相关专业。",
+      "rule": "需核对专业方向和化学分析实验要求。 本批仅限报一岗。",
+      "basis": "山东黄金集团及权属单位企业招聘。",
+      "batch": "山东黄金集团秋季校招。2027年8月31日前取得双证，网上报名时进入「校园招聘」下的「招聘岗位」按单位筛选。",
+      "applyLabel": ""
+    },
+    {
+      "id": "sdg27-analysis-jx",
+      "title": "化学分析技术员",
+      "org": "青岛金星矿业股份有限公司",
+      "regions": [
+        "山东"
+      ],
+      "city": "青岛平度",
+      "degree": "本科及以上",
+      "people": 2,
+      "mode": "dated",
+      "start": null,
+      "end": "2027-01-05",
+      "checked": "2026-12-31 16:54",
+      "source": "https://jnhrss.jinan.gov.cn/col/col18309/art/2026/art_f74856cb86b44c2b9b91fc32b2d4271f.html",
+      "apply": "https://sdhjjt.zhaopin.com/zk/#/notice_new?prantMenuid=77df7adf440249be84fbff8d8fec6609",
+      "field": "化验与检测",
+      "nature": "国央企",
+      "major": "含环境工程等相关专业。",
+      "rule": "需核对专业方向和化学分析实验要求。 本批仅限报一岗。",
+      "basis": "山东黄金集团及权属单位企业招聘。",
+      "batch": "山东黄金集团秋季校招。2027年8月31日前取得双证，网上报名时进入「校园招聘」下的「招聘岗位」按单位筛选。",
+      "applyLabel": ""
+    },
+    {
+      "id": "sdg27-analysis-dk",
+      "title": "化学分析技术员",
+      "org": "山东省地矿工程集团有限公司",
+      "regions": [
+        "山东"
+      ],
+      "city": "济南、东营、青岛、烟台",
+      "degree": "本科及以上",
+      "people": 1,
+      "mode": "dated",
+      "start": null,
+      "end": "2027-01-05",
+      "checked": "2026-12-31 16:54",
+      "source": "https://jnhrss.jinan.gov.cn/col/col18309/art/2026/art_f74856cb86b44c2b9b91fc32b2d4271f.html",
+      "apply": "https://sdhjjt.zhaopin.com/zk/#/notice_new?prantMenuid=77df7adf440249be84fbff8d8fec6609",
+      "field": "化验与检测",
+      "nature": "国央企",
+      "major": "含环境工程等相关专业。",
+      "rule": "需核对专业方向和化学分析实验要求。 本批仅限报一岗。",
+      "basis": "山东黄金集团及权属单位企业招聘。",
+      "batch": "山东黄金集团秋季校招。2027年8月31日前取得双证，网上报名时进入「校园招聘」下的「招聘岗位」按单位筛选。",
+      "applyLabel": ""
+    },
+    {
+      "id": "campus27-sinochem-eia",
+      "title": "环保咨询工程师",
+      "org": "中蓝连海设计研究院有限公司",
+      "regions": [
+        "江苏",
+        "上海"
+      ],
+      "city": "连云港海州、上海",
+      "degree": "硕士及以上",
+      "people": null,
+      "mode": "button",
+      "start": null,
+      "end": null,
+      "checked": "2026-12-31 17:19",
+      "source": "https://sinochem.hotjob.cn/SU610b91ee0dcad4106ff11c21/pb/posDetail.html?postId=6aa373be38cb5261fe5f31e6&postType=campus",
+      "apply": "https://sinochem.hotjob.cn/SU610b91ee0dcad4106ff11c21/pb/posDetail.html?postId=6aa373be38cb5261fe5f31e6&postType=campus",
+      "field": "生态与环境治理",
+      "nature": "国央企",
+      "major": "明确接受资源与环境。",
+      "rule": "需独立写环评核心章节，掌握 Office 和 CAD，适应短期出差。岗位列出英语六级，GIS 或相关实习经历优先。两地共享一个投递入口。",
+      "basis": "",
+      "batch": "2027届校园招聘。官网页面显示投递入口，未公布截止时间，剩余名额需以招聘单位答复为准。",
+      "applyLabel": ""
+    },
+    {
+      "id": "campus27-sinochem-hse",
+      "title": "HSE技术",
+      "org": "中化蓝天氟材料有限公司",
+      "regions": [
+        "浙江"
+      ],
+      "city": "绍兴上虞",
+      "degree": "硕士及以上",
+      "people": null,
+      "mode": "button",
+      "start": null,
+      "end": null,
+      "checked": "2026-12-31 17:19",
+      "source": "https://wecruit.hotjob.cn/SU610b91ee0dcad4106ff11c21/pb/posDetail.html?postId=6aa3526238cb5261fe5ef276&postType=campus",
+      "apply": "https://wecruit.hotjob.cn/SU610b91ee0dcad4106ff11c21/pb/posDetail.html?postId=6aa3526238cb5261fe5ef276&postType=campus",
+      "field": "安环与安全生产",
+      "nature": "国央企",
+      "major": "明确接受资源与环境。",
+      "rule": "成绩优秀，办公和文字能力较好。硕士培养期9个月，需接受四班三倒。",
+      "basis": "",
+      "batch": "2027届校园招聘。官网页面显示投递入口，未公布截止时间，剩余名额需以招聘单位答复为准。",
+      "applyLabel": ""
+    },
+    {
+      "id": "campus27-crrc-qd",
+      "title": "支持技术工程师",
+      "org": "四方股份公司",
+      "regions": [
+        "山东"
+      ],
+      "city": "青岛城阳",
+      "degree": "本科及以上",
+      "people": null,
+      "mode": "button",
+      "start": null,
+      "end": null,
+      "checked": "2026-12-31 17:19",
+      "source": "https://wecruit.hotjob.cn/SU64ca18dc6202cc125d483194/pb/posDetail.html?postId=6aa12ac438cb5261fe5b97fb&postType=campus",
+      "apply": "https://wecruit.hotjob.cn/SU64ca18dc6202cc125d483194/pb/posDetail.html?postId=6aa12ac438cb5261fe5b97fb&postType=campus",
+      "field": "安环与安全生产",
+      "nature": "国央企",
+      "major": "列环境工程等，含安全环保、职业健康、能源管理方向。",
+      "rule": "党员、学生干部优先。成绩前50%且无挂科，硕士需通过六级，须确认专业认可及实际分配方向。",
+      "basis": "",
+      "batch": "2027届校园招聘。官网页面显示投递入口，未公布截止时间，剩余名额需以招聘单位答复为准。",
+      "applyLabel": ""
+    },
+    {
+      "id": "campus27-intco",
+      "title": "安环专员",
+      "org": "山东英科环保再生资源股份有限公司",
+      "regions": [
+        "山东"
+      ],
+      "city": "淄博",
+      "degree": "本科及以上",
+      "people": null,
+      "mode": "button",
+      "start": null,
+      "end": null,
+      "checked": "2026-12-31 17:19",
+      "source": "https://global-intco.jobs.feishu.cn/251907/position/7673332807413975347/detail",
+      "apply": "https://global-intco.jobs.feishu.cn/251907/position/7673332807413975347/detail",
+      "field": "安环与安全生产",
+      "nature": "其他企业",
+      "major": "安全工程、环境工程、环境科学等相关专业优先。",
+      "rule": "涉及三废与噪声设施运维、车间安全检查、合规和应急。",
+      "basis": "",
+      "batch": "2027届校园招聘。官网页面显示投递入口，未公布截止时间，剩余名额需以招聘单位答复为准。",
+      "applyLabel": ""
+    },
+    {
+      "id": "campus27-weipu",
+      "title": "安全环保类",
+      "org": "山东惟普新材科技有限公司",
+      "regions": [
+        "山东"
+      ],
+      "city": "东营或宁夏银川",
+      "degree": "本科及以上",
+      "people": null,
+      "mode": "button",
+      "start": null,
+      "end": null,
+      "checked": "2026-12-31 17:19",
+      "source": "https://sdqcpc1.zhiye.com/campus/detail?jobAdId=6730e444-05d4-45a6-9832-d6625e01dbf8",
+      "apply": "https://sdqcpc1.zhiye.com/campus/detail?jobAdId=6730e444-05d4-45a6-9832-d6625e01dbf8",
+      "field": "安环与安全生产",
+      "nature": "其他企业",
+      "major": "安全工程、化学工程、环境工程等相关专业。",
+      "rule": "核实能否定岗东营。涉及安环巡检和应急管理，需接受不定时加班。相关证书优先。",
+      "basis": "",
+      "batch": "2027届校园招聘。官网页面显示投递入口，未公布截止时间，剩余名额需以招聘单位答复为准。",
+      "applyLabel": ""
+    },
+    {
+      "id": "campus27-hangzhou-water",
+      "title": "电气工程师／工艺工程师",
+      "org": "杭州水处理技术研究开发中心有限公司",
+      "regions": [
+        "浙江"
+      ],
+      "city": "杭州西湖",
+      "degree": "本科及以上",
+      "people": null,
+      "mode": "button",
+      "start": null,
+      "end": null,
+      "checked": "2026-12-31 17:19",
+      "source": "https://wecruit.hotjob.cn/SU610b91ee0dcad4106ff11c21/pb/posDetail.html?postId=6aa3525038cb5261fe5ef250&postType=campus",
+      "apply": "https://wecruit.hotjob.cn/SU610b91ee0dcad4106ff11c21/pb/posDetail.html?postId=6aa3525038cb5261fe5ef250&postType=campus",
+      "field": "生态与环境治理",
+      "nature": "国央企",
+      "major": "环境工程、给排水等相关专业。",
+      "rule": "优先看工艺工程师方向。需能读施工图与技术文档，两个方向共用一个投递入口。",
+      "basis": "",
+      "batch": "2027届校园招聘。官网页面显示投递入口，未公布截止时间，剩余名额需以招聘单位答复为准。",
+      "applyLabel": ""
+    },
+    {
+      "id": "campus27-sh-electric",
+      "title": "系统设计工程师",
+      "org": "上海电气电站水务工程公司",
+      "regions": [
+        "上海"
+      ],
+      "city": "上海",
+      "degree": "硕士及以上",
+      "people": 1,
+      "mode": "button",
+      "start": null,
+      "end": null,
+      "checked": "2026-12-31 17:19",
+      "source": "https://wecruit.hotjob.cn/SU60de8350bef57c519874bd36/pb/posDetail.html?postId=6a911a354315481304d9302c&postType=campus",
+      "apply": "https://wecruit.hotjob.cn/SU60de8350bef57c519874bd36/pb/posDetail.html?postId=6a911a354315481304d9302c&postType=campus",
+      "field": "生态与环境治理",
+      "nature": "国央企",
+      "major": "列化学工程、环境工程。",
+      "rule": "须确认专业方向是否认可，能用英语作技术交流，适应出差。",
+      "basis": "",
+      "batch": "2027届校园招聘。官网页面显示投递入口，未公布截止时间，剩余名额需以招聘单位答复为准。",
+      "applyLabel": ""
+    },
+    {
+      "id": "campus27-njcttq",
+      "title": "环保工程师",
+      "org": "南京正大天晴制药有限公司",
+      "regions": [
+        "江苏"
+      ],
+      "city": "南京栖霞",
+      "degree": "本科及以上",
+      "people": null,
+      "mode": "button",
+      "start": null,
+      "end": null,
+      "checked": "2026-12-31 17:19",
+      "source": "https://njcttq.zhiye.com/campus/detail?jobAdId=4551ef04-ac21-4a2f-8fb5-34252105f812",
+      "apply": "https://njcttq.zhiye.com/campus/detail?jobAdId=4551ef04-ac21-4a2f-8fb5-34252105f812",
+      "field": "生态与环境治理",
+      "nature": "其他企业",
+      "major": "环境、安全、人工智能等相关专业。",
+      "rule": "了解安环法规。负责污染治理、环境监测、排污合规和 EHS。",
+      "basis": "",
+      "batch": "2027届校园招聘。官网页面显示投递入口，未公布截止时间，剩余名额需以招聘单位答复为准。",
+      "applyLabel": ""
+    },
+    {
+      "id": "campus27-highstar",
+      "title": "安环工程师",
+      "org": "江苏海四达电源有限公司",
+      "regions": [
+        "江苏"
+      ],
+      "city": "南通启东",
+      "degree": "硕士",
+      "people": null,
+      "mode": "button",
+      "start": null,
+      "end": null,
+      "checked": "2026-12-31 17:19",
+      "source": "https://highstar.zhiye.com/campus/detail?jobAdId=72f8c309-ea54-4d38-ad67-2baf74412e8b",
+      "apply": "https://highstar.zhiye.com/campus/detail?jobAdId=72f8c309-ea54-4d38-ad67-2baf74412e8b",
+      "field": "安环与安全生产",
+      "nature": "其他企业",
+      "major": "安全工程、环保类优先。",
+      "rule": "需了解安全法规和锂电池相关标准。岗位号 J10919。",
+      "basis": "",
+      "batch": "2027届校园招聘。官网页面显示投递入口，未公布截止时间，剩余名额需以招聘单位答复为准。",
+      "applyLabel": ""
+    },
+    {
+      "id": "campus27-calb",
+      "title": "碳足迹工程师",
+      "org": "中创新航科技集团股份有限公司",
+      "regions": [
+        "江苏"
+      ],
+      "city": "常州",
+      "degree": "全日制硕士及以上",
+      "people": null,
+      "mode": "button",
+      "start": null,
+      "end": null,
+      "checked": "2026-12-31 17:19",
+      "source": "https://calbjs.zhiye.com/campus/detail?jobAdId=493fde31-5950-4a14-94d6-46dc7e4bf0e0",
+      "apply": "https://calbjs.zhiye.com/campus/detail?jobAdId=493fde31-5950-4a14-94d6-46dc7e4bf0e0",
+      "field": "低碳与能源",
+      "nature": "其他企业",
+      "major": "环境工程、环境管理、可持续发展等相关专业。",
+      "rule": "负责产品碳足迹建模。需核实专业方向及能力要求。岗位号 J14750。",
+      "basis": "",
+      "batch": "2027届校园招聘。官网页面显示投递入口，未公布截止时间，剩余名额需以招聘单位答复为准。",
+      "applyLabel": ""
+    },
+    {
+      "id": "campus27-wuxi",
+      "title": "项目／设备／EHS工程师",
+      "org": "药明康德",
+      "regions": [
+        "江苏"
+      ],
+      "city": "常州",
+      "degree": "本科及以上",
+      "people": null,
+      "mode": "button",
+      "start": null,
+      "end": null,
+      "checked": "2026-12-31 17:19",
+      "source": "https://wuxiapptec.zhiye.com/campus/detail?jobAdId=beee6c9a-62fc-4c47-b102-e3ed21275dbf",
+      "apply": "https://wuxiapptec.zhiye.com/campus/detail?jobAdId=beee6c9a-62fc-4c47-b102-e3ed21275dbf",
+      "field": "安环与安全生产",
+      "nature": "其他企业",
+      "major": "含环境工程等相关专业。",
+      "rule": "关注 EHS 方向，要求外语四级。多个方向共用一个投递入口。岗位号 J24917。",
+      "basis": "",
+      "batch": "2027届校园招聘。官网页面显示投递入口，未公布截止时间，剩余名额需以招聘单位答复为准。",
+      "applyLabel": ""
+    },
+    {
+      "id": "campus27-sinochem-market",
+      "title": "市场项目经理",
+      "org": "中化环境控股有限公司北京清洗事业部",
+      "regions": [
+        "山东",
+        "河北",
+        "江苏",
+        "浙江"
+      ],
+      "city": "鲁冀苏浙等多地",
+      "degree": "本科及以上",
+      "people": null,
+      "mode": "button",
+      "start": null,
+      "end": null,
+      "checked": "2026-12-31 17:19",
+      "source": "https://wecruit.hotjob.cn/SU610b91ee0dcad4106ff11c21/pb/posDetail.html?postId=6aa352daded00b8cb69ba738&postType=campus",
+      "apply": "https://wecruit.hotjob.cn/SU610b91ee0dcad4106ff11c21/pb/posDetail.html?postId=6aa352daded00b8cb69ba738&postType=campus",
+      "field": "综合与管理",
+      "nature": "国央企",
+      "major": "环境科学等相关工科。",
+      "rule": "涉及市场开发、长期出差和项目驻场。另有京晋津等地区，具体分配待核实。",
+      "basis": "",
+      "batch": "2027届校园招聘。官网页面显示投递入口，未公布截止时间，剩余名额需以招聘单位答复为准。",
+      "applyLabel": ""
+    },
+    {
+      "id": "zjhk-4",
+      "title": "业务三所环境咨询师",
+      "org": "浙江省环境科技股份有限公司",
+      "regions": [
+        "浙江"
+      ],
+      "city": "杭州总部，需核工作地",
+      "degree": "硕士",
+      "people": 1,
+      "mode": "verify",
+      "start": null,
+      "end": null,
+      "checked": "2026-12-31 16:59",
+      "source": "https://www.zjshjkj.com/?mod=recruitment",
+      "field": "生态与环境治理",
+      "nature": "其他企业",
+      "major": "环境等相关专业，校园和社会招聘共用名额。",
+      "rule": "须有水环境数模预测经验。 官网显示招聘中，未标明接收届别和截止时间。",
+      "basis": "",
+      "batch": "招聘形式含校招和社招，具体工作地与余量需核实。",
+      "applyLabel": ""
+    },
+    {
+      "id": "zjhk-5",
+      "title": "业务五所环境咨询师",
+      "org": "浙江省环境科技股份有限公司",
+      "regions": [
+        "浙江"
+      ],
+      "city": "杭州总部，需核工作地",
+      "degree": "硕士及以上",
+      "people": 2,
+      "mode": "verify",
+      "start": null,
+      "end": null,
+      "checked": "2026-12-31 16:59",
+      "source": "https://www.zjshjkj.com/?mod=recruitment",
+      "field": "生态与环境治理",
+      "nature": "其他企业",
+      "major": "环境等相关专业，校园和社会招聘共用名额。",
+      "rule": "环评或技术咨询项目经历优先。 官网显示招聘中，未标明接收届别和截止时间。",
+      "basis": "",
+      "batch": "招聘形式含校招和社招，具体工作地与余量需核实。",
+      "applyLabel": ""
+    },
+    {
+      "id": "zjhk-7",
+      "title": "环境风险研究所环境咨询师",
+      "org": "浙江省环境科技股份有限公司",
+      "regions": [
+        "浙江"
+      ],
+      "city": "杭州总部，需核工作地",
+      "degree": "硕士",
+      "people": 1,
+      "mode": "verify",
+      "start": null,
+      "end": null,
+      "checked": "2026-12-31 16:59",
+      "source": "https://www.zjshjkj.com/?mod=recruitment",
+      "field": "生态与环境治理",
+      "nature": "其他企业",
+      "major": "环境等相关专业，校园和社会招聘共用名额。",
+      "rule": "需熟悉污染防治工艺及设备，有环境咨询项目经历优先。 官网显示招聘中，未标明接收届别和截止时间。",
+      "basis": "",
+      "batch": "招聘形式含校招和社招，具体工作地与余量需核实。",
+      "applyLabel": ""
+    },
+    {
+      "id": "zjhk-8",
+      "title": "水环境研究所水环境工程师",
+      "org": "浙江省环境科技股份有限公司",
+      "regions": [
+        "浙江"
+      ],
+      "city": "杭州总部，需核工作地",
+      "degree": "硕士",
+      "people": 1,
+      "mode": "verify",
+      "start": null,
+      "end": null,
+      "checked": "2026-12-31 16:59",
+      "source": "https://www.zjshjkj.com/?mod=recruitment",
+      "field": "生态与环境治理",
+      "nature": "其他企业",
+      "major": "环境等相关专业，校园和社会招聘共用名额。",
+      "rule": "要求独立设计污水处理、水生态修复方案及施工图，精通 CAD，适应现场出差。 官网显示招聘中，未标明接收届别和截止时间。",
+      "basis": "",
+      "batch": "招聘形式含校招和社招，具体工作地与余量需核实。",
+      "applyLabel": ""
+    },
+    {
+      "id": "hbgeo-data",
+      "title": "数据技术有限公司专业技术岗",
+      "org": "河北省地理信息集团",
+      "regions": [
+        "河北"
+      ],
+      "city": "河北，具体驻地待核",
+      "degree": "本科及以上",
+      "people": 11,
+      "mode": "verify",
+      "start": null,
+      "end": null,
+      "checked": "2026-12-31 16:59",
+      "source": "https://www.sjzhr.com/newsDetail?id=2097864451143852034",
+      "field": "水利与测绘",
+      "nature": "国央企",
+      "major": "含环境工程、自然资源管理、生态、地质等。",
+      "rule": "计划至2027年上半年，招满即止。请确认余量、2027届入职时间、专业和外业出差安排。",
+      "basis": "",
+      "batch": "应届生招聘，报名方式及材料要求见原文。",
+      "applyLabel": ""
+    },
+    {
+      "id": "hbgeo-tech",
+      "title": "集团技术部专业技术岗",
+      "org": "河北省地理信息集团",
+      "regions": [
+        "河北"
+      ],
+      "city": "河北，具体驻地待核",
+      "degree": "硕士及以上",
+      "people": 2,
+      "mode": "verify",
+      "start": null,
+      "end": null,
+      "checked": "2026-12-31 16:59",
+      "source": "https://www.sjzhr.com/newsDetail?id=2097864451143852034",
+      "field": "水利与测绘",
+      "nature": "国央企",
+      "major": "含地质、生态、安全、测绘等。",
+      "rule": "计划至2027年上半年，招满即止。请确认余量、2027届入职时间、专业和外业出差安排。",
+      "basis": "",
+      "batch": "应届生招聘，报名方式及材料要求见原文。",
+      "applyLabel": ""
+    },
+    {
+      "id": "hbgeo-train",
+      "title": "管培生",
+      "org": "河北省地理信息集团",
+      "regions": [
+        "河北"
+      ],
+      "city": "河北，具体驻地待核",
+      "degree": "重点院校条件待核",
+      "people": 10,
+      "mode": "verify",
+      "start": null,
+      "end": null,
+      "checked": "2026-12-31 16:59",
+      "source": "https://www.sjzhr.com/newsDetail?id=2097864451143852034",
+      "field": "综合与管理",
+      "nature": "国央企",
+      "major": "含地质、矿业、海洋、水资源等方向。须满足院校要求。",
+      "rule": "计划至2027年上半年，招满即止。请确认余量、2027届入职时间、专业和外业出差安排。",
+      "basis": "",
+      "batch": "应届生招聘，报名方式及材料要求见原文。",
+      "applyLabel": ""
+    },
+    {
+      "id": "ah-energy",
+      "title": "辐射防护与安全研究中心招聘方向",
+      "org": "合肥综合性国家科学中心能源研究院",
+      "regions": [
+        "安徽"
+      ],
+      "city": "合肥",
+      "degree": "硕士或博士",
+      "people": null,
+      "mode": "verify",
+      "start": null,
+      "end": null,
+      "checked": "2026-12-31 16:59",
+      "source": "https://ie.ah.cn/?c=19&m=1758",
+      "field": "低碳与能源",
+      "nature": "事业单位待核",
+      "major": "明确列资源与环境。",
+      "rule": "2026年招聘简章未明确2027届入职安排、岗位名额及截止日，需先问询。",
+      "basis": "单位为事业单位，招聘形式和编制需进一步核实。",
+      "batch": "研究中心人才需求简章，缺具体岗位、人数及入职安排。",
+      "applyLabel": ""
+    },
+    {
+      "id": "dm26-108",
+      "title": "行政审批服务岗",
+      "org": "东明县公共资源交易中心（东明县政府采购中心）",
+      "code": "108",
+      "regions": [
+        "山东"
+      ],
+      "city": "菏泽东明",
+      "degree": "本科及以上，学士及以上",
+      "people": 1,
+      "mode": "dated",
+      "start": "2027-01-11 09:00",
+      "end": "2027-01-15 16:00",
+      "checked": "2026-12-31 17:12",
+      "source": "http://www.dmzf.gov.cn/2c9080888317c945018354be76390137/2c90808483d1711c0183ee59bda00030/2136389310352683008.html",
+      "apply": "http://www.dmzf.gov.cn/",
+      "sheet": "http://www.dmzf.gov.cn/upload-service/2c9080888317c945018354be76390137/2c90808483d1711c0183ee59bda00030/WY2136389276471005184.xlsx",
+      "field": "综合与管理",
+      "nature": "事业单位待核",
+      "major": "研究生可按工学门类（08）、经济学门类（02）或管理学门类（12）报考。",
+      "rule": "行政审批、综合协调及日常事务管理。 本批每人限报一个岗位。",
+      "basis": "公益一类事业单位专技岗位，公开材料未明确个人入编手续。",
+      "batch": "年龄38周岁及以下（1987年12月以后出生）。2027届须在2027年7月31日前取得学历学位证书。初审通过后于1月17日16时前缴费。",
+      "applyLabel": "县政府报名专栏"
+    },
+    {
+      "id": "dm26-202",
+      "title": "综合事务岗",
+      "org": "东明县城关街道办事处公共文化服务中心",
+      "code": "202",
+      "regions": [
+        "山东"
+      ],
+      "city": "菏泽东明",
+      "degree": "本科及以上，学士及以上",
+      "people": 1,
+      "mode": "dated",
+      "start": "2027-01-11 09:00",
+      "end": "2027-01-15 16:00",
+      "checked": "2026-12-31 17:12",
+      "source": "http://www.dmzf.gov.cn/2c9080888317c945018354be76390137/2c90808483d1711c0183ee59bda00030/2136389310352683008.html",
+      "apply": "http://www.dmzf.gov.cn/",
+      "sheet": "http://www.dmzf.gov.cn/upload-service/2c9080888317c945018354be76390137/2c90808483d1711c0183ee59bda00030/WY2136389276471005184.xlsx",
+      "field": "综合与管理",
+      "nature": "事业单位待核",
+      "major": "以研究生学历报考不限专业，本科学历报考另限专业。",
+      "rule": "负责综合协调、会务接待、信息汇总和基层事务。 本批每人限报一个岗位。",
+      "basis": "公益一类事业单位专技岗位，公开材料未明确个人入编手续。",
+      "batch": "年龄38周岁及以下（1987年12月以后出生）。2027届须在2027年7月31日前取得学历学位证书。初审通过后于1月17日16时前缴费。",
+      "applyLabel": "县政府报名专栏"
+    },
+    {
+      "id": "dm26-203",
+      "title": "综合文秘岗",
+      "org": "东明县刘楼镇公共文化服务中心",
+      "code": "203",
+      "regions": [
+        "山东"
+      ],
+      "city": "菏泽东明",
+      "degree": "本科及以上，学士及以上",
+      "people": 1,
+      "mode": "dated",
+      "start": "2027-01-11 09:00",
+      "end": "2027-01-15 16:00",
+      "checked": "2026-12-31 17:12",
+      "source": "http://www.dmzf.gov.cn/2c9080888317c945018354be76390137/2c90808483d1711c0183ee59bda00030/2136389310352683008.html",
+      "apply": "http://www.dmzf.gov.cn/",
+      "sheet": "http://www.dmzf.gov.cn/upload-service/2c9080888317c945018354be76390137/2c90808483d1711c0183ee59bda00030/WY2136389276471005184.xlsx",
+      "field": "综合与管理",
+      "nature": "事业单位待核",
+      "major": "以研究生学历报考不限专业，本科学历报考另限专业。",
+      "rule": "负责机关公文、文稿撰写及公共事务协调。 本批每人限报一个岗位。",
+      "basis": "公益一类事业单位专技岗位，公开材料未明确个人入编手续。",
+      "batch": "年龄38周岁及以下（1987年12月以后出生）。2027届须在2027年7月31日前取得学历学位证书。初审通过后于1月17日16时前缴费。",
+      "applyLabel": "县政府报名专栏"
+    },
+    {
+      "id": "dm26-208",
+      "title": "综合文秘岗",
+      "org": "东明县大屯镇公共文化服务中心",
+      "code": "208",
+      "regions": [
+        "山东"
+      ],
+      "city": "菏泽东明",
+      "degree": "本科及以上，学士及以上",
+      "people": 3,
+      "mode": "dated",
+      "start": "2027-01-11 09:00",
+      "end": "2027-01-15 16:00",
+      "checked": "2026-12-31 17:12",
+      "source": "http://www.dmzf.gov.cn/2c9080888317c945018354be76390137/2c90808483d1711c0183ee59bda00030/2136389310352683008.html",
+      "apply": "http://www.dmzf.gov.cn/",
+      "sheet": "http://www.dmzf.gov.cn/upload-service/2c9080888317c945018354be76390137/2c90808483d1711c0183ee59bda00030/WY2136389276471005184.xlsx",
+      "field": "综合与管理",
+      "nature": "事业单位待核",
+      "major": "研究生可按工学门类（08）、文学门类（05）或管理学门类（12）报考。",
+      "rule": "负责文稿、信息报送、企业服务与乡村振兴等工作。 本批每人限报一个岗位。",
+      "basis": "公益一类事业单位专技岗位，公开材料未明确个人入编手续。",
+      "batch": "年龄38周岁及以下（1987年12月以后出生）。2027届须在2027年7月31日前取得学历学位证书。初审通过后于1月17日16时前缴费。",
+      "applyLabel": "县政府报名专栏"
+    },
+    {
+      "id": "dm26-211",
+      "title": "综合业务岗",
+      "org": "东明县武胜桥镇公共文化服务中心",
+      "code": "211",
+      "regions": [
+        "山东"
+      ],
+      "city": "菏泽东明",
+      "degree": "本科及以上，学士及以上",
+      "people": 1,
+      "mode": "dated",
+      "start": "2027-01-11 09:00",
+      "end": "2027-01-15 16:00",
+      "checked": "2026-12-31 17:12",
+      "source": "http://www.dmzf.gov.cn/2c9080888317c945018354be76390137/2c90808483d1711c0183ee59bda00030/2136389310352683008.html",
+      "apply": "http://www.dmzf.gov.cn/",
+      "sheet": "http://www.dmzf.gov.cn/upload-service/2c9080888317c945018354be76390137/2c90808483d1711c0183ee59bda00030/WY2136389276471005184.xlsx",
+      "field": "综合与管理",
+      "nature": "事业单位待核",
+      "major": "以研究生学历报考不限专业，本科学历报考另限专业。",
+      "rule": "负责综合业务、区域经济和公共事务管理。 本批每人限报一个岗位。",
+      "basis": "公益一类事业单位专技岗位，公开材料未明确个人入编手续。",
+      "batch": "年龄38周岁及以下（1987年12月以后出生）。2027届须在2027年7月31日前取得学历学位证书。初审通过后于1月17日16时前缴费。",
+      "applyLabel": "县政府报名专栏"
+    },
+    {
+      "id": "cs27-z32",
+      "title": "职校化学工程类专业教师",
+      "org": "常熟市滨江职业技术学校",
+      "code": "Z32",
+      "regions": [
+        "江苏"
+      ],
+      "city": "苏州常熟",
+      "degree": "硕士及以上",
+      "people": 1,
+      "mode": "dated",
+      "start": "2027-01-03 09:00",
+      "end": "2027-01-07 16:00",
+      "checked": "2026-12-31 17:13",
+      "source": "https://hrss.suzhou.gov.cn/jsszhrss/gsgg/202612/db554beb3f514c21a924319c0fae17c5.shtml",
+      "apply": "https://xz.jscsedu.cn/",
+      "sheet": "https://hrss.suzhou.gov.cn/jsszhrss/gsgg/202612/db554beb3f514c21a924319c0fae17c5/files/048d8d9c27364320a64ecf9af7b6be47.xlsx",
+      "field": "教育与学生工作",
+      "nature": "明确事业编",
+      "major": "列环境工程、化学工程等专业，要求本硕专业相符或相近。",
+      "rule": "报名前核实专业认定。2027届报名时无工作单位，8月底前取得双证。可承诺2028年8月底前取得相应教师资格证。",
+      "basis": "常熟市教育系统公告首段明示公办学校事业编制。",
+      "batch": "户籍不限，硕士须为1983年1月3日及以后出生，本科及以上各学段均应具有相应学位。每人限报一岗。",
+      "applyLabel": ""
+    },
+    {
+      "id": "yckfq27-014",
+      "title": "安全监管岗",
+      "org": "盐城经济技术开发区安全环保局",
+      "code": "014",
+      "regions": [
+        "江苏"
+      ],
+      "city": "盐城经开区",
+      "degree": "本科及以上",
+      "people": 1,
+      "mode": "dated",
+      "start": "2027-01-04 09:00",
+      "end": "2027-01-15 16:00",
+      "checked": "2026-12-31 17:14",
+      "source": "https://kfq.yancheng.gov.cn/art/2026/12/21/art_12624_4477325.html",
+      "apply": "https://kfq.yancheng.gov.cn/art/2026/12/21/art_12624_4477325.html",
+      "sheet": "https://kfq.yancheng.gov.cn/module/download/downfile.jsp?classid=0&filename=4c2e5c3e05084e198fb8648e7ae460ff.pdf",
+      "field": "安环与安全生产",
+      "nature": "国央企",
+      "major": "安全生产类、机械工程类。",
+      "rule": "限公告 A、B、C 类院校，需确认专业目录。硕士一般须为1997年1月1日以后出生，有普通高中经历。",
+      "basis": "公告入职聘用条款明确人员身份为国企性质。",
+      "batch": "2027届须在年底前取得双证。另有本科阶段等限制。每人限报一岗，邮箱和材料清单见公告、岗位表。",
+      "applyLabel": ""
+    },
+    {
+      "id": "yckfq27-015",
+      "title": "环境保护岗",
+      "org": "盐城经济技术开发区安全环保局",
+      "code": "015",
+      "regions": [
+        "江苏"
+      ],
+      "city": "盐城经开区",
+      "degree": "本科及以上",
+      "people": 1,
+      "mode": "dated",
+      "start": "2027-01-04 09:00",
+      "end": "2027-01-15 16:00",
+      "checked": "2026-12-31 17:14",
+      "source": "https://kfq.yancheng.gov.cn/art/2026/12/21/art_12624_4477325.html",
+      "apply": "https://kfq.yancheng.gov.cn/art/2026/12/21/art_12624_4477325.html",
+      "sheet": "https://kfq.yancheng.gov.cn/module/download/downfile.jsp?classid=0&filename=4c2e5c3e05084e198fb8648e7ae460ff.pdf",
+      "field": "生态与环境治理",
+      "nature": "国央企",
+      "major": "环境保护类。",
+      "rule": "限公告 A、B、C 类院校，需确认专业目录。硕士一般须为1997年1月1日以后出生，有普通高中经历。",
+      "basis": "公告入职聘用条款明确人员身份为国企性质。",
+      "batch": "2027届须在年底前取得双证。另有本科阶段等限制。每人限报一岗，邮箱和材料清单见公告、岗位表。",
+      "applyLabel": ""
+    },
+    {
+      "id": "yckfq27-017",
+      "title": "政务服务岗",
+      "org": "盐城经济技术开发区行政审批局",
+      "code": "017",
+      "regions": [
+        "江苏"
+      ],
+      "city": "盐城经开区",
+      "degree": "本科及以上",
+      "people": 1,
+      "mode": "dated",
+      "start": "2027-01-04 09:00",
+      "end": "2027-01-15 16:00",
+      "checked": "2026-12-31 17:14",
+      "source": "https://kfq.yancheng.gov.cn/art/2026/12/21/art_12624_4477325.html",
+      "apply": "https://kfq.yancheng.gov.cn/art/2026/12/21/art_12624_4477325.html",
+      "sheet": "https://kfq.yancheng.gov.cn/module/download/downfile.jsp?classid=0&filename=4c2e5c3e05084e198fb8648e7ae460ff.pdf",
+      "field": "综合与管理",
+      "nature": "国央企",
+      "major": "环境保护类、城建规划类。",
+      "rule": "限公告 A、B、C 类院校，需确认专业目录。硕士一般须为1997年1月1日以后出生，有普通高中经历。",
+      "basis": "公告入职聘用条款明确人员身份为国企性质。",
+      "batch": "2027届须在年底前取得双证。另有本科阶段等限制。每人限报一岗，邮箱和材料清单见公告、岗位表。",
+      "applyLabel": ""
+    },
+    {
+      "id": "yckfq27-028",
+      "title": "安全监管岗",
+      "org": "盐城经济技术开发区新科技投资促进有限公司",
+      "code": "028",
+      "regions": [
+        "江苏"
+      ],
+      "city": "盐城经开区",
+      "degree": "本科及以上",
+      "people": 1,
+      "mode": "dated",
+      "start": "2027-01-04 09:00",
+      "end": "2027-01-15 16:00",
+      "checked": "2026-12-31 17:14",
+      "source": "https://kfq.yancheng.gov.cn/art/2026/12/21/art_12624_4477325.html",
+      "apply": "https://kfq.yancheng.gov.cn/art/2026/12/21/art_12624_4477325.html",
+      "sheet": "https://kfq.yancheng.gov.cn/module/download/downfile.jsp?classid=0&filename=4c2e5c3e05084e198fb8648e7ae460ff.pdf",
+      "field": "安环与安全生产",
+      "nature": "国央企",
+      "major": "安全生产类。",
+      "rule": "限公告 A、B、C 类院校，需确认专业目录。硕士一般须为1997年1月1日以后出生，有普通高中经历。",
+      "basis": "公告入职聘用条款明确人员身份为国企性质。",
+      "batch": "2027届须在年底前取得双证。另有本科阶段等限制。每人限报一岗，邮箱和材料清单见公告、岗位表。",
+      "applyLabel": ""
+    },
+    {
+      "id": "shu-news-office",
+      "title": "新闻传播学院本科生教务员",
+      "org": "上海大学新闻学院办公室",
+      "regions": [
+        "上海"
+      ],
+      "city": "上海",
+      "degree": "硕士",
+      "people": 1,
+      "mode": "verify",
+      "start": null,
+      "end": "2027-01-15",
+      "checked": "2026-12-31 17:14",
+      "source": "https://jobs.shu.edu.cn/Ads/Ads?a=9c908292-b7ef-42b4-91d3-326126b66a49",
+      "apply": "https://jobs.shu.edu.cn/Ads/Ads?a=9c908292-b7ef-42b4-91d3-326126b66a49",
+      "field": "综合与管理",
+      "nature": "编外与备案制",
+      "major": "专业不限，须有教学管理经验。",
+      "rule": "45岁以下，要求写作、英语交流和计算机应用能力。公告未说明是否接收2027届。",
+      "basis": "校方岗位页标为非事业编制。",
+      "batch": "",
+      "applyLabel": ""
+    },
+    {
+      "id": "hfcas26-d8",
+      "title": "大气化学反应动力学研究助理",
+      "org": "中国科学院合肥物质科学研究院安徽光学精密机械研究所",
+      "code": "D8",
+      "regions": [
+        "安徽"
+      ],
+      "city": "合肥",
+      "degree": "硕士及以上",
+      "people": 1,
+      "mode": "verify",
+      "start": "2026-01-01",
+      "end": "2026-12-31",
+      "checked": "2026-12-31 17:16",
+      "source": "http://job2.hfcas.ac.cn/positionInfo?id=1995292176359628801&isDelivery=",
+      "apply": "http://job2.hfcas.ac.cn/goHrJobPublish/gccrcIndex",
+      "field": "生态与环境治理",
+      "nature": "事业单位待核",
+      "major": "化学、物理及大气环境等专业。",
+      "rule": "高校毕业生，理工科背景，具有质谱应用相关经验者优先。",
+      "basis": "研究院招聘，岗位页面未标明编制。",
+      "batch": "官网显示招聘中，长期岗位招满即止，最晚截至2026年12月31日。未明确接收届别、取证时间和编制，须先向单位确认。",
+      "applyLabel": "研究院招聘列表"
+    },
+    {
+      "id": "hfcas26-bb50",
+      "title": "科研助理",
+      "org": "中国科学院合肥物质科学研究院等离子体物理研究所",
+      "code": "BB50",
+      "regions": [
+        "安徽"
+      ],
+      "city": "合肥",
+      "degree": "硕士及以上",
+      "people": 1,
+      "mode": "verify",
+      "start": "2026-06-12",
+      "end": "2026-12-31",
+      "checked": "2026-12-31 17:16",
+      "source": "http://job2.hfcas.ac.cn/positionInfo?id=2049377626720157697&isDelivery=",
+      "apply": "http://job2.hfcas.ac.cn/goHrJobPublish/gccrcIndex",
+      "field": "综合与管理",
+      "nature": "事业单位待核",
+      "major": "专业不限。",
+      "rule": "需具备中英文写作和办公软件使用能力，理工科背景、熟悉聚变研究或有科研项目管理经验者优先。",
+      "basis": "研究院招聘，岗位页面未标明编制。",
+      "batch": "官网显示招聘中，长期岗位招满即止，最晚截至2026年12月31日。未明确接收届别、取证时间和编制，须先向单位确认。",
+      "applyLabel": "研究院招聘列表"
+    },
+    {
+      "id": "hfcas26-d27",
+      "title": "实验仪器运行、维护与管理",
+      "org": "中国科学院合肥物质科学研究院强磁场科学中心",
+      "code": "D27",
+      "regions": [
+        "安徽"
+      ],
+      "city": "合肥",
+      "degree": "硕士及以上",
+      "people": 2,
+      "mode": "verify",
+      "start": "2026-01-01",
+      "end": "2026-12-31",
+      "checked": "2026-12-31 17:16",
+      "source": "http://job2.hfcas.ac.cn/positionInfo?id=1998560044689924098&isDelivery=",
+      "apply": "http://job2.hfcas.ac.cn/goHrJobPublish/gccrcIndex",
+      "field": "化验与检测",
+      "nature": "事业单位待核",
+      "major": "材料物理、电子技术、光学工程等理工科专业均可。",
+      "rule": "需熟悉科学仪器原理与技术，具备仪器操作经验。",
+      "basis": "研究院招聘，岗位页面未标明编制。",
+      "batch": "官网显示招聘中，长期岗位招满即止，最晚截至2026年12月31日。未明确接收届别、取证时间和编制，须先向单位确认。",
+      "applyLabel": "研究院招聘列表"
+    },
+    {
+      "id": "hfcas26-b14",
+      "title": "遥感观测实验及数据处理",
+      "org": "中国科学院合肥物质科学研究院安徽光学精密机械研究所",
+      "code": "B14",
+      "regions": [
+        "安徽"
+      ],
+      "city": "合肥",
+      "degree": "硕士及以上",
+      "people": 1,
+      "mode": "verify",
+      "start": "2026-01-01",
+      "end": "2026-12-31",
+      "checked": "2026-12-31 17:16",
+      "source": "http://job2.hfcas.ac.cn/positionInfo?id=1997865259968765954&isDelivery=",
+      "apply": "http://job2.hfcas.ac.cn/goHrJobPublish/gccrcIndex",
+      "field": "水利与测绘",
+      "nature": "事业单位待核",
+      "major": "遥感、仪器、计算机等专业。",
+      "rule": "需有遥感、计算机、仪器设备等专业理论基础，英语读写良好，具备一定编程能力。",
+      "basis": "研究院招聘，岗位页面未标明编制。",
+      "batch": "官网显示招聘中，长期岗位招满即止，最晚截至2026年12月31日。未明确接收届别、取证时间和编制，须先向单位确认。",
+      "applyLabel": "研究院招聘列表"
+    },
+    {
+      "id": "hfcas26-b29",
+      "title": "光电探测系统研究",
+      "org": "中国科学院合肥物质科学研究院安徽光学精密机械研究所",
+      "code": "B29",
+      "regions": [
+        "安徽"
+      ],
+      "city": "合肥",
+      "degree": "硕士及以上",
+      "people": 1,
+      "mode": "verify",
+      "start": "2026-01-01",
+      "end": "2026-12-31",
+      "checked": "2026-12-31 17:16",
+      "source": "http://job2.hfcas.ac.cn/positionInfo?id=1996101733331771394&isDelivery=",
+      "apply": "http://job2.hfcas.ac.cn/goHrJobPublish/gccrcIndex",
+      "field": "化验与检测",
+      "nature": "事业单位待核",
+      "major": "光、机械、电类、计算机、大气或环境类等专业。",
+      "rule": "需熟悉光电探测系统中一项专业，掌握相关设计与计算软件。",
+      "basis": "研究院招聘，岗位页面未标明编制。",
+      "batch": "官网显示招聘中，长期岗位招满即止，最晚截至2026年12月31日。未明确接收届别、取证时间和编制，须先向单位确认。",
+      "applyLabel": "研究院招聘列表"
+    },
+    {
+      "id": "zibo27-28",
+      "title": "中学地理教师",
+      "org": "山东省淄博第六中学",
+      "code": "序号 28",
+      "regions": [
+        "山东"
+      ],
+      "city": "淄博",
+      "degree": "硕士研究生及相应学位",
+      "people": 1,
+      "mode": "dated",
+      "start": "2027-01-19 09:00",
+      "end": "2027-01-25 16:00",
+      "checked": "2026-12-31 17:19",
+      "source": "https://edu.zibo.gov.cn/art/2026/12/29/art_3540_3037379.html",
+      "sheet": "https://edu.zibo.gov.cn/module/download/downfile.jsp?filename=b459b33f63f044f494aa64b657f01e3a.xls&classid=0",
+      "field": "教育与学生工作",
+      "nature": "事业单位待核",
+      "major": "地理学、地球物理学、地质学、课程与教学论（地理方向），含相关专业的专业学位。",
+      "rule": "专业学位须核实与列举专业的对应关系。须在聘用前取得高中地理教师资格证，聘用手续一般在2027年7月办理。",
+      "basis": "事业单位公开招聘，公告未明示纳入事业编制。",
+      "batch": "2027届应届生须在2027年7月31日前取得双证。报名入口见淄博市教育局网站。",
+      "applyLabel": ""
+    }
+  ],
+  "audit": [
+    {
+      "status": "明确事业编",
+      "title": "江苏常熟教育系统教师招聘",
+      "reason": "公告写明事业编制。滨江职业技术学校 Z32 列环境工程等专业，要求本硕所学专业相符或相近。",
+      "source": "https://hrss.suzhou.gov.cn/jsszhrss/gsgg/202612/db554beb3f514c21a924319c0fae17c5.shtml"
+    },
+    {
+      "status": "明确事业编",
+      "title": "苏州大学专职辅导员",
+      "reason": "岗位表备注明确纳入编制管理。两岗限选一个，须提供党员及主要学生干部任职证明。",
+      "source": "https://rsc.suda.edu.cn/25/24/c27048a730404/page.htm"
+    },
+    {
+      "status": "编制待核",
+      "title": "山东菏泽东明县初级综合类",
+      "reason": "2027年1月11日开报。岗位表列公益一类，公告未明示录用即纳编。",
+      "source": "http://www.dmzf.gov.cn/2c9080888317c945018354be76390137/2c90808483d1711c0183ee59bda00030/2136389310352683008.html"
+    },
+    {
+      "status": "编制待核",
+      "title": "中国地质调查局所属单位第一批",
+      "reason": "公告只写签订聘用合同及办理接收手续。编制须向具体招聘单位确认。",
+      "source": "https://www.mohrss.gov.cn/SYrlzyhshbzb/fwyd/SYkaoshizhaopin/zyhgjjgsydwgkzp/zpgg/202612/t20261225_604490.html"
+    },
+    {
+      "status": "后续选岗",
+      "title": "上海市2027年度公务员考试",
+      "reason": "首次报名于2026年11月7日12时结束。部分笔试合格者可在2027年1月11日至15日参加第一轮职位报名。",
+      "source": "https://www.shanghai.gov.cn/nw17239/20261104/65c6d594b96342acb7053771d38f1f16.html"
+    },
+    {
+      "status": "国企性质",
+      "title": "盐城经济技术开发区引进优秀青年人才",
+      "reason": "虽有安全环保局、行政审批局等主管部门，公告聘用条款明确为国企性质。",
+      "source": "https://kfq.yancheng.gov.cn/art/2026/12/21/art_12624_4477325.html"
+    },
+    {
+      "status": "岗位限制",
+      "title": "青岛市自然资源和规划局所属事业单位",
+      "reason": "2027年1月8日16时截止。规划设计岗分别要求博士，或具备相关工作年限、职称及项目奖项等条件。",
+      "source": "https://hrss.qingdao.gov.cn/ztzl_47/sydwzp_47/zpjz_47/202612/t20261230_10813351.shtml"
+    },
+    {
+      "status": "岗位限制",
+      "title": "雄安新区新建片区学校教师",
+      "reason": "2027年1月6日17时截止。各教师岗均有具体专业及教资要求，需按最高学历主修专业核对。",
+      "source": "https://www.xiongan.gov.cn/20261226/76b21a9810494755961138d784c28d23/c.html"
+    },
+    {
+      "status": "岗位限制",
+      "title": "长江水利委员会所属事业单位第二批",
+      "reason": "池州限航海技术，南京限生物相关专业，上海限分析或有机化学。明列资源与环境的水生态监测岗在湖南。",
+      "source": "http://www.cjw.gov.cn/zwzc/zdgk/rsgl/rszl/jgsy/202612/t20261225_64522.shtml"
+    },
+    {
+      "status": "岗位限制",
+      "title": "河南省地质局所属事业单位",
+      "reason": "83名计划中，博士研究生51人、高级工程师32人，另有毕业届别限制。",
+      "source": "https://ywzl.hrss.henan.gov.cn/sitegroup/root/html/4aef1408279926e601279e53eac517a5/72c3f5b1d0ef4a158eaf2ce161846445.html"
+    },
+    {
+      "status": "岗位限制",
+      "title": "石家庄市直事业单位选聘",
+      "reason": "面向在编人员，另有基层工作经历等要求。",
+      "source": "https://rsj.sjz.gov.cn/columns/fa354001-476c-4fb3-9469-f5f4e6321878/202612/30/ed4822c5-f0ab-441b-929f-b14432e37864.html"
+    },
+    {
+      "status": "岗位限制",
+      "title": "张家港市教育系统2027届教师岗位",
+      "reason": "1月3日至8日报名。事业编制教师岗有具体学科要求，岗位表未列环境类或不限专业。",
+      "source": "https://hrss.suzhou.gov.cn/jsszhrss/gsgg/202612/0e3d8c15f4a743499df7310b009ce2e4.shtml"
+    },
+    {
+      "status": "非新报名",
+      "title": "安徽省气象部门2027年招聘第6号公告",
+      "reason": "补充面试人选，未开放新报名。",
+      "source": "https://hrss.ah.gov.cn/zxzx/ztzl/ahssydwgkzp/80818412.html"
+    },
+    {
+      "status": "已截止",
+      "title": "河北雄安新区2027届优秀人才招聘",
+      "reason": "2026年12月29日17时截止。公告明确纳入新区本级事业编制。",
+      "source": "https://www.xiongan.gov.cn/20261221/f8dcb26c22484884ae75b2cf6958c4d6/c.html"
+    },
+    {
+      "status": "已截止",
+      "title": "青岛工程职业学院招聘",
+      "reason": "2026年12月28日12时截止，含辅导员岗位。",
+      "source": "https://www.qdec.edu.cn/2026/1214/c212a10174/page.htm"
+    },
+    {
+      "status": "已截止",
+      "title": "河南省2027年定向选调",
+      "reason": "2026年12月23日18时结束。开封市直两个职位的硕士专业要求曾列资源与环境。",
+      "source": "https://xds.jyt.henan.gov.cn/front/newsDetail?newsId=57336420-db3a-4bc2-aea7-c26ca58f0163"
+    },
+    {
+      "status": "已截止",
+      "title": "江苏省气象部门所属事业单位硕士和本科岗位",
+      "reason": "2026年11月25日16时截止，改报与初次报名另计。",
+      "source": "https://jshrss.jiangsu.gov.cn/art/2026/11/12/art_78506_11859324.html"
+    },
+    {
+      "status": "已截止",
+      "title": "杭州市各级机关2027年度公务员招录",
+      "reason": "2026年11月11日17时截止。",
+      "source": "https://www.hzdj.gov.cn/folder5005/2026-11-05/T7ibplfblp8gbVWH.html"
+    },
+    {
+      "status": "已截止",
+      "title": "山东省级机关及直属机构2027年度公务员招录",
+      "reason": "2026年11月9日16时结束初次报名。",
+      "source": "https://tjj.shandong.gov.cn/art/2026/11/4/art_6180_10330202.html"
+    },
+    {
+      "status": "已截止",
+      "title": "江苏省2027年度考试录用公务员",
+      "reason": "2026年11月9日16时结束初次报名。",
+      "source": "https://jshrss.jiangsu.gov.cn/art/2026/10/30/art_93730_11852195.html"
+    },
+    {
+      "status": "已截止",
+      "title": "国家林草局直属单位2027年度招聘",
+      "reason": "2026年11月5日17时截止。",
+      "source": "https://www.forestry.gov.cn/lyj/1/gsgg/20261023/693126.html"
+    },
+    {
+      "status": "已截止",
+      "title": "生态环境部所属单位2027年度第一批",
+      "reason": "报名已于2026年11月1日结束。",
+      "source": "https://www.mee.gov.cn/ywgz/xztzyrs/rcgl/202610/t20261023_1184404.shtml"
+    },
+    {
+      "status": "已截止",
+      "title": "中央机关及直属机构2027年度公务员招录",
+      "reason": "2026年10月24日18时结束初次报名。",
+      "source": "https://legalinfo.moj.gov.cn/zhfxfzzx/fzzxyw/202610/t20261013_540645.html"
+    },
+    {
+      "status": "已截止",
+      "title": "南通市教育局直属学校教师",
+      "reason": "12月30日仅接受原报岗位被取消的考生改报。",
+      "source": "https://jyj.nantong.gov.cn/ntsjyj/gggs/content/b34dafbc-bf03-4a4a-9d08-d846f7404aa0.html"
+    },
+    {
+      "status": "已截止",
+      "title": "太仓市教育系统教师招聘",
+      "reason": "2026年12月30日16时截止。",
+      "source": "https://hrss.suzhou.gov.cn/jsszhrss/gsgg/202612/0fe4cd440e504cdc83352505f0e8b922.shtml"
+    },
+    {
+      "status": "已截止",
+      "title": "徐州医科大学辅导员招聘",
+      "reason": "2026年12月29日16时结束报名，2027年1月4日为缴费截止日。",
+      "source": "https://jshrss.jiangsu.gov.cn/art/2026/12/23/art_78506_11878793.html"
+    },
+    {
+      "status": "已截止",
+      "title": "宁波市教育局直属学校事业编制教师",
+      "reason": "2026年12月22日截止。",
+      "source": "https://rsj.ningbo.gov.cn/col/col1229676740/art/2026/art_ccd744d748064c78a94f65cfb72003d0.html"
+    },
+    {
+      "status": "已截止",
+      "title": "宁波市自然资源和规划局直属事业单位",
+      "reason": "2026年12月16日截止。",
+      "source": "https://rsj.ningbo.gov.cn/col/col1229676740/art/2026/art_a32cb263437143c49f3d445e85476369.html"
+    },
+    {
+      "status": "已截止",
+      "title": "宁波市区下半年事业单位统一招聘",
+      "reason": "2026年11月24日截止。",
+      "source": "https://rsj.ningbo.gov.cn/col/col1229676740/art/2026/art_52cae797f88647baac4164470d7764ca.html"
+    },
+    {
+      "status": "岗位限制",
+      "title": "烟台海岸带研究所科研岗位",
+      "reason": "该岗位表35个岗位的学位要求均为博士。",
+      "source": "https://yic.cas.cn/zpxx/202611/P020261109334312773809.xlsx"
+    },
+    {
+      "status": "已截止",
+      "title": "烟台芝罘区2027年度教师招聘",
+      "reason": "12月30日16时已停止报名，缴费时间另行计算。",
+      "source": "https://www.zhifu.gov.cn/col/col15596/art/2026/art_af06e62161074c6a8ed6179ab41111c1.html"
+    },
+    {
+      "status": "已截止",
+      "title": "淮河水利委员会2027年度应届生公招",
+      "reason": "已于12月5日16时截止。",
+      "source": "http://www.hrc.gov.cn/main/tzgg/1085542.jhtml"
+    },
+    {
+      "status": "已截止",
+      "title": "海河水利委员会2027年度第一批招聘",
+      "reason": "已于11月10日12时截止。",
+      "source": "http://www.hwcc.gov.cn/wwgj/gonggaolan/202610/t20261030_133594.html"
+    }
+  ],
+  "sources": [
+    {
+      "name": "山东省人社厅",
+      "region": "山东",
+      "url": "https://hrss.shandong.gov.cn/"
+    },
+    {
+      "name": "济南事业单位公开招聘",
+      "region": "山东",
+      "url": "https://jnhrss.jinan.gov.cn/col/col18625/index.html"
+    },
+    {
+      "name": "济南人社工作动态",
+      "region": "山东",
+      "url": "https://jnhrss.jinan.gov.cn/col/col18309/index.html"
+    },
+    {
+      "name": "江苏省属事业单位招聘",
+      "region": "江苏",
+      "url": "https://jshrss.jiangsu.gov.cn/col/col78506/index.html"
+    },
+    {
+      "name": "浙江事业单位及省属国企",
+      "region": "浙江",
+      "url": "https://rlsbt.zj.gov.cn/col/col1443681/index.html"
+    },
+    {
+      "name": "上海市人社招聘公告",
+      "region": "上海",
+      "url": "https://rsj.sh.gov.cn/tzpgg_17408/index.html"
+    },
+    {
+      "name": "河北省人社厅",
+      "region": "河北",
+      "url": "https://rst.hebei.gov.cn/"
+    },
+    {
+      "name": "河南事业单位招聘",
+      "region": "河南",
+      "url": "https://ywzl.hrss.henan.gov.cn/viewCmsCac.do?cacId=4aef1408279926e601279e53eac517a5"
+    },
+    {
+      "name": "安徽省事业单位招聘",
+      "region": "安徽",
+      "url": "https://hrss.ah.gov.cn/zxzx/ztzl/ahsszsydwgkzpzl/index.html"
+    },
+    {
+      "name": "中央和国家机关所属事业单位",
+      "region": "中央及跨省",
+      "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/fwyd/SYkaoshizhaopin/zyhgjjgsydwgkzp/zpgg/"
+    },
+    {
+      "name": "中国地质调查局",
+      "region": "中央及跨省",
+      "url": "https://www.cgs.gov.cn/tzgg/zpxx/"
+    },
+    {
+      "name": "自然资源部企事业单位",
+      "region": "中央及跨省",
+      "url": "https://www.mnr.gov.cn/gk/rsxx/qtrykl/"
+    },
+    {
+      "name": "黄河水利委员会",
+      "region": "中央及跨省",
+      "url": "http://www.yrcc.gov.cn/rcgkzpzl/index.html"
+    },
+    {
+      "name": "长江水利委员会",
+      "region": "中央及跨省",
+      "url": "http://www.cjw.gov.cn/zwzc/zdgk/rsgl/rszl/"
+    },
+    {
+      "name": "中科院南京地理与湖泊所",
+      "region": "江苏",
+      "url": "https://niglas.cas.cn/yjdw_164152/rczp/"
+    },
+    {
+      "name": "山东黄金招聘",
+      "region": "山东",
+      "url": "https://sdhjjt.zhaopin.com/"
+    },
+    {
+      "name": "浙江省环境科技股份有限公司",
+      "region": "浙江",
+      "url": "https://www.zjshjkj.com/?mod=recruitment"
+    },
+    {
+      "name": "合肥能源研究院",
+      "region": "安徽",
+      "url": "https://ie.ah.cn/?c=21"
+    },
+    {
+      "name": "中国资源循环集团校招",
+      "region": "中央及跨省",
+      "url": "https://www.crrg.com.cn/crrg/rcfz/rczp/xyzp/index.html"
+    },
+    {
+      "name": "河北省人事考试网",
+      "region": "河北",
+      "url": "https://www.hebpta.com.cn/"
+    },
+    {
+      "name": "山东省属事业单位招聘",
+      "region": "山东",
+      "url": "https://hrss.shandong.gov.cn/channels/ch00232/"
+    },
+    {
+      "name": "山东人事考试",
+      "region": "山东",
+      "url": "https://hrss.shandong.gov.cn/rsks/"
+    },
+    {
+      "name": "灯塔公务员招考",
+      "region": "山东",
+      "url": "https://www.dtdjzx.gov.cn/web/dtdjzx/gwygzlygwy.html"
+    },
+    {
+      "name": "青岛事业单位招聘",
+      "region": "山东",
+      "url": "https://hrss.qingdao.gov.cn/ztzl_47/sydwzp_47/zpjz_47/index.shtml"
+    },
+    {
+      "name": "烟台事业单位招聘",
+      "region": "山东",
+      "url": "https://rshj.yantai.gov.cn/col/col117627/index.html"
+    },
+    {
+      "name": "淄博人社招聘",
+      "region": "山东",
+      "url": "https://hrss.zibo.gov.cn/col/col2387/index.html"
+    },
+    {
+      "name": "青岛工程职业学院",
+      "region": "山东",
+      "url": "https://www.qdec.edu.cn/212/list.htm"
+    },
+    {
+      "name": "东明县政府",
+      "region": "山东",
+      "url": "http://www.dmzf.gov.cn/"
+    },
+    {
+      "name": "苏州市人社公示公告",
+      "region": "江苏",
+      "url": "https://hrss.suzhou.gov.cn/jsszhrss/gsgg/list.shtml"
+    },
+    {
+      "name": "南京市人社局",
+      "region": "江苏",
+      "url": "https://rsj.nanjing.gov.cn/"
+    },
+    {
+      "name": "杭州市招聘公告",
+      "region": "浙江",
+      "url": "https://hrss.hangzhou.gov.cn/col/col1229782005/index.html"
+    },
+    {
+      "name": "宁波事业单位招聘",
+      "region": "浙江",
+      "url": "https://rsj.ningbo.gov.cn/col/col1229676740/index.html"
+    },
+    {
+      "name": "上海大学招聘",
+      "region": "上海",
+      "url": "https://jobs.shu.edu.cn/"
+    },
+    {
+      "name": "雄安人才招聘",
+      "region": "河北",
+      "url": "https://www.xiongan.gov.cn/xaxw/rczp.html"
+    },
+    {
+      "name": "雄才招考",
+      "region": "河北",
+      "url": "https://www.ixczk.com/index"
+    },
+    {
+      "name": "河南省人事考试中心",
+      "region": "河南",
+      "url": "http://www.hnrsks.com/sitesources/hnsrskszx/page_pc/index.html"
+    },
+    {
+      "name": "河南选调生",
+      "region": "河南",
+      "url": "https://xds.jyt.henan.gov.cn/"
+    },
+    {
+      "name": "中国科学技术大学管理岗",
+      "region": "安徽",
+      "url": "https://employment.ustc.edu.cn/cn/jobgl.aspx?type=1"
+    },
+    {
+      "name": "生态环境部人才管理",
+      "region": "中央及跨省",
+      "url": "https://www.mee.gov.cn/ywgz/xztzyrs/rcgl/"
+    },
+    {
+      "name": "中国科学院合肥物质科学研究院",
+      "region": "安徽",
+      "url": "http://job2.hfcas.ac.cn/goHrJobPublish/gccrcIndex"
+    },
+    {
+      "name": "淄博市教育局",
+      "region": "山东",
+      "url": "https://edu.zibo.gov.cn/col/col3540/index.html"
+    },
+    {
+      "name": "菏泽市人社局",
+      "region": "山东",
+      "url": "http://hzrsj.heze.gov.cn/rslist/?catas=1582925303477571584"
+    },
+    {
+      "name": "曹县政府",
+      "region": "山东",
+      "url": "http://www.caoxian.gov.cn/cxlist/?catas=1590299564160716800"
+    },
+    {
+      "name": "安徽省直事业单位招聘",
+      "region": "安徽",
+      "url": "https://hrss.ah.gov.cn/zxzx/ztzl/ahssydwgkzp/index.html"
+    },
+    {
+      "name": "安徽省属高校公开招聘",
+      "region": "安徽",
+      "url": "https://hrss.ah.gov.cn/zxzx/ztzl/ahsszsydwgkzpzl/ssgxgkzp/index.html"
+    },
+    {
+      "name": "安徽市县事业单位招聘",
+      "region": "安徽",
+      "url": "https://hrss.ah.gov.cn/zxzx/ztzl/ahsszsydwgkzpzl/gsszgxgkzp/index.html"
+    },
+    {
+      "name": "郑州市人社局招录公告",
+      "region": "河南",
+      "url": "https://zzrs.zhengzhou.gov.cn/zlgg/index.jhtml"
+    },
+    {
+      "name": "烟台海岸带研究所",
+      "region": "山东",
+      "url": "https://yic.cas.cn/zpxx/"
+    },
+    {
+      "name": "海洋研究所招聘",
+      "region": "山东",
+      "url": "https://qdio.cas.cn/2019Ver/Teams/recruit/"
+    },
+    {
+      "name": "芝罘区公告",
+      "region": "山东",
+      "url": "https://www.zhifu.gov.cn/col/col15596/index.html"
+    },
+    {
+      "name": "淮河水利委员会",
+      "region": "中央及跨省",
+      "url": "http://www.hrc.gov.cn/"
+    },
+    {
+      "name": "海河水利委员会",
+      "region": "中央及跨省",
+      "url": "http://www.hwcc.gov.cn/wwgj/gonggaolan/"
+    },
+    {
+      "name": "临沂市事业单位招聘",
+      "region": "山东",
+      "url": "https://rsj.linyi.gov.cn/index/kstd/sydwgkzp.htm"
+    },
+    {
+      "name": "济宁市事业单位招聘",
+      "region": "山东",
+      "url": "https://hrss.jining.gov.cn/col/col71291/index.html"
+    },
+    {
+      "name": "潍坊市人社局通知公告",
+      "region": "山东",
+      "url": "https://rsj.weifang.gov.cn/rsjzxzx/rsjtzgg/"
+    },
+    {
+      "name": "济南教育局教师招聘",
+      "region": "山东",
+      "url": "https://jnedu.jinan.gov.cn/col/col19032/index.html"
+    }
+  ]
+}
