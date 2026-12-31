@@ -8,8 +8,8 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; object-src 'none'; form-action 'none'">
 <title>招录日历｜公招与企业岗位</title>
 <link rel="icon" type="image/svg+xml" href="mark.svg">
-<link rel="stylesheet" href="style.css?v=4">
-<script defer src="app.js?v=4"></script>
+<link rel="stylesheet" href="style.css?v=5">
+<script defer src="app.js?v=5"></script>
 </head>
 <body>
 <header><div class="frame header">
@@ -21,7 +21,7 @@
 <div id="app" hidden>
 <div class="intro"><div><div class="headingLine"><h1 id="heading">近期报名</h1><div id="range"><button id="prevDates" aria-label="前十天">‹</button><span id="dateRange"></span><button id="nextDates" aria-label="后十天">›</button></div></div><p id="summary"></p></div><span id="stamp"></span></div>
 <section id="board">
-<div class="quick" id="shortcuts"><strong>招考专题</strong><button data-topic="public">四地公招</button><button data-topic="talent">选调与引才</button><button data-topic="qingxuan">青选计划</button><button data-topic="zaozhuang">枣庄招考</button><button data-topic="shandong">山东公招</button><button data-view="sources">市县排查</button><button data-view="audit" id="auditN"></button></div>
+<div class="quick" id="shortcuts"><strong>招考专题</strong><button data-topic="public">四地公招</button><button data-topic="counties">区县补查</button><button data-topic="talent">选调与引才</button><button data-topic="qingxuan">青选计划</button><button data-topic="zaozhuang">枣庄招考</button><button data-topic="shandong">山东公招</button><button data-view="sources">市县排查</button><button data-view="audit" id="auditN"></button></div>
 <div id="watch" aria-label="招考时间提醒"></div>
 <div id="calendar" aria-label="十天内的开报和截止日期"></div>
 <p id="warning" hidden></p>
@@ -44,11 +44,11 @@
 </section>
 <section id="audit" hidden>
 <div class="audittools"><input id="aq" type="search" placeholder="搜地区、计划名称或招录单位" aria-label="搜索整批公告" autocomplete="off"><select id="astage" aria-label="公告状态"><option value="">全部阶段</option><option>报名中</option><option>即将报名</option><option>已截止</option><option>其他与待核</option></select><button id="clearAudit">重置</button></div>
-<div class="quick" id="topics"><button data-topic="all">全部公告</button><button data-topic="public">四地公招</button><button data-topic="talent">选调与引才</button><button data-topic="selection">选调生</button><button data-topic="qingxuan">青选计划</button><button data-topic="zaozhuang">枣庄招考</button><button data-topic="shandong">山东公招</button><button data-topic="delta">江浙沪公招</button><button data-topic="linyi">临沂开发区</button><button data-topic="updated">计划变更</button></div>
+<div class="quick" id="topics"><button data-topic="all">全部公告</button><button data-topic="public">四地公招</button><button data-topic="counties">区县补查</button><button data-topic="talent">选调与引才</button><button data-topic="selection">选调生</button><button data-topic="qingxuan">青选计划</button><button data-topic="zaozhuang">枣庄招考</button><button data-topic="shandong">山东公招</button><button data-topic="delta">江浙沪公招</button><button data-topic="linyi">临沂开发区</button><button data-topic="updated">计划变更</button></div>
 <div id="auditCount" aria-live="polite"></div><div id="auditItems"></div></section>
 <section id="sources" hidden>
-<div id="areaStats"></div>
-<div class="audittools"><input id="place" type="search" placeholder="搜索市、区县或栏目，如枣庄" aria-label="搜索市县和栏目" autocomplete="off"><select id="province" aria-label="省市"><option value="">四地全部</option><option>山东</option><option>江苏</option><option>浙江</option><option>上海</option></select><select id="readState" aria-label="读取情况"><option value="">全部状态</option><option>需补查地区</option><option>栏目可读</option><option>仅能打开首页</option><option>未读到</option><option>待核</option></select><button id="resetPlaces">重置</button></div>
+<div id="areaStats"></div><p id="coverageNote"></p>
+<div class="audittools"><input id="place" type="search" placeholder="搜索市、区县或栏目，如枣庄" aria-label="搜索市县和栏目" autocomplete="off"><select id="province" aria-label="省市"><option value="">四地全部</option><option>山东</option><option>江苏</option><option>浙江</option><option>上海</option></select><select id="readState" aria-label="读取情况"><option value="">全部状态</option><option>需补查地区</option><option>栏目可读</option><option value="仅聚合检索">单篇线索</option><option>仅能打开首页</option><option>未读到</option><option>待核</option></select><select id="channel" aria-label="来源类型"><option value="">全部来源</option><option>组织人社</option><option>高校就业网</option><option>院校专栏</option><option>教育栏目</option><option>政府单篇</option><option>报名平台</option><option>综合公示</option><option>其他栏目</option></select><button id="resetPlaces">重置</button></div>
 <p id="scanCount" aria-live="polite"></p><div id="regional"></div>
 <div class="channelNote"><strong>其他官方入口与线索来源</strong><p>另查枣庄人社、青岛人社等公众号的公开文章、地方媒体、考试资讯和高校就业网。公告以主办单位的发布、报名平台和更正为准。无法保证公众号全量收录。</p></div><div id="sourceItems"></div></section>
 </div>

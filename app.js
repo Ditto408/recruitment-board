@@ -37,7 +37,7 @@ function drawHeader(){
  const o=inTab('open'),count=o.filter(j=>j.nature==='明确事业编').length,maybe=o.filter(j=>j.nature==='事业单位待核').length;
  $('heading').textContent=titles[view];
  $('range').hidden=view!=='board';
- $('summary').textContent=({board:'报名中 '+o.length+' 项，其中明确事业编 '+count+' 岗（'+new Set(o.filter(j=>j.nature==='明确事业编').map(j=>j.org)).size+' 家单位），事业单位编制待核 '+maybe+' 岗。',audit:'按批次查看招考、人才引进和计划变更。报名阶段按公告时间显示，详细资格请查岗位表。',sources:'按地区统计，读到至少一个官方栏目即计入，包括综合公告、教育系统和市属院校。招聘专栏仍可能受限。未读到不代表没有招聘。'})[view];
+ $('summary').textContent=({board:'报名中 '+o.length+' 项，其中明确事业编 '+count+' 岗（'+new Set(o.filter(j=>j.nature==='明确事业编').map(j=>j.org)).size+' 家单位），事业单位编制待核 '+maybe+' 岗。',audit:'按批次查看招考、人才引进和计划变更。报名阶段按公告时间显示，详细资格请查岗位表。',sources:'点击省市筛选区县。单篇线索可用于追查新一轮公告，未读到的地方仍需补查。'})[view];
  $('stamp').textContent='数据更新 '+data.updated+'（北京时间）';
  $('favCount').textContent=inTab('saved').length;
  $('favorites').classList.toggle('on',view==='board'&&tab==='saved');
@@ -80,7 +80,7 @@ function article(j){
  const [head,tail,cls]=timing(j);
  return '<article class="job"><div><h3><button data-job="'+esc(j.id)+'">'+esc(j.title)+'</button>'+(j.code?'<small>'+esc(j.code)+'</small>':'')+badge(j)+'</h3><p class="org">'+esc(j.org)+'</p><div class="meta">'+[j.city,j.field,j.degree,j.people?'计划 '+j.people+' 人':'人数未列'].map(t=>'<span>'+esc(t)+'</span>').join('')+'</div></div><div class="when"><b class="'+cls+'">'+esc(head)+'</b>'+esc(tail)+'</div><div class="limit">'+esc(j.major)+'</div><div class="actions">'+mark(j)+'<button data-job="'+esc(j.id)+'" class="primary">要求与报名</button></div></article>';
 }
-const topicKeys=['all','public','talent','selection','delta','qingxuan','zaozhuang','shandong','linyi','updated'];
+const topicKeys=['all','counties','public','talent','selection','delta','qingxuan','zaozhuang','shandong','linyi','updated'];
 let topic='all',scope='public';
 const isPublic=r=>!/(?:国企|企业招聘|就业见习|专家征集)/.test(r.kind||'')&&r.status!=='国企性质';
 const focus=r=>isPublic(r)&&/山东|江苏|上海|浙江/.test(r.region||'');
@@ -103,6 +103,7 @@ function watch(){
 }
 
 function included(r){
+ if(topic==='counties')return focus(r)&&r.countyReview===true;
  if(topic==='public')return focus(r);
  if(topic==='talent')return talent(r)||focus(r)&&r.kind==='人才引进';
  if(topic==='selection')return focus(r)&&['选调生','选调','选调后续'].includes(r.kind);
@@ -136,7 +137,7 @@ function auditCard(r){
 function drawAudit(){
  $('auditItems').dataset.minute=String(Math.floor(clock/60000));
  const f=$('astage').value,q=$('aq').value;
- const rk=r=>stage(r)==='已截止'?4:r.status==='待发公告'?2.5:restricted(r)?2.8:stage(r)==='报名中'?1:stage(r)==='即将报名'||stage(r)==='见习报名'?2:3;
+ const rk=r=>stage(r)==='已截止'?4:r.status==='待发公告'?2.5:restricted(r)?(stage(r)==='报名中'?1.5:2.8):stage(r)==='报名中'?1:stage(r)==='即将报名'||stage(r)==='见习报名'?2:3;
  const found=data.audit.filter(r=>included(r)&&matchAd(r,q)&&(!f||stage(r)===f||f==='其他与待核'&&!['报名中','即将报名','已截止'].includes(stage(r))));
  found.sort((a,b)=>rk(a)-rk(b)||(rk(a)===4?(b.end||'').localeCompare(a.end||''):(a.end||'9999').localeCompare(b.end||'9999')));
  document.querySelectorAll('#topics button').forEach(b=>{b.classList.toggle('selected',b.dataset.topic===topic);b.setAttribute('aria-pressed',String(b.dataset.topic===topic))});
@@ -206,27 +207,40 @@ function render(){
 }
 function drawRegions(){
  const raw=data.regions||[],key=s=>[s.province,s.city,s.area].join('/'),good=s=>s.status==='栏目可读';
- const readable=new Set(raw.filter(good).map(key));
- const regional=(v,l)=>raw.filter(s=>s.province===v&&((l==='市级'&&s.area===l)||(l==='区县'&&!['市级','省级','高新区','黄渤海新区'].includes(s.area))));
- $('areaStats').innerHTML=[['山东','市级'],['山东','区县'],['江苏','市级'],['浙江','市级'],['上海','区县']].map(([v,l])=>{
-  const all=new Set(regional(v,l).map(key)),n=[...all].filter(k=>readable.has(k)).length;
-  return '<div><small>'+v+(v==='上海'?'各区':l)+'</small><b>'+n+' <em>/ '+all.size+'</em></b><span>有可读栏目</span></div>'
+ const isCounty=s=>!['省级','市级','高新区','黄渤海新区','经开区'].includes(s.area);
+ const readable=new Set(raw.filter(good).map(key)),evidence=new Set(raw.filter(s=>s.status==='仅聚合检索').map(key));
+ const unique=list=>[...new Set(list.map(key))];
+ const q=$('place').value.trim(),reg=$('province').value,state=$('readState').value,channel=$('channel').value;
+ const counties=raw.filter(isCounty);
+ $('areaStats').innerHTML=regions.slice(0,4).map(v=>{
+  const all=unique(counties.filter(s=>s.province===v)),n=all.filter(k=>readable.has(k)).length;
+  const only=all.filter(k=>!readable.has(k)&&evidence.has(k)).length;
+  return '<button data-province="'+v+'" aria-pressed="'+(reg===v)+'"><small>'+v+(v==='上海'?'各区':'区县')+'</small><b>'+n+' <em>/ '+all.length+'</em></b><span>有栏目'+(only?' · 仅单篇 '+only:'')+'</span></button>';
  }).join('');
- const q=$('place').value.trim(),reg=$('province').value,state=$('readState').value;
- const filtered=raw.filter(s=>(!reg||reg===s.province)&&(!state||(state==='需补查地区'?!readable.has(key(s)):state===s.status))&&[s.province,s.city,s.area,s.name].join('').includes(q));
- const groups=new Map();
+ const total=unique(counties);
+ $('coverageNote').textContent='共排查 '+total.length+' 个区县，'+total.filter(k=>readable.has(k)).length+' 个读到过栏目，'+total.filter(k=>!readable.has(k)&&evidence.has(k)).length+' 个仅有单篇或往期线索。栏目包括市县公示、院校、教育及检察机关等专项，未必覆盖全部招考。';
+ const filters=s=>{
+  if(reg&&reg!==s.province||channel&&channel!==s.sourceType)return false;
+  if(state==='需补查地区'){if(!isCounty(s)||readable.has(key(s)))return false}
+  else if(state&&state!==s.status)return false;
+  return q.split(/\s+/).every(w=>[s.province,s.city,s.area,s.name,s.sourceType].join('').includes(w));
+ };
+ const filtered=raw.filter(filters),groups=new Map();
  for(const s of filtered){
   const title=s.province===s.city?s.province:s.province+' · '+s.city;
   if(!groups.has(title))groups.set(title,[]);groups.get(title).push(s);
  }
- $('scanCount').textContent='筛选出 '+filtered.length+' 个入口。按市县展开查看最近一次实查时间。分母不含另列的功能区。';
+ $('scanCount').textContent='当前显示 '+filtered.length+' 个入口，涉及 '+unique(filtered.filter(isCounty)).length+' 个区县。省市级和功能区另列，时间为最近一次实查（北京时间）。';
+ const cmp=(a,b)=>a.area===b.area?(Number(good(b))-Number(good(a))):a.area==='市级'?-1:b.area==='市级'?1:a.area.localeCompare(b.area,'zh-CN');
+ const result=s=>'<div class="siteRow">'+link(s.url,s.area+' · '+s.name)+'<small>'+esc(s.sourceType)+'</small><span class="tag '+(good(s)?'confirm':'review')+'">'+esc(s.status==='仅聚合检索'?'单篇线索':s.status)+'</span><time>'+esc(s.checked)+'</time></div>';
  $('regional').innerHTML=[...groups].sort(([a],[b])=>regions.indexOf(a.slice(0,2))-regions.indexOf(b.slice(0,2))||a.localeCompare(b,'zh-CN')).map(([k,sites])=>{
-  const missing=new Set(sites.filter(s=>!readable.has(key(s))).map(key)).size;
-  return '<details '+(q||groups.size===1?'open':'')+'><summary>'+esc(k)+'<small>'+sites.length+' 个入口'+(missing?'　'+missing+' 个地区待补查':'')+'</small></summary>'+sites.sort((a,b)=>a.area===b.area?0:a.area==='市级'?-1:b.area==='市级'?1:a.area.localeCompare(b.area,'zh-CN')).map(s=>'<div class="siteRow">'+link(s.url,s.area+' · '+s.name)+'<span class="tag '+(good(s)?'confirm':'review')+'">'+esc(s.status)+'</span><time>'+esc(s.checked)+'</time></div>').join('')+'</details>'
+  const missing=unique(sites.filter(s=>isCounty(s)&&!readable.has(key(s)))).length;
+  return '<details '+(q||groups.size===1?'open':'')+'><summary>'+esc(k)+'<small>'+sites.length+' 个入口'+(missing?'　'+missing+' 个区县缺栏目':'')+'</small></summary>'+sites.sort(cmp).map(result).join('')+'</details>'
  }).join('')||'<div class="empty">没有匹配的入口</div>';
 }
-$('place').oninput=drawRegions;$('province').onchange=drawRegions;$('readState').onchange=drawRegions;
-$('resetPlaces').onclick=()=>{$('place').value=$('province').value=$('readState').value='';drawRegions()};
+$('place').oninput=drawRegions;$('province').onchange=drawRegions;$('readState').onchange=drawRegions;$('channel').onchange=drawRegions;
+$('resetPlaces').onclick=()=>{$('channel').value=$('place').value=$('province').value=$('readState').value='';drawRegions()};
+$('areaStats').onclick=e=>{const b=e.target.closest('[data-province]');if(!b)return;$('province').value=b.dataset.province===$('province').value?'':b.dataset.province;$('place').value='';drawRegions()};
 function drawInfo(){
  drawRegions();
  drawAudit();
