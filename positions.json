@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31 17:32",
+  "updated": "2026-12-31 18:08",
   "jobs": [
     {
       "id": "shiep-202612",
@@ -1562,38 +1562,1225 @@
       "basis": "事业单位公开招聘，公告未明示纳入事业编制。",
       "batch": "2027届应届生须在2027年7月31日前取得双证。报名入口见淄博市教育局网站。",
       "applyLabel": ""
+    },
+    {
+      "id": "gd27-10",
+      "title": "青岛市胶州分公司片区网格经理",
+      "org": "中国广电山东网络有限公司青岛市分公司",
+      "regions": [
+        "山东"
+      ],
+      "city": "青岛 · 胶州市",
+      "degree": "大专及以上",
+      "people": 1,
+      "mode": "dated",
+      "start": "2026-12-30",
+      "end": "2027-01-19 17:00",
+      "checked": "2026-12-31 18:06",
+      "source": "https://zggdsd.iguopin.com/notice",
+      "apply": "https://www.iguopin.com/job/detail?id=233570415266499294",
+      "field": "网络装维与网格服务",
+      "nature": "国央企",
+      "major": "不限专业。",
+      "rule": "装维和入户营销，做六休一，需适应轮班及夜班。驾驶经验优先。",
+      "basis": "省管国有企业，第二批校园招聘。",
+      "batch": "面向2026、2027届，国内2027届须在7月31日前取得双证。本批限报一岗，可选是否服从限定范围内调剂。年龄和具体岗位条件见公告。",
+      "applyLabel": "查看岗位与投递",
+      "extension": true
+    },
+    {
+      "id": "gd27-11",
+      "title": "青岛市平度分公司市场营销（集客业务）",
+      "org": "中国广电山东网络有限公司青岛市分公司",
+      "regions": [
+        "山东"
+      ],
+      "city": "青岛 · 平度市",
+      "degree": "本科及以上",
+      "people": 1,
+      "mode": "dated",
+      "start": "2026-12-30",
+      "end": "2027-01-19 17:00",
+      "checked": "2026-12-31 18:06",
+      "source": "https://zggdsd.iguopin.com/notice",
+      "apply": "https://www.iguopin.com/job/detail?id=233570417564977886",
+      "field": "市场营销与客户服务",
+      "nature": "国央企",
+      "major": "不限专业。",
+      "rule": "面向客户拓展业务，需熟悉通信产品并具备谈判和办公软件技能。",
+      "basis": "省管国有企业，第二批校园招聘。",
+      "batch": "面向2026、2027届，国内2027届须在7月31日前取得双证。本批限报一岗，可选是否服从限定范围内调剂。年龄和具体岗位条件见公告。",
+      "applyLabel": "查看岗位与投递",
+      "extension": true
+    },
+    {
+      "id": "gd27-12",
+      "title": "青岛市平度分公司片区网格经理",
+      "org": "中国广电山东网络有限公司青岛市分公司",
+      "regions": [
+        "山东"
+      ],
+      "city": "青岛 · 平度市",
+      "degree": "大专及以上",
+      "people": 1,
+      "mode": "dated",
+      "start": "2026-12-30",
+      "end": "2027-01-19 17:00",
+      "checked": "2026-12-31 18:06",
+      "source": "https://zggdsd.iguopin.com/notice",
+      "apply": "https://www.iguopin.com/job/detail?id=233570418219289310",
+      "field": "网络装维与网格服务",
+      "nature": "国央企",
+      "major": "不限专业。",
+      "rule": "须有驾驶证并能熟练驾驶，掌握广电网络及宽带故障排查。",
+      "basis": "省管国有企业，第二批校园招聘。",
+      "batch": "面向2026、2027届，国内2027届须在7月31日前取得双证。本批限报一岗，可选是否服从限定范围内调剂。年龄和具体岗位条件见公告。",
+      "applyLabel": "查看岗位与投递",
+      "extension": true
+    },
+    {
+      "id": "gd27-13",
+      "title": "青岛市莱西分公司市场营销（集客业务）",
+      "org": "中国广电山东网络有限公司青岛市分公司",
+      "regions": [
+        "山东"
+      ],
+      "city": "青岛 · 莱西市",
+      "degree": "本科及以上",
+      "people": 1,
+      "mode": "dated",
+      "start": "2026-12-30",
+      "end": "2027-01-19 17:00",
+      "checked": "2026-12-31 18:06",
+      "source": "https://zggdsd.iguopin.com/notice",
+      "apply": "https://www.iguopin.com/job/detail?id=233570419427248862",
+      "field": "市场营销与客户服务",
+      "nature": "国央企",
+      "major": "不限专业。",
+      "rule": "需熟悉通信产品及客户拓展，具备办公和谈判能力，相关经验优先。",
+      "basis": "省管国有企业，第二批校园招聘。",
+      "batch": "面向2026、2027届，国内2027届须在7月31日前取得双证。本批限报一岗，可选是否服从限定范围内调剂。年龄和具体岗位条件见公告。",
+      "applyLabel": "查看岗位与投递",
+      "extension": true
+    },
+    {
+      "id": "gd27-14",
+      "title": "临淄分公司片区网格经理",
+      "org": "中国广电山东网络有限公司淄博市分公司",
+      "regions": [
+        "山东"
+      ],
+      "city": "淄博 · 临淄区",
+      "degree": "大专及以上",
+      "people": 1,
+      "mode": "dated",
+      "start": "2026-12-30",
+      "end": "2027-01-19 17:00",
+      "checked": "2026-12-31 18:06",
+      "source": "https://zggdsd.iguopin.com/notice",
+      "apply": "https://www.iguopin.com/job/detail?id=233570420081560286",
+      "field": "网络装维与网格服务",
+      "nature": "国央企",
+      "major": "专业不限，广播电视工程、通信工程、计算机类、电子信息类相关专业优先",
+      "rule": "需具备计算机和网络基础知识，负责安装、维护、客户服务及营销。",
+      "basis": "省管国有企业，第二批校园招聘。",
+      "batch": "面向2026、2027届，国内2027届须在7月31日前取得双证。本批限报一岗，可选是否服从限定范围内调剂。年龄和具体岗位条件见公告。",
+      "applyLabel": "查看岗位与投递",
+      "extension": true
+    },
+    {
+      "id": "gd27-15",
+      "title": "高青分公司片区网格经理",
+      "org": "中国广电山东网络有限公司淄博市分公司",
+      "regions": [
+        "山东"
+      ],
+      "city": "淄博 · 高青县",
+      "degree": "大专及以上",
+      "people": 1,
+      "mode": "dated",
+      "start": "2026-12-30",
+      "end": "2027-01-19 17:00",
+      "checked": "2026-12-31 18:06",
+      "source": "https://zggdsd.iguopin.com/notice",
+      "apply": "https://www.iguopin.com/job/detail?id=233570421323074270",
+      "field": "网络装维与网格服务",
+      "nature": "国央企",
+      "major": "专业不限，广播电视工程、通信工程、计算机类、电子信息类相关专业优先",
+      "rule": "需具备计算机和网络基础知识，负责安装、维护、客户服务及营销。",
+      "basis": "省管国有企业，第二批校园招聘。",
+      "batch": "面向2026、2027届，国内2027届须在7月31日前取得双证。本批限报一岗，可选是否服从限定范围内调剂。年龄和具体岗位条件见公告。",
+      "applyLabel": "查看岗位与投递",
+      "extension": true
+    },
+    {
+      "id": "gd27-17",
+      "title": "牟平区分公司片区网格经理",
+      "org": "中国广电山东网络有限公司烟台市分公司",
+      "regions": [
+        "山东"
+      ],
+      "city": "烟台 · 牟平区",
+      "degree": "本科及以上",
+      "people": 3,
+      "mode": "dated",
+      "start": "2026-12-30",
+      "end": "2027-01-19 17:00",
+      "checked": "2026-12-31 18:06",
+      "source": "https://zggdsd.iguopin.com/notice",
+      "apply": "https://www.iguopin.com/job/detail?id=233570427983629022",
+      "field": "网络装维与网格服务",
+      "nature": "国央企",
+      "major": "不限专业。",
+      "rule": "需具备信号检测维护技能，熟悉计算机、网络设备、服务器配置。",
+      "basis": "省管国有企业，第二批校园招聘。",
+      "batch": "面向2026、2027届，国内2027届须在7月31日前取得双证。本批限报一岗，可选是否服从限定范围内调剂。年龄和具体岗位条件见公告。",
+      "applyLabel": "查看岗位与投递",
+      "extension": true
+    },
+    {
+      "id": "gd27-18",
+      "title": "福山区分公司片区网格经理",
+      "org": "中国广电山东网络有限公司烟台市分公司",
+      "regions": [
+        "山东"
+      ],
+      "city": "烟台 · 福山区",
+      "degree": "本科及以上",
+      "people": 2,
+      "mode": "dated",
+      "start": "2026-12-30",
+      "end": "2027-01-19 17:00",
+      "checked": "2026-12-31 18:06",
+      "source": "https://zggdsd.iguopin.com/notice",
+      "apply": "https://www.iguopin.com/job/detail?id=233570428705049310",
+      "field": "网络装维与网格服务",
+      "nature": "国央企",
+      "major": "不限专业。",
+      "rule": "需具备信号检测维护技能，熟悉计算机、网络设备、服务器配置。",
+      "basis": "省管国有企业，第二批校园招聘。",
+      "batch": "面向2026、2027届，国内2027届须在7月31日前取得双证。本批限报一岗，可选是否服从限定范围内调剂。年龄和具体岗位条件见公告。",
+      "applyLabel": "查看岗位与投递",
+      "extension": true
+    },
+    {
+      "id": "gd27-21",
+      "title": "寿光市分公司片区网格经理",
+      "org": "中国广电山东网络有限公司潍坊市分公司",
+      "regions": [
+        "山东"
+      ],
+      "city": "潍坊 · 寿光市",
+      "degree": "大专及以上",
+      "people": 1,
+      "mode": "dated",
+      "start": "2026-12-30",
+      "end": "2027-01-19 17:00",
+      "checked": "2026-12-31 18:06",
+      "source": "https://zggdsd.iguopin.com/notice",
+      "apply": "https://www.iguopin.com/job/detail?id=233570424896621278",
+      "field": "网络装维与网格服务",
+      "nature": "国央企",
+      "major": "不限专业。",
+      "rule": "需掌握广电网络和宽带维护技能，具备营销和服务能力，维修经验优先。",
+      "basis": "省管国有企业，第二批校园招聘。",
+      "batch": "面向2026、2027届，国内2027届须在7月31日前取得双证。本批限报一岗，可选是否服从限定范围内调剂。年龄和具体岗位条件见公告。",
+      "applyLabel": "查看岗位与投递",
+      "extension": true
+    },
+    {
+      "id": "gd27-22",
+      "title": "昌邑市分公司片区网格经理",
+      "org": "中国广电山东网络有限公司潍坊市分公司",
+      "regions": [
+        "山东"
+      ],
+      "city": "潍坊 · 昌邑市",
+      "degree": "大专及以上",
+      "people": 1,
+      "mode": "dated",
+      "start": "2026-12-30",
+      "end": "2027-01-19 17:00",
+      "checked": "2026-12-31 18:06",
+      "source": "https://zggdsd.iguopin.com/notice",
+      "apply": "https://www.iguopin.com/job/detail?id=233570425500601054",
+      "field": "网络装维与网格服务",
+      "nature": "国央企",
+      "major": "不限专业。",
+      "rule": "需掌握广电网络和宽带维护技能，具备营销和服务能力，维修经验优先。",
+      "basis": "省管国有企业，第二批校园招聘。",
+      "batch": "面向2026、2027届，国内2027届须在7月31日前取得双证。本批限报一岗，可选是否服从限定范围内调剂。年龄和具体岗位条件见公告。",
+      "applyLabel": "查看岗位与投递",
+      "extension": true
+    },
+    {
+      "id": "gd27-23",
+      "title": "临朐县分公司片区网格经理",
+      "org": "中国广电山东网络有限公司潍坊市分公司",
+      "regions": [
+        "山东"
+      ],
+      "city": "潍坊 · 临朐县",
+      "degree": "大专及以上",
+      "people": 1,
+      "mode": "dated",
+      "start": "2026-12-30",
+      "end": "2027-01-19 17:00",
+      "checked": "2026-12-31 18:06",
+      "source": "https://zggdsd.iguopin.com/notice",
+      "apply": "https://www.iguopin.com/job/detail?id=233570426121358046",
+      "field": "网络装维与网格服务",
+      "nature": "国央企",
+      "major": "不限专业。",
+      "rule": "需掌握广电网络和宽带维护技能，具备营销和服务能力，维修经验优先。",
+      "basis": "省管国有企业，第二批校园招聘。",
+      "batch": "面向2026、2027届，国内2027届须在7月31日前取得双证。本批限报一岗，可选是否服从限定范围内调剂。年龄和具体岗位条件见公告。",
+      "applyLabel": "查看岗位与投递",
+      "extension": true
+    },
+    {
+      "id": "gd27-25",
+      "title": "兖州区分公司片区网格经理",
+      "org": "中国广电山东网络有限公司济宁市分公司",
+      "regions": [
+        "山东"
+      ],
+      "city": "济宁 · 兖州区",
+      "degree": "大专及以上",
+      "people": 1,
+      "mode": "dated",
+      "start": "2026-12-30",
+      "end": "2027-01-19 17:00",
+      "checked": "2026-12-31 18:06",
+      "source": "https://zggdsd.iguopin.com/notice",
+      "apply": "https://www.iguopin.com/job/detail?id=233570431104191198",
+      "field": "网络装维与网格服务",
+      "nature": "国央企",
+      "major": "不限专业，计算机、通信工程、市场营销等相关专业优先",
+      "rule": "须具备网络施工与维护能力，掌握电视及信息网络知识，兼顾客户营销。",
+      "basis": "省管国有企业，第二批校园招聘。",
+      "batch": "面向2026、2027届，国内2027届须在7月31日前取得双证。本批限报一岗，可选是否服从限定范围内调剂。年龄和具体岗位条件见公告。",
+      "applyLabel": "查看岗位与投递",
+      "extension": true
+    },
+    {
+      "id": "gd27-26",
+      "title": "泗水县分公司片区网格经理",
+      "org": "中国广电山东网络有限公司济宁市分公司",
+      "regions": [
+        "山东"
+      ],
+      "city": "济宁 · 泗水县",
+      "degree": "大专及以上",
+      "people": 1,
+      "mode": "dated",
+      "start": "2026-12-30",
+      "end": "2027-01-19 17:00",
+      "checked": "2026-12-31 18:06",
+      "source": "https://zggdsd.iguopin.com/notice",
+      "apply": "https://www.iguopin.com/job/detail?id=233570431657839326",
+      "field": "网络装维与网格服务",
+      "nature": "国央企",
+      "major": "不限专业，计算机、通信工程、市场营销等相关专业优先",
+      "rule": "须具备网络施工与维护能力，掌握电视及信息网络知识，兼顾客户营销。",
+      "basis": "省管国有企业，第二批校园招聘。",
+      "batch": "面向2026、2027届，国内2027届须在7月31日前取得双证。本批限报一岗，可选是否服从限定范围内调剂。年龄和具体岗位条件见公告。",
+      "applyLabel": "查看岗位与投递",
+      "extension": true
+    },
+    {
+      "id": "gd27-27",
+      "title": "宁阳县分公司客服经理",
+      "org": "中国广电山东网络有限公司泰安市分公司",
+      "regions": [
+        "山东"
+      ],
+      "city": "泰安 · 宁阳县",
+      "degree": "大专及以上",
+      "people": 1,
+      "mode": "dated",
+      "start": "2026-12-30",
+      "end": "2027-01-19 17:00",
+      "checked": "2026-12-31 18:06",
+      "source": "https://zggdsd.iguopin.com/notice",
+      "apply": "https://www.iguopin.com/job/detail?id=233570433453001438",
+      "field": "市场营销与客户服务",
+      "nature": "国央企",
+      "major": "不限专业。",
+      "rule": "需普通话标准，熟练使用办公软件，具备表达、营销和服务能力。",
+      "basis": "省管国有企业，第二批校园招聘。",
+      "batch": "面向2026、2027届，国内2027届须在7月31日前取得双证。本批限报一岗，可选是否服从限定范围内调剂。年龄和具体岗位条件见公告。",
+      "applyLabel": "查看岗位与投递",
+      "extension": true
+    },
+    {
+      "id": "gd27-28",
+      "title": "宁阳县分公司片区网格经理",
+      "org": "中国广电山东网络有限公司泰安市分公司",
+      "regions": [
+        "山东"
+      ],
+      "city": "泰安 · 宁阳县",
+      "degree": "大专及以上",
+      "people": 2,
+      "mode": "dated",
+      "start": "2026-12-30",
+      "end": "2027-01-19 17:00",
+      "checked": "2026-12-31 18:06",
+      "source": "https://zggdsd.iguopin.com/notice",
+      "apply": "https://www.iguopin.com/job/detail?id=233570434090535646",
+      "field": "网络装维与网格服务",
+      "nature": "国央企",
+      "major": "不限专业。",
+      "rule": "掌握广电网络和宽带基础技能，了解通信业务，具备沟通和服务能力。",
+      "basis": "省管国有企业，第二批校园招聘。",
+      "batch": "面向2026、2027届，国内2027届须在7月31日前取得双证。本批限报一岗，可选是否服从限定范围内调剂。年龄和具体岗位条件见公告。",
+      "applyLabel": "查看岗位与投递",
+      "extension": true
+    },
+    {
+      "id": "gd27-31",
+      "title": "乳山市分公司媒体运营",
+      "org": "中国广电山东网络有限公司威海市分公司",
+      "regions": [
+        "山东"
+      ],
+      "city": "威海 · 乳山市",
+      "degree": "大专及以上",
+      "people": 1,
+      "mode": "dated",
+      "start": "2026-12-30",
+      "end": "2027-01-19 17:00",
+      "checked": "2026-12-31 18:06",
+      "source": "https://zggdsd.iguopin.com/notice",
+      "apply": "https://www.iguopin.com/job/detail?id=233570435936029406",
+      "field": "新闻与媒体运营",
+      "nature": "国央企",
+      "major": "不限专业。",
+      "rule": "需有短视频、直播、账号运营实操能力，能独立撰稿及策划、处理投诉。",
+      "basis": "省管国有企业，第二批校园招聘。",
+      "batch": "面向2026、2027届，国内2027届须在7月31日前取得双证。本批限报一岗，可选是否服从限定范围内调剂。年龄和具体岗位条件见公告。",
+      "applyLabel": "查看岗位与投递",
+      "extension": true
+    },
+    {
+      "id": "gd27-33",
+      "title": "日照市分公司本部市场营销",
+      "org": "中国广电山东网络有限公司日照市分公司",
+      "regions": [
+        "山东"
+      ],
+      "city": "日照 · 东港区",
+      "degree": "本科及以上",
+      "people": 1,
+      "mode": "dated",
+      "start": "2026-12-30",
+      "end": "2027-01-19 17:00",
+      "checked": "2026-12-31 18:06",
+      "source": "https://zggdsd.iguopin.com/notice",
+      "apply": "https://www.iguopin.com/job/detail?id=233570437127211742",
+      "field": "市场营销与客户服务",
+      "nature": "国央企",
+      "major": "不限，市场营销、工商管理等相关专业优先。",
+      "rule": "须掌握调研、数据分析和营销策划，能独立制定方案及拓展渠道。",
+      "basis": "省管国有企业，第二批校园招聘。",
+      "batch": "面向2026、2027届，国内2027届须在7月31日前取得双证。本批限报一岗，可选是否服从限定范围内调剂。年龄和具体岗位条件见公告。",
+      "applyLabel": "查看岗位与投递",
+      "extension": true
+    },
+    {
+      "id": "gd27-34",
+      "title": "日照市东港区分公司片区网格经理",
+      "org": "中国广电山东网络有限公司日照市分公司",
+      "regions": [
+        "山东"
+      ],
+      "city": "日照 · 东港区",
+      "degree": "大专及以上",
+      "people": 1,
+      "mode": "dated",
+      "start": "2026-12-30",
+      "end": "2027-01-19 17:00",
+      "checked": "2026-12-31 18:06",
+      "source": "https://zggdsd.iguopin.com/notice",
+      "apply": "https://www.iguopin.com/job/detail?id=233570439039814366",
+      "field": "网络装维与网格服务",
+      "nature": "国央企",
+      "major": "不限专业。",
+      "rule": "须掌握网络故障处理和维护技能，具备营销能力，有相关经验优先。",
+      "basis": "省管国有企业，第二批校园招聘。",
+      "batch": "面向2026、2027届，国内2027届须在7月31日前取得双证。本批限报一岗，可选是否服从限定范围内调剂。年龄和具体岗位条件见公告。",
+      "applyLabel": "查看岗位与投递",
+      "extension": true
+    },
+    {
+      "id": "gd27-35",
+      "title": "罗庄区分公司市场营销（政企业务经理）",
+      "org": "中国广电山东网络有限公司临沂市分公司",
+      "regions": [
+        "山东"
+      ],
+      "city": "临沂 · 罗庄区",
+      "degree": "大专及以上",
+      "people": 1,
+      "mode": "dated",
+      "start": "2026-12-30",
+      "end": "2027-01-19 17:00",
+      "checked": "2026-12-31 18:06",
+      "source": "https://zggdsd.iguopin.com/notice",
+      "apply": "https://www.iguopin.com/job/detail?id=233570439643794142",
+      "field": "市场营销与客户服务",
+      "nature": "国央企",
+      "major": "不限专业。",
+      "rule": "要求独立开发政企客户，熟悉通信协议和营销，能编制销售方案与标书。",
+      "basis": "省管国有企业，第二批校园招聘。",
+      "batch": "面向2026、2027届，国内2027届须在7月31日前取得双证。本批限报一岗，可选是否服从限定范围内调剂。年龄和具体岗位条件见公告。",
+      "applyLabel": "查看岗位与投递",
+      "extension": true
+    },
+    {
+      "id": "gd27-36",
+      "title": "罗庄区分公司市场营销（营销策划）",
+      "org": "中国广电山东网络有限公司临沂市分公司",
+      "regions": [
+        "山东"
+      ],
+      "city": "临沂 · 罗庄区",
+      "degree": "大专及以上",
+      "people": 1,
+      "mode": "dated",
+      "start": "2026-12-30",
+      "end": "2027-01-19 17:00",
+      "checked": "2026-12-31 18:06",
+      "source": "https://zggdsd.iguopin.com/notice",
+      "apply": "https://www.iguopin.com/job/detail?id=233570440230996702",
+      "field": "市场营销与客户服务",
+      "nature": "国央企",
+      "major": "不限专业。",
+      "rule": "要求熟悉有线网络及通信产品，有营销策划与文案能力，能熟练使用办公软件。",
+      "basis": "省管国有企业，第二批校园招聘。",
+      "batch": "面向2026、2027届，国内2027届须在7月31日前取得双证。本批限报一岗，可选是否服从限定范围内调剂。年龄和具体岗位条件见公告。",
+      "applyLabel": "查看岗位与投递",
+      "extension": true
+    },
+    {
+      "id": "gd27-37",
+      "title": "郯城县分公司市场营销（营销策划）",
+      "org": "中国广电山东网络有限公司临沂市分公司",
+      "regions": [
+        "山东"
+      ],
+      "city": "临沂 · 郯城县",
+      "degree": "大专及以上",
+      "people": 1,
+      "mode": "dated",
+      "start": "2026-12-30",
+      "end": "2027-01-19 17:00",
+      "checked": "2026-12-31 18:06",
+      "source": "https://zggdsd.iguopin.com/notice",
+      "apply": "https://www.iguopin.com/job/detail?id=233570440834976478",
+      "field": "市场营销与客户服务",
+      "nature": "国央企",
+      "major": "不限专业。",
+      "rule": "要求熟悉有线网络及通信产品，有营销策划与文案能力，能熟练使用办公软件。",
+      "basis": "省管国有企业，第二批校园招聘。",
+      "batch": "面向2026、2027届，国内2027届须在7月31日前取得双证。本批限报一岗，可选是否服从限定范围内调剂。年龄和具体岗位条件见公告。",
+      "applyLabel": "查看岗位与投递",
+      "extension": true
+    },
+    {
+      "id": "gd27-38",
+      "title": "沂水县分公司市场营销（营销策划）",
+      "org": "中国广电山东网络有限公司临沂市分公司",
+      "regions": [
+        "山东"
+      ],
+      "city": "临沂 · 沂水县",
+      "degree": "大专及以上",
+      "people": 1,
+      "mode": "dated",
+      "start": "2026-12-30",
+      "end": "2027-01-19 17:00",
+      "checked": "2026-12-31 18:06",
+      "source": "https://zggdsd.iguopin.com/notice",
+      "apply": "https://www.iguopin.com/job/detail?id=233570441405401822",
+      "field": "市场营销与客户服务",
+      "nature": "国央企",
+      "major": "不限专业。",
+      "rule": "要求熟悉有线网络及通信产品，有营销策划与文案能力，能熟练使用办公软件。",
+      "basis": "省管国有企业，第二批校园招聘。",
+      "batch": "面向2026、2027届，国内2027届须在7月31日前取得双证。本批限报一岗，可选是否服从限定范围内调剂。年龄和具体岗位条件见公告。",
+      "applyLabel": "查看岗位与投递",
+      "extension": true
+    },
+    {
+      "id": "gd27-39",
+      "title": "费县分公司市场营销（营销策划）",
+      "org": "中国广电山东网络有限公司临沂市分公司",
+      "regions": [
+        "山东"
+      ],
+      "city": "临沂 · 费县",
+      "degree": "大专及以上",
+      "people": 1,
+      "mode": "dated",
+      "start": "2026-12-30",
+      "end": "2027-01-19 17:00",
+      "checked": "2026-12-31 18:06",
+      "source": "https://zggdsd.iguopin.com/notice",
+      "apply": "https://www.iguopin.com/job/detail?id=233570442026158814",
+      "field": "市场营销与客户服务",
+      "nature": "国央企",
+      "major": "不限专业。",
+      "rule": "要求熟悉有线网络及通信产品，有营销策划与文案能力，能熟练使用办公软件。",
+      "basis": "省管国有企业，第二批校园招聘。",
+      "batch": "面向2026、2027届，国内2027届须在7月31日前取得双证。本批限报一岗，可选是否服从限定范围内调剂。年龄和具体岗位条件见公告。",
+      "applyLabel": "查看岗位与投递",
+      "extension": true
+    },
+    {
+      "id": "gd27-40",
+      "title": "莒南县分公司市场营销（营销策划）",
+      "org": "中国广电山东网络有限公司临沂市分公司",
+      "regions": [
+        "山东"
+      ],
+      "city": "临沂 · 莒南县",
+      "degree": "大专及以上",
+      "people": 1,
+      "mode": "dated",
+      "start": "2026-12-30",
+      "end": "2027-01-19 17:00",
+      "checked": "2026-12-31 18:06",
+      "source": "https://zggdsd.iguopin.com/notice",
+      "apply": "https://www.iguopin.com/job/detail?id=233570442630138590",
+      "field": "市场营销与客户服务",
+      "nature": "国央企",
+      "major": "不限专业。",
+      "rule": "要求熟悉有线网络及通信产品，有营销策划与文案能力，能熟练使用办公软件。",
+      "basis": "省管国有企业，第二批校园招聘。",
+      "batch": "面向2026、2027届，国内2027届须在7月31日前取得双证。本批限报一岗，可选是否服从限定范围内调剂。年龄和具体岗位条件见公告。",
+      "applyLabel": "查看岗位与投递",
+      "extension": true
+    },
+    {
+      "id": "gd27-42",
+      "title": "莘县分公司片区网格经理",
+      "org": "中国广电山东网络有限公司聊城市分公司",
+      "regions": [
+        "山东"
+      ],
+      "city": "聊城 · 莘县",
+      "degree": "大专及以上",
+      "people": 1,
+      "mode": "dated",
+      "start": "2026-12-30",
+      "end": "2027-01-19 17:00",
+      "checked": "2026-12-31 18:06",
+      "source": "https://zggdsd.iguopin.com/notice",
+      "apply": "https://www.iguopin.com/job/detail?id=233570444576295646",
+      "field": "网络装维与网格服务",
+      "nature": "国央企",
+      "major": "不限专业。",
+      "rule": "要求能排查和修复广电及宽带网络故障，具备营销和客户服务能力。",
+      "basis": "省管国有企业，第二批校园招聘。",
+      "batch": "面向2026、2027届，国内2027届须在7月31日前取得双证。本批限报一岗，可选是否服从限定范围内调剂。年龄和具体岗位条件见公告。",
+      "applyLabel": "查看岗位与投递",
+      "extension": true
+    },
+    {
+      "id": "gd27-43",
+      "title": "茌平分公司片区网格经理",
+      "org": "中国广电山东网络有限公司聊城市分公司",
+      "regions": [
+        "山东"
+      ],
+      "city": "聊城 · 茌平区",
+      "degree": "大专及以上",
+      "people": 1,
+      "mode": "dated",
+      "start": "2026-12-30",
+      "end": "2027-01-19 17:00",
+      "checked": "2026-12-31 18:06",
+      "source": "https://zggdsd.iguopin.com/notice",
+      "apply": "https://www.iguopin.com/job/detail?id=233570445213829854",
+      "field": "网络装维与网格服务",
+      "nature": "国央企",
+      "major": "不限专业。",
+      "rule": "要求能排查和修复广电及宽带网络故障，具备营销和客户服务能力。",
+      "basis": "省管国有企业，第二批校园招聘。",
+      "batch": "面向2026、2027届，国内2027届须在7月31日前取得双证。本批限报一岗，可选是否服从限定范围内调剂。年龄和具体岗位条件见公告。",
+      "applyLabel": "查看岗位与投递",
+      "extension": true
+    },
+    {
+      "id": "gd27-44",
+      "title": "高唐县分公司片区网格经理",
+      "org": "中国广电山东网络有限公司聊城市分公司",
+      "regions": [
+        "山东"
+      ],
+      "city": "聊城 · 高唐县",
+      "degree": "大专及以上",
+      "people": 1,
+      "mode": "dated",
+      "start": "2026-12-30",
+      "end": "2027-01-19 17:00",
+      "checked": "2026-12-31 18:06",
+      "source": "https://zggdsd.iguopin.com/notice",
+      "apply": "https://www.iguopin.com/job/detail?id=233570445817809630",
+      "field": "网络装维与网格服务",
+      "nature": "国央企",
+      "major": "不限专业。",
+      "rule": "要求能排查和修复广电及宽带网络故障，具备营销和客户服务能力。",
+      "basis": "省管国有企业，第二批校园招聘。",
+      "batch": "面向2026、2027届，国内2027届须在7月31日前取得双证。本批限报一岗，可选是否服从限定范围内调剂。年龄和具体岗位条件见公告。",
+      "applyLabel": "查看岗位与投递",
+      "extension": true
+    },
+    {
+      "id": "hm26-1",
+      "title": "资产策划主管",
+      "org": "青岛海明城市发展有限公司",
+      "code": "附件1 序号1",
+      "regions": [
+        "山东"
+      ],
+      "city": "青岛市南",
+      "degree": "本科及以上",
+      "people": 1,
+      "mode": "verify",
+      "start": "2026-12-29",
+      "end": "2027-01-10 17:30",
+      "checked": "2026-12-31 18:06",
+      "source": "http://www.qdsn.gov.cn/zwgk_8/ywdt_8/tzgg_8/202612/t20261229_10812295.shtml",
+      "sheet": "http://www.qdsn.gov.cn/zwgk_8/ywdt_8/tzgg_8/202612/P020261230600684235723.pdf",
+      "field": "综合与管理",
+      "nature": "国央企",
+      "major": "管理学类、工学类、经济学类。",
+      "rule": "45周岁以下，要求能独立策划和汇报资产盘活方案，具备资源整合能力，项目经验优先。",
+      "basis": "青岛市南区属国有企业。",
+      "batch": "应届生免社保证明，但公告要求学历学位材料，须确认能否后补及入职时间。须在公告列出的两个入口分别填报、上传。",
+      "applyLabel": "报名材料与方式"
+    },
+    {
+      "id": "hm26-2",
+      "title": "资产策划专员",
+      "org": "青岛海明城市发展有限公司",
+      "code": "附件1 序号2",
+      "regions": [
+        "山东"
+      ],
+      "city": "青岛市南",
+      "degree": "本科及以上",
+      "people": 1,
+      "mode": "verify",
+      "start": "2026-12-29",
+      "end": "2027-01-10 17:30",
+      "checked": "2026-12-31 18:06",
+      "source": "http://www.qdsn.gov.cn/zwgk_8/ywdt_8/tzgg_8/202612/t20261229_10812295.shtml",
+      "sheet": "http://www.qdsn.gov.cn/zwgk_8/ywdt_8/tzgg_8/202612/P020261230600684235723.pdf",
+      "field": "综合与管理",
+      "nature": "国央企",
+      "major": "管理学类、工学类、经济学类。",
+      "rule": "40周岁以下，协助编写项目可研与策划方案，相关项目、实习或工作经历优先。",
+      "basis": "青岛市南区属国有企业。",
+      "batch": "应届生免社保证明，但公告要求学历学位材料，须确认能否后补及入职时间。须在公告列出的两个入口分别填报、上传。",
+      "applyLabel": "报名材料与方式"
+    },
+    {
+      "id": "hyd26-1",
+      "title": "生产运营岗",
+      "org": "海阳丁字湾水务有限公司",
+      "regions": [
+        "山东"
+      ],
+      "city": "烟台海阳 · 辛安镇",
+      "degree": "高中、中专及以上",
+      "people": 5,
+      "mode": "verify",
+      "start": "2026-12-31",
+      "end": "2027-01-12 16:00",
+      "checked": "2026-12-31 18:06",
+      "source": "https://www.haiyang.gov.cn/col/col14046/art/2026/art_5b08a7286c2d4e87a38b072b70aa0286.html",
+      "field": "生态与环境治理",
+      "nature": "国央企",
+      "major": "专业不限，污水处理站运行及工艺调整。",
+      "rule": "需四班三倒，含野外及有限空间作业，服务期至少三年。",
+      "basis": "海阳市国有资本运营集团全资子公司。",
+      "batch": "公告要求提交毕业证及学历备案材料，需确认是否可延后到岗。现场或邮箱报名。",
+      "applyLabel": "报名材料与方式"
     }
   ],
   "audit": [
     {
+      "status": "公告核验",
+      "title": "黄河水利委员会所属事业单位2027年招聘",
+      "reason": "目录列出6个方向相近岗位，含水质监测、水位观测和测绘。请核对六位专业代码。",
+      "source": "http://www.yrcc.gov.cn/rcgkzpzl/zpgg/202612/t20261225_456850.html",
+      "region": "山东等",
+      "kind": "事业单位",
+      "start": "2027-01-08 12:00",
+      "end": "2027-01-15 12:00",
+      "sheet": "http://www.yrcc.gov.cn/rcgkzpzl/zpgg/202612/P020261225429619986495.xls"
+    },
+    {
+      "status": "公告核验",
+      "title": "山东黄金集团2027年秋季校园招聘",
+      "reason": "目录选择11岗28人，含环保、化验及管培等方向。本批限报一岗。",
+      "source": "https://jnhrss.jinan.gov.cn/col/col18309/art/2026/art_f74856cb86b44c2b9b91fc32b2d4271f.html",
+      "region": "山东等",
+      "kind": "国企校招",
+      "end": "2027-01-05"
+    },
+    {
+      "status": "公告核验",
+      "title": "淄博市教育局所属事业单位2027年公开招聘",
+      "reason": "整批73岗114人。淄博六中地理教师接受相关专业学位，专业对应及教资条件须确认。",
+      "source": "https://edu.zibo.gov.cn/art/2026/12/29/art_3540_3037379.html",
+      "region": "山东·淄博",
+      "kind": "事业单位",
+      "start": "2027-01-19 09:00",
+      "end": "2027-01-25 16:00",
+      "sheet": "https://edu.zibo.gov.cn/module/download/downfile.jsp?filename=b459b33f63f044f494aa64b657f01e3a.xls&classid=0",
+      "plan": 114,
+      "positions": 73
+    },
+    {
+      "status": "已截止",
+      "title": "山东第二医科大学附属医院公开招聘",
+      "reason": "医学专业技术岗位，报名已结束。",
+      "source": "https://hrss.shandong.gov.cn/articles/ch00232/202612/301960a2-af3e-44e6-8291-20b69edb3138.shtml",
+      "region": "山东·省属",
+      "kind": "事业单位",
+      "origin": "省人社厅 → 省属事业单位岗位表",
+      "start": "2026-12-14 09:00",
+      "end": "2026-12-18 16:00",
+      "sheet": "https://hrss.shandong.gov.cn/resource/srst/att/202612/c60f8b6e-6844-4566-86f2-330ba89b39e3.xlsx",
+      "plan": 6,
+      "positions": 5
+    },
+    {
+      "status": "已截止",
+      "title": "山东化工技师学院公开招聘",
+      "reason": "实习指导教师等专业技术岗位，报名已结束。",
+      "source": "https://hrss.shandong.gov.cn/articles/ch00232/202612/7e60de91-0948-449a-b22c-3a5db8ccee0f.shtml",
+      "region": "山东·省属",
+      "kind": "事业单位",
+      "origin": "省人社厅 → 省属事业单位岗位表",
+      "start": "2026-12-14 09:00",
+      "end": "2026-12-18 16:00",
+      "sheet": "https://hrss.shandong.gov.cn/resource/srst/att/202612/93fcd9ff-9e1b-4867-9209-a8f3cf02d4a4.xlsx",
+      "plan": 8,
+      "positions": 6
+    },
+    {
+      "status": "已截止",
+      "title": "山东省图书馆公开招聘",
+      "reason": "图书馆学、情报学研究等专业岗位，报名已结束。",
+      "source": "https://hrss.shandong.gov.cn/articles/ch00232/202612/9a03eff1-a18e-4642-9cbd-6ca2c0d127ac.shtml",
+      "region": "山东·省属",
+      "kind": "事业单位",
+      "origin": "省人社厅 → 省属事业单位岗位表",
+      "start": "2026-12-14 09:00",
+      "end": "2026-12-18 16:00",
+      "sheet": "https://hrss.shandong.gov.cn/resource/srst/att/202612/ed821fc6-3e79-48da-91b1-f9ad7090fe4c.xls",
+      "plan": 2,
+      "positions": 2
+    },
+    {
+      "status": "已截止",
+      "title": "山东省水网运行调度中心公开招聘",
+      "reason": "水资源调配岗位要求博士学位。",
+      "source": "https://hrss.shandong.gov.cn/articles/ch00232/202612/909724bd-8a60-40ef-90a5-abad8e1ac49e.shtml",
+      "region": "山东·省属",
+      "kind": "事业单位",
+      "origin": "省人社厅 → 省属事业单位岗位表",
+      "start": "2026-12-18 09:00",
+      "end": "2026-12-24 16:00",
+      "sheet": "https://hrss.shandong.gov.cn/resource/srst/att/202612/768f9fa5-793b-4fba-ba40-d31c53e2ba9b.xlsx",
+      "plan": 1,
+      "positions": 1
+    },
+    {
+      "status": "已截止",
+      "title": "济南市水文中心公开招聘",
+      "reason": "水文科研岗位要求博士学位。",
+      "source": "https://hrss.shandong.gov.cn/articles/ch00232/202612/e0101a86-17af-43de-81e0-cb955dbce43c.shtml",
+      "region": "山东·省属",
+      "kind": "事业单位",
+      "origin": "省人社厅 → 省属事业单位岗位表",
+      "start": "2026-12-18 09:00",
+      "end": "2026-12-24 16:00",
+      "sheet": "https://hrss.shandong.gov.cn/resource/srst/att/202612/c5f77e97-45df-406f-bc76-2bf598c2797f.xlsx",
+      "plan": 1,
+      "positions": 1
+    },
+    {
+      "status": "已截止",
+      "title": "山东省疾病预防控制中心公开招聘",
+      "reason": "须于2026年底前取得相关证书。",
+      "source": "https://hrss.shandong.gov.cn/articles/ch00232/202612/a12ecb22-8793-4138-bb59-9e0cf752ac3f.shtml",
+      "region": "山东·省属",
+      "kind": "事业单位",
+      "origin": "省人社厅 → 省属事业单位岗位表",
+      "start": "2026-12-25 09:00",
+      "end": "2026-12-31 16:00",
+      "sheet": "https://hrss.shandong.gov.cn/resource/srst/att/202612/f181400c-8f31-4ccd-97e2-d4cc9c4f9362.xls",
+      "plan": 3,
+      "positions": 3
+    },
+    {
+      "status": "已截止",
+      "title": "山东体育学院附属中学公开招聘",
+      "reason": "教练岗位有专项资质要求。",
+      "source": "https://hrss.shandong.gov.cn/articles/ch00232/202612/dcc72ba8-0931-456e-b6b8-39cc07dba228.shtml",
+      "region": "山东·省属",
+      "kind": "事业单位",
+      "origin": "省人社厅 → 省属事业单位岗位表",
+      "start": "2026-12-25 09:00",
+      "end": "2026-12-31 16:00",
+      "sheet": "https://hrss.shandong.gov.cn/resource/srst/att/202612/2dfc68b8-c15b-41e2-8e23-b8d891e54bba.xls",
+      "plan": 5,
+      "positions": 5
+    },
+    {
+      "status": "岗位限制",
+      "title": "山东省口腔医院(山东大学口腔医院)公开招聘",
+      "reason": "医生岗，限岗位表列明的医学专业及相应资格。",
+      "source": "https://hrss.shandong.gov.cn/articles/ch00232/202612/aeb94c91-ab24-4029-9968-eb27b2346115.shtml",
+      "region": "山东·省属",
+      "kind": "事业单位",
+      "origin": "省人社厅 → 省属事业单位岗位表",
+      "start": "2026-12-29 09:00",
+      "end": "2027-01-12 16:00",
+      "sheet": "https://hrss.shandong.gov.cn/resource/srst/att/202612/9b419fef-18b2-4a49-90a8-b37acd1ec28b.xlsx",
+      "plan": 4,
+      "positions": 1
+    },
+    {
+      "status": "岗位限制",
+      "title": "山东交通职业学院公开招聘",
+      "reason": "辅导员岗位要求教育、设计、艺术等专业及相关任职条件。未列资源与环境或专业不限岗位。",
+      "source": "https://hrss.shandong.gov.cn/articles/ch00232/202612/28108310-9464-4b21-8a71-7bdaaf364ffd.shtml",
+      "region": "山东·省属",
+      "kind": "事业单位",
+      "origin": "省人社厅 → 省属事业单位岗位表",
+      "start": "2027-01-04 09:00",
+      "end": "2027-01-08 17:00",
+      "sheet": "https://hrss.shandong.gov.cn/resource/srst/att/202612/dcd856b6-839d-4f67-850d-f61c80833067.xlsx",
+      "plan": 27,
+      "positions": 18
+    },
+    {
+      "status": "岗位限制",
+      "title": "山东省田径运动管理中心公开招聘",
+      "reason": "专项教练员，要求相应专业、教练职称及比赛成绩。",
+      "source": "https://hrss.shandong.gov.cn/articles/ch00232/202612/3ec516de-1bdb-43d1-9a07-02dc0a81fcca.shtml",
+      "region": "山东·省属",
+      "kind": "事业单位",
+      "origin": "省人社厅 → 省属事业单位岗位表",
+      "start": "2027-01-04 09:00",
+      "end": "2027-01-08 16:00",
+      "sheet": "https://hrss.shandong.gov.cn/resource/srst/att/202612/b8aec0bb-1c15-428a-9da3-4bbb6cc21505.xls",
+      "plan": 1,
+      "positions": 1
+    },
+    {
+      "status": "公告核验",
+      "title": "临沂沂河新区管理委员会公开招聘",
+      "reason": "实行人员控制数管理、机构编制实名制及全员岗位聘任制。建设服务岗限建筑、土木、城乡规划、土木水利等专业。岗位表未列资源与环境大类或不限专业。",
+      "source": "http://www.leda.gov.cn/info/2297/159569.htm",
+      "region": "山东·临沂",
+      "kind": "人员控制数",
+      "origin": "山东中公 → 开发区公告与岗位表",
+      "start": "2027-01-07 09:00",
+      "end": "2027-01-11 16:00",
+      "plan": 10,
+      "positions": 10
+    },
+    {
+      "status": "公告核验",
+      "title": "临沂临港经济开发区管理委员会公开招聘",
+      "reason": "实行人员控制数管理、机构编制实名制及全员岗位聘任制。安全监管3人限化学、化工等方向，综合管理2人限经济管理等方向。岗位表未列资源与环境大类或不限专业。",
+      "source": "http://www.lylgkfq.gov.cn/info/2385/66241.htm",
+      "region": "山东·临沂",
+      "kind": "人员控制数",
+      "origin": "山东中公 → 开发区公告与岗位表",
+      "start": "2027-01-07 09:00",
+      "end": "2027-01-11 16:00",
+      "plan": 5,
+      "positions": 2
+    },
+    {
+      "status": "公告核验",
+      "title": "临沂高新区管委会公开招聘",
+      "reason": "实行人员控制数管理、机构编制实名制及全员岗位聘任制。经统、机电、材料、电子信息、建筑规划、法学等专业。岗位表未列资源与环境大类或不限专业。",
+      "source": "http://www.lyctp.gov.cn/info/1042/87345.htm",
+      "region": "山东·临沂",
+      "kind": "人员控制数",
+      "origin": "山东中公 → 开发区公告与岗位表",
+      "start": "2027-01-07 09:00",
+      "end": "2027-01-11 16:00",
+      "plan": 10,
+      "positions": 10
+    },
+    {
+      "status": "余量待核",
+      "title": "枣庄学院2026年第4批中高级岗位",
+      "reason": "该批原计划5人，长期招聘最迟2026年12月31日，招满即止。博士应届生需在当年12月31日前取证。附件下载要求验证码，未核实名额余量及硕士岗位。",
+      "source": "https://rsc.uzz.edu.cn/info/1006/1943.htm",
+      "region": "山东·枣庄",
+      "kind": "事业单位",
+      "end": "2026-12-31"
+    },
+    {
+      "status": "余量待核",
+      "title": "枣庄学院2026年第3批中高级岗位",
+      "reason": "该批原计划12人，长期招聘最迟2026年12月31日，招满即止。博士应届生需在当年12月31日前取证。附件下载要求验证码，未核实名额余量及硕士岗位。",
+      "source": "https://rsc.uzz.edu.cn/info/1006/1928.htm",
+      "region": "山东·枣庄",
+      "kind": "事业单位",
+      "end": "2026-12-31"
+    },
+    {
+      "status": "余量待核",
+      "title": "枣庄学院2026年第2批中高级岗位",
+      "reason": "该批原计划76人，长期招聘最迟2026年12月31日，招满即止。博士应届生需在当年12月31日前取证。附件下载要求验证码，未核实名额余量及硕士岗位。",
+      "source": "https://rsc.uzz.edu.cn/info/1006/1896.htm",
+      "region": "山东·枣庄",
+      "kind": "事业单位",
+      "end": "2026-12-31"
+    },
+    {
+      "status": "余量待核",
+      "title": "枣庄学院2026年第1批中高级岗位",
+      "reason": "该批原计划161人，长期招聘最迟2026年12月31日，招满即止。博士应届生需在当年12月31日前取证。附件下载要求验证码，未核实名额余量及硕士岗位。",
+      "source": "https://www.uzz.edu.cn/info/1027/25871.htm",
+      "region": "山东·枣庄",
+      "kind": "事业单位",
+      "end": "2026-12-31"
+    },
+    {
+      "status": "已截止",
+      "title": "枣庄职业学院公开招聘",
+      "reason": "校方公告显示2026年6月23日9时至7月1日16时报名。",
+      "source": "https://www.sdzzvc.edu.cn/info/1038/32377.htm",
+      "region": "山东·枣庄",
+      "kind": "事业单位"
+    },
+    {
+      "status": "后续环节",
+      "title": "峄城区卫生健康系统公开招聘",
+      "reason": "2026年12月14日公告为总成绩与考察体检范围通知。",
+      "source": "http://www.ycq.gov.cn/ywdt/tzgg/202612/t20261214_2363642.html",
+      "region": "山东·枣庄",
+      "kind": "事业单位"
+    },
+    {
+      "status": "非正式招聘",
+      "title": "滕州市财政投资评审专家征集",
+      "reason": "截至2027年1月22日，水利工程、林草生态等专业入库。需中级以上相关职称或指定注册资格及5年以上相关工作经历。",
+      "source": "http://www.tengzhou.gov.cn/xwzx/gsgg/202612/t20261221_2366170.html",
+      "region": "山东·枣庄",
+      "kind": "专家征集"
+    },
+    {
+      "status": "非正式招聘",
+      "title": "滕州市2026年第二批次青年就业见习",
+      "reason": "27条见习需求共82人，面向离校2年内未就业高校毕业生和16至24岁登记失业青年。单位需在2026年12月31日前报送拟录名单，个人报名截止时间未明确。",
+      "source": "http://www.tengzhou.gov.cn/zzq/zfbm/rsj/ggtz/202612/t20261223_2367767.html",
+      "region": "山东·枣庄",
+      "kind": "就业见习",
+      "sheet": "http://www.tengzhou.gov.cn/zzq/zfbm/rsj/ggtz/202612/P020261223789351466616.xlsx",
+      "plan": 82,
+      "positions": 27
+    },
+    {
+      "status": "公告核验",
+      "title": "日照市土地发展集团公开招聘",
+      "reason": "环保项目经理涉及冶金环保与烟气治理，要求中级以上工程师职称，其他岗位另有经历要求。",
+      "source": "http://hrss.rizhao.gov.cn/art/2026/12/31/art_31320_10335993.html",
+      "region": "山东·日照",
+      "kind": "国企",
+      "start": "2027-01-09 08:30",
+      "end": "2027-01-17 16:00",
+      "sheet": "http://hrss.rizhao.gov.cn/module/download/downfile.jsp?classid=0&filename=7d800a10af1f415f96c9dbab85973a01.pdf",
+      "plan": 8
+    },
+    {
+      "status": "公告核验",
+      "title": "青岛海明城市发展及子公司第四批招聘",
+      "reason": "工学大类可关注资产策划岗，应届生补交证书安排待核。其他岗位多有工作经验要求。",
+      "source": "http://www.qdsn.gov.cn/zwgk_8/ywdt_8/tzgg_8/202612/t20261229_10812295.shtml",
+      "region": "山东·青岛",
+      "kind": "国企",
+      "origin": "山东中公 → 市南区政府",
+      "start": "2026-12-29",
+      "end": "2027-01-10 17:30",
+      "sheet": "http://www.qdsn.gov.cn/zwgk_8/ywdt_8/tzgg_8/202612/P020261230600684235723.pdf",
+      "plan": 18
+    },
+    {
+      "status": "公告核验",
+      "title": "海阳丁字湾水务生产运营岗",
+      "reason": "污水处理运行，倒班，需提交毕业证。入职时间及在读应届生材料要求待核。",
+      "source": "https://www.haiyang.gov.cn/col/col14046/art/2026/art_5b08a7286c2d4e87a38b072b70aa0286.html",
+      "region": "山东·烟台",
+      "kind": "国企",
+      "origin": "山东中公 → 海阳市政府",
+      "start": "2026-12-31",
+      "end": "2027-01-12 16:00",
+      "plan": 5,
+      "positions": 1
+    },
+    {
+      "status": "公告核验",
+      "title": "中国广电山东网络有限公司第二批校园招聘",
+      "reason": "网申平台校园招聘栏共57岗71人，其中27岗31人专业不限。营销、客服、装维等按拓展岗单列。全批每人限报一岗。",
+      "source": "https://zggdsd.iguopin.com/notice",
+      "region": "山东",
+      "kind": "国企校招",
+      "origin": "山东中公 → 企业国聘校招专题",
+      "start": "2026-12-30",
+      "end": "2027-01-19 17:00",
+      "sheet": "https://zggdsd.iguopin.com/jobcampus",
+      "plan": 71,
+      "positions": 57
+    },
+    {
+      "status": "后续环节",
+      "title": "枣庄台儿庄区卫生健康系统递补体检",
+      "reason": "12月31日发布的是递补体检通知，不接受新报名。",
+      "source": "http://www.tez.gov.cn/xwzx/tzgg/202612/t20261231_2371645.html",
+      "region": "山东·枣庄",
+      "kind": "事业单位"
+    },
+    {
+      "status": "已截止",
+      "title": "枣庄台儿庄区专项引进2027届优秀毕业生",
+      "reason": "面向符合师范技能竞赛要求的毕业生，7月24日上午现场报名。",
+      "source": "http://www.tez.gov.cn/xwzx/tzgg/202607/t20260723_2309349.html",
+      "region": "山东·枣庄",
+      "kind": "教育引进",
+      "start": "2026-07-24",
+      "end": "2026-07-24",
+      "plan": 5,
+      "positions": 4
+    },
+    {
+      "status": "已截止",
+      "title": "枣庄市教育局直属学校专项引进2027届优秀高校毕业生",
+      "reason": "原表17岗35人，限符合技能竞赛奖项或公费师范生等要求者，7月24日上午现场报名。",
+      "source": "http://edu.zaozhuang.gov.cn/xxgk/gggs/202607/t20260723_2309024.html",
+      "region": "山东·枣庄",
+      "kind": "教育引进",
+      "start": "2026-07-24",
+      "end": "2026-07-24",
+      "sheet": "http://edu.zaozhuang.gov.cn/xxgk/gggs/202607/P020260723376535292226.xls",
+      "plan": 35,
+      "positions": 17
+    },
+    {
+      "status": "见习",
+      "title": "枣庄市2026年第四批市直就业见习",
+      "reason": "一年期见习，限离校两年内未就业毕业生或16至24岁登记失业青年。工作日现场报名，上午8:30至11:30，下午14:00至17:00。无事业编制，不计入正式岗位。",
+      "source": "http://zzhrss.zaozhuang.gov.cn/ywdt/tzgg/202612/t20261228_2369533.html",
+      "region": "山东·枣庄",
+      "kind": "就业见习",
+      "origin": "枣庄人社公众号 → 市人社局原表",
+      "start": "2026-12-29 08:30",
+      "end": "2027-01-05 17:00",
+      "sheet": "http://zzhrss.zaozhuang.gov.cn/ywdt/tzgg/202612/P020261228601023129428.xlsx",
+      "plan": 137,
+      "positions": 48
+    },
+    {
+      "status": "已截止",
+      "title": "枣庄市直事业单位2026年度初级综合类招聘",
+      "reason": "2月2日取消序号12校医岗1人。岩马水库管理服务中心综合业务岗等有研究生不限专业岗位。下一年度须看新公告。",
+      "source": "http://zzhrss.zaozhuang.gov.cn/ztzl/sydwgkzpzt/zpxx/202601/t20260122_2236331.html",
+      "region": "山东·枣庄",
+      "kind": "事业单位",
+      "origin": "枣庄市人社局 · 招聘专题",
+      "start": "2026-01-26 09:00",
+      "end": "2026-01-30 16:00",
+      "sheet": "http://zzhrss.zaozhuang.gov.cn/ztzl/sydwgkzpzt/zpxx/202601/P020260122707603333633.xlsx",
+      "change": "http://zzhrss.zaozhuang.gov.cn/ztzl/sydwgkzpzt/zpxx/202602/t20260202_2242172.html",
+      "plan": 58,
+      "positions": 58,
+      "revised": 57
+    },
+    {
+      "status": "已截止",
+      "title": "青岛市2027年青选计划 · 青年干部选育计划",
+      "reason": "市级机关直属事业单位原计划100人，七区三市共200人。12月28日取消市直3个各招1人的职位，按此次变更计算剩297人。12月29日至30日仅原被取消职位考生可改报。须按学校及具体职位核实资格。",
+      "source": "http://zzb.qingdao.gov.cn/ztzl/qxjh/202612/t20261215_10800409.html",
+      "region": "山东·青岛",
+      "kind": "人才选聘",
+      "origin": "山东中公 → 灯塔·青岛组工",
+      "start": "2026-12-16 09:00",
+      "end": "2026-12-24 18:00",
+      "sheet": "http://zzb.qingdao.gov.cn/ztzl/qxjh/202612/P020261228648105004020.pdf",
+      "change": "http://zzb.qingdao.gov.cn/ztzl/qxjh/202612/t20261228_10810579.html",
+      "plan": 300,
+      "revised": 297
+    },
+    {
       "status": "明确事业编",
       "title": "江苏常熟教育系统教师招聘",
       "reason": "公告写明事业编制。滨江职业技术学校 Z32 列环境工程等专业，要求本硕所学专业相符或相近。",
-      "source": "https://hrss.suzhou.gov.cn/jsszhrss/gsgg/202612/db554beb3f514c21a924319c0fae17c5.shtml"
+      "source": "https://hrss.suzhou.gov.cn/jsszhrss/gsgg/202612/db554beb3f514c21a924319c0fae17c5.shtml",
+      "region": "江苏·苏州",
+      "kind": "事业编",
+      "start": "2027-01-03 09:00",
+      "end": "2027-01-07 16:00",
+      "sheet": "https://hrss.suzhou.gov.cn/jsszhrss/gsgg/202612/db554beb3f514c21a924319c0fae17c5/files/048d8d9c27364320a64ecf9af7b6be47.xlsx"
     },
     {
       "status": "明确事业编",
       "title": "苏州大学专职辅导员",
       "reason": "岗位表备注明确纳入编制管理。两岗限选一个，须提供党员及主要学生干部任职证明。",
-      "source": "https://rsc.suda.edu.cn/25/24/c27048a730404/page.htm"
+      "source": "https://rsc.suda.edu.cn/25/24/c27048a730404/page.htm",
+      "region": "江苏·苏州",
+      "kind": "事业编",
+      "start": "2026-12-28 09:00",
+      "end": "2027-01-04 16:00",
+      "sheet": "https://rsc.suda.edu.cn/_upload/article/files/d2/dc/a1942abd4ffdb36cce67bec31235/dfcf3e63-f23e-444d-9db4-84e4f4828b0e.xlsx",
+      "plan": 20,
+      "positions": 2
     },
     {
       "status": "明确事业编",
       "title": "上海电力大学辅导员",
       "reason": "6名事业编制，2026年12月31日截止。需提交学历学位材料，未明确应届生能否后补。",
-      "source": "https://rsj.sh.gov.cn/tzpgg_17408/20261130/t0035_1444962.html"
+      "source": "https://rsj.sh.gov.cn/tzpgg_17408/20261130/t0035_1444962.html",
+      "region": "上海",
+      "kind": "事业编",
+      "end": "2026-12-31",
+      "plan": 6,
+      "positions": 1
     },
     {
       "status": "编制待核",
       "title": "山东菏泽东明县初级综合类",
-      "reason": "2027年1月11日开报。岗位表列公益一类，公告未明示录用即纳编。",
-      "source": "http://www.dmzf.gov.cn/2c9080888317c945018354be76390137/2c90808483d1711c0183ee59bda00030/2136389310352683008.html"
+      "reason": "整批26人，目录收录其中5岗7人。公益一类，公告未明确录用即纳编。",
+      "source": "http://www.dmzf.gov.cn/2c9080888317c945018354be76390137/2c90808483d1711c0183ee59bda00030/2136389310352683008.html",
+      "region": "山东·菏泽",
+      "kind": "事业单位",
+      "start": "2027-01-11 09:00",
+      "end": "2027-01-15 16:00",
+      "sheet": "http://www.dmzf.gov.cn/upload-service/2c9080888317c945018354be76390137/2c90808483d1711c0183ee59bda00030/WY2136389276471005184.xlsx",
+      "plan": 26
     },
     {
       "status": "编制待核",
       "title": "中国地质调查局所属单位第一批",
       "reason": "公告只写签订聘用合同及办理接收手续。编制须向具体招聘单位确认。",
-      "source": "https://www.mohrss.gov.cn/SYrlzyhshbzb/fwyd/SYkaoshizhaopin/zyhgjjgsydwgkzp/zpgg/202612/t20261225_604490.html"
+      "source": "https://www.mohrss.gov.cn/SYrlzyhshbzb/fwyd/SYkaoshizhaopin/zyhgjjgsydwgkzp/zpgg/202612/t20261225_604490.html",
+      "start": "2026-12-25",
+      "end": "2027-01-05 17:00",
+      "sheet": "https://www.mohrss.gov.cn/SYrlzyhshbzb/fwyd/SYkaoshizhaopin/zyhgjjgsydwgkzp/zpgg/202612/P020261225340003674504.xls"
     },
     {
       "status": "后续选岗",
@@ -1605,13 +2792,20 @@
       "status": "国企性质",
       "title": "盐城经济技术开发区引进优秀青年人才",
       "reason": "虽有安全环保局、行政审批局等主管部门，公告聘用条款明确为国企性质。",
-      "source": "https://kfq.yancheng.gov.cn/art/2026/12/21/art_12624_4477325.html"
+      "source": "https://kfq.yancheng.gov.cn/art/2026/12/21/art_12624_4477325.html",
+      "region": "江苏·盐城",
+      "kind": "国企",
+      "start": "2027-01-04 09:00",
+      "end": "2027-01-15 16:00",
+      "sheet": "https://kfq.yancheng.gov.cn/module/download/downfile.jsp?classid=0&filename=4c2e5c3e05084e198fb8648e7ae460ff.pdf"
     },
     {
       "status": "岗位限制",
       "title": "青岛市自然资源和规划局所属事业单位",
       "reason": "2027年1月8日16时截止。规划设计岗分别要求博士，或具备相关工作年限、职称及项目奖项等条件。",
-      "source": "https://hrss.qingdao.gov.cn/ztzl_47/sydwzp_47/zpjz_47/202612/t20261230_10813351.shtml"
+      "source": "https://hrss.qingdao.gov.cn/ztzl_47/sydwzp_47/zpjz_47/202612/t20261230_10813351.shtml",
+      "region": "山东·青岛",
+      "kind": "事业单位"
     },
     {
       "status": "岗位限制",
@@ -1689,7 +2883,9 @@
       "status": "已截止",
       "title": "青岛工程职业学院招聘",
       "reason": "2026年12月28日12时截止，含辅导员岗位。",
-      "source": "https://www.qdec.edu.cn/2026/1214/c212a10174/page.htm"
+      "source": "https://www.qdec.edu.cn/2026/1214/c212a10174/page.htm",
+      "region": "山东·青岛",
+      "kind": "事业单位"
     },
     {
       "status": "已截止",
@@ -1713,7 +2909,9 @@
       "status": "已截止",
       "title": "山东省级机关及直属机构2027年度公务员招录",
       "reason": "2026年11月9日16时结束初次报名。",
-      "source": "https://tjj.shandong.gov.cn/art/2026/11/4/art_6180_10330202.html"
+      "source": "https://tjj.shandong.gov.cn/art/2026/11/4/art_6180_10330202.html",
+      "region": "山东",
+      "kind": "公务员"
     },
     {
       "status": "已截止",
@@ -1779,13 +2977,17 @@
       "status": "岗位限制",
       "title": "烟台海岸带研究所科研岗位",
       "reason": "该岗位表35个岗位的学位要求均为博士。",
-      "source": "https://yic.cas.cn/zpxx/202611/P020261109334312773809.xlsx"
+      "source": "https://yic.cas.cn/zpxx/202611/P020261109334312773809.xlsx",
+      "region": "山东·烟台",
+      "kind": "事业单位"
     },
     {
       "status": "已截止",
       "title": "烟台芝罘区2027年度教师招聘",
       "reason": "12月30日16时已停止报名，缴费时间另行计算。",
-      "source": "https://www.zhifu.gov.cn/col/col15596/art/2026/art_af06e62161074c6a8ed6179ab41111c1.html"
+      "source": "https://www.zhifu.gov.cn/col/col15596/art/2026/art_af06e62161074c6a8ed6179ab41111c1.html",
+      "region": "山东·烟台",
+      "kind": "事业单位"
     },
     {
       "status": "已截止",
@@ -1804,12 +3006,6 @@
       "title": "安徽省自然资源厅所属事业单位高层次人才",
       "reason": "2026年9月30日截止。岗位表4岗均限博士，含列出资源与环境的2026164岗。",
       "source": "https://hrss.ah.gov.cn/zxzx/ztzl/ahssydwgkzp/80796530.html"
-    },
-    {
-      "status": "已截止",
-      "title": "山东省疾病预防控制中心专业技术岗位",
-      "reason": "已于2026年12月31日16时截止，要求在2026年底前取得相应证书。",
-      "source": "https://jnhrss.jinan.gov.cn/col/col18309/art/2026/art_9468523a30dd42af8853121fdeb05713.html"
     },
     {
       "status": "已截止",
@@ -1840,6 +3036,27 @@
       "title": "黄河勘测规划设计研究院2027年度招聘",
       "reason": "2026年10月29日24时截止，属于企业招聘，与黄委事业单位批次分开。",
       "source": "http://www.yrcc.gov.cn/rcgkzpzl/zpgg/202610/t20261015_453956.html"
+    },
+    {
+      "status": "后续选岗",
+      "title": "枣庄市2027年度第二批常规选调",
+      "reason": "2027年1月5日上午9时至12时资格复审，下午14时30分至17时填报志愿，仅限原考生。参加确认于2026年12月28日18时截止。",
+      "source": "https://www.dtdjzx.gov.cn/web/dtdjzx/lyxdszkgg/133411.html",
+      "region": "山东·枣庄",
+      "kind": "选调"
+    },
+    {
+      "status": "已截止",
+      "title": "枣庄市生态环境局滕州分局生态环境管理职位",
+      "reason": "公务员职位13704010001000001，招录1人，研究生专业明列资源与环境专业学位。2026年11月6日9时至9日16时首次报名。",
+      "source": "https://zz.dtdjzx.gov.cn/web/p958/lygwytz/131263.html",
+      "region": "山东·枣庄",
+      "kind": "公务员",
+      "start": "2026-11-06 09:00",
+      "end": "2026-11-09 16:00",
+      "sheet": "https://dyjyzyk.dtdjzx.gov.cn/zyk-shengnei/uploads/ueditor/file/2026-11-04/3852083491525110360.xlsx?downloadName=3852083491525110360",
+      "plan": 1,
+      "positions": 1
     }
   ],
   "sources": [
@@ -2132,6 +3349,186 @@
       "name": "威海市事业单位招聘",
       "region": "山东",
       "url": "https://www.weihai.gov.cn/col/col74500/index.html?jh=263&number=WHA3303&vc_xxgkarea=11371000004359010J"
+    },
+    {
+      "name": "青岛组工 · 青选计划",
+      "region": "山东",
+      "url": "http://zzb.qingdao.gov.cn/ztzl/qxjh/"
+    },
+    {
+      "name": "青岛组工 · 公务员",
+      "region": "山东",
+      "url": "http://zzb.qingdao.gov.cn/ztzl/gwykszl/"
+    },
+    {
+      "name": "德州市事业单位招考",
+      "region": "山东",
+      "url": "http://hrss.dezhou.gov.cn/n49554914/n49555085/index.html"
+    },
+    {
+      "name": "聊城人社通知公告",
+      "region": "山东",
+      "url": "http://rsj.liaocheng.gov.cn/channel_t_190_13627/"
+    },
+    {
+      "name": "聊城水城优才及人事考试",
+      "region": "山东",
+      "url": "http://rsj.liaocheng.gov.cn/channel_666f974390c6f8710d966dc2/"
+    },
+    {
+      "name": "日照市事业单位招聘",
+      "region": "山东",
+      "url": "http://hrss.rizhao.gov.cn/col/col33298/index.html"
+    },
+    {
+      "name": "日照综合招考",
+      "region": "山东",
+      "url": "http://hrss.rizhao.gov.cn/col/col31320/index.html"
+    },
+    {
+      "name": "泰安事业单位招聘",
+      "region": "山东",
+      "url": "http://rsj.taian.gov.cn/col/col317827/index.html"
+    },
+    {
+      "name": "滨州事业单位招聘",
+      "region": "山东",
+      "url": "http://rs.binzhou.gov.cn/col/col258222/index.html"
+    },
+    {
+      "name": "东营事业单位招聘",
+      "region": "山东",
+      "url": "http://dylss.dongying.gov.cn/col/col112240/index.html"
+    },
+    {
+      "name": "潍坊事业单位招聘",
+      "region": "山东",
+      "url": "https://rsj.weifang.gov.cn/rsjlist/?ch=sydwzp"
+    },
+    {
+      "name": "淄博事业单位动态汇总",
+      "region": "山东",
+      "url": "https://hrss.zibo.gov.cn/art/2024/3/7/art_2387_2049085.html"
+    },
+    {
+      "name": "中国广电山东校招",
+      "region": "山东",
+      "url": "https://zggdsd.iguopin.com/jobcampus"
+    },
+    {
+      "name": "枣庄市直事业单位招聘信息",
+      "region": "山东",
+      "url": "http://zzhrss.zaozhuang.gov.cn/ztzl/sydwgkzpzt/zpxx/"
+    },
+    {
+      "name": "枣庄市人社局通知公告",
+      "region": "山东",
+      "url": "http://zzhrss.zaozhuang.gov.cn/ywdt/tzgg/"
+    },
+    {
+      "name": "枣庄市教育局公告公示",
+      "region": "山东",
+      "url": "http://edu.zaozhuang.gov.cn/xxgk/gggs/"
+    },
+    {
+      "name": "枣庄市教育局直属教师招聘",
+      "region": "山东",
+      "url": "http://edu.zaozhuang.gov.cn/jyzt/jzsxxjszp/"
+    },
+    {
+      "name": "台儿庄区通知公告",
+      "region": "山东",
+      "url": "http://www.tez.gov.cn/xwzx/tzgg/"
+    },
+    {
+      "name": "峄城区通知公告",
+      "region": "山东",
+      "url": "http://www.ycq.gov.cn/ywdt/tzgg/"
+    },
+    {
+      "name": "滕州市人社局公告通知",
+      "region": "山东",
+      "url": "http://www.tengzhou.gov.cn/zzq/zfbm/rsj/ggtz/"
+    },
+    {
+      "name": "滕州市教体局公告通知",
+      "region": "山东",
+      "url": "http://www.tengzhou.gov.cn/zzq/zfbm/jyhtyj/ggtz/"
+    },
+    {
+      "name": "枣庄高新区通知公告",
+      "region": "山东",
+      "url": "http://www.zzctp.gov.cn/tzgg/"
+    },
+    {
+      "name": "枣庄市自然资源和规划局",
+      "region": "山东",
+      "url": "http://szrzyhghj.zaozhuang.gov.cn/xwqj/tzgg/"
+    },
+    {
+      "name": "枣庄市生态环境局",
+      "region": "山东",
+      "url": "http://sthjj.zaozhuang.gov.cn/xwdt/gsgg/"
+    },
+    {
+      "name": "枣庄市城乡水务局",
+      "region": "山东",
+      "url": "http://scxswj.zaozhuang.gov.cn/gsgg/"
+    },
+    {
+      "name": "枣庄学院人事处",
+      "region": "山东",
+      "url": "https://rsc.uzz.edu.cn/"
+    },
+    {
+      "name": "枣庄学院公开招聘",
+      "region": "山东",
+      "url": "https://rsc.uzz.edu.cn/gkzp.htm"
+    },
+    {
+      "name": "枣庄市事业单位招考",
+      "region": "山东",
+      "url": "http://www.zaozhuang.gov.cn/index_3508.html?ClassInfoId=556"
+    },
+    {
+      "name": "市中区事业单位招考",
+      "region": "山东",
+      "url": "http://www.zzszq.gov.cn/index_3720.html?ClassInfoId=4045"
+    },
+    {
+      "name": "薛城区事业单位招考",
+      "region": "山东",
+      "url": "http://www.xuecheng.gov.cn/index_5467.html?ClassInfoId=4851"
+    },
+    {
+      "name": "山亭区事业单位招考",
+      "region": "山东",
+      "url": "http://www.shanting.gov.cn/index_3721.html?ClassInfoId=5448"
+    },
+    {
+      "name": "峄城区事业单位招考",
+      "region": "山东",
+      "url": "http://www.ycq.gov.cn/index_6356.html?ClassInfoId=7539"
+    },
+    {
+      "name": "滕州市事业单位招考",
+      "region": "山东",
+      "url": "http://www.tengzhou.gov.cn/index_5822.html?ClassInfoId=4160"
+    },
+    {
+      "name": "台儿庄区事业单位招考",
+      "region": "山东",
+      "url": "http://www.tez.gov.cn/index_5609.html?ClassInfoId=1628"
+    },
+    {
+      "name": "枣庄市录用公务员",
+      "region": "山东",
+      "url": "https://zz.dtdjzx.gov.cn/cmsx/p958/lygwy.html?siteId=958"
+    },
+    {
+      "name": "山东省录用选调生",
+      "region": "山东",
+      "url": "https://dtdjzx.gov.cn/web/dtdjzx/gwygzlyxds.html"
     }
   ]
 }

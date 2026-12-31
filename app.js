@@ -4,7 +4,7 @@ const statuses={open:'报名中',button:'官网可投',soon:'即将报名',verif
 const types=['公务员与选调','明确事业编','事业单位待核','编外与备案制','国央企','其他企业'];
 const typeCodes=['civil','staff','pending','contract','state','company'];
 const regions=['山东','江苏','浙江','上海','河北','河南','安徽'];
-const titles={board:'近期报名',audit:'公招核验记录',sources:'官方招聘入口'};
+const titles={board:'近期报名',audit:'招考公告与核验记录',sources:'官方招聘入口'};
 const esc=x=>String(x??'').replace(/[<>&"']/g,c=>({'<':'&lt;','>':'&gt;','&':'&amp;','"':'&quot;',"'":'&#39;'}[c]));
 const time=x=>x?Date.parse(x.slice(0,10)+'T'+(x.slice(11)||'00:00')+':00+08:00'):NaN;
 const date=x=>new Date(x+28800000).toISOString().slice(0,10);
@@ -37,7 +37,7 @@ function drawHeader(){
  const o=inTab('open'),count=o.filter(j=>j.nature==='明确事业编').length,maybe=o.filter(j=>j.nature==='事业单位待核').length;
  $('heading').textContent=titles[view];
  $('range').hidden=view!=='board';
- $('summary').textContent=({board:'报名中 '+o.length+' 岗，明确事业编 '+count+' 岗，编制待核 '+maybe+' 岗。',audit:'单独列出已截止批次、特殊限制与招录性质的核验依据。公告中的总人数不计入岗位目录。',sources:'按地区浏览招聘栏目。部分网站需使用电脑访问或查看公告附件。'})[view];
+ $('summary').textContent=({board:'报名中 '+o.length+' 岗，明确事业编 '+count+' 岗，编制待核 '+maybe+' 岗。',audit:'按批次查看招考、人才引进和计划变更。报名阶段按公告时间显示，详细资格请查岗位表。',sources:'按地区浏览招聘栏目。部分网站需使用电脑访问或查看公告附件。'})[view];
  $('stamp').textContent='数据更新 '+data.updated+'（北京时间）';
  $('favCount').textContent=inTab('saved').length;
  $('favorites').classList.toggle('on',view==='board'&&tab==='saved');
@@ -65,7 +65,7 @@ function matches(j,skip=''){
  if(skip!=='area'&&area&&!j.regions.includes(area))return false;
  if(skip!=='type'&&type&&type!==j.nature)return false;
  if($('field').value&&$('field').value!==j.field)return false;
- const haystack=[j.title,j.org,j.city,j.regions.join(' '),j.nature,j.field,j.degree,j.major,j.rule,j.code,j.batch].join(' ').toLowerCase();
+ const haystack=[j.title,j.org,j.city,j.extension?'中国广电山东网络有限公司 拓展 不限专业':'',j.regions.join(' '),j.nature,j.field,j.degree,j.major,j.rule,j.code,j.batch].join(' ').toLowerCase();
  return $('search').value.toLowerCase().trim().split(/\s+/).every(w=>haystack.includes(w));
 }
 function timing(j){
@@ -80,6 +80,56 @@ function article(j){
  const [head,tail,cls]=timing(j);
  return '<article class="job"><div><h3><button data-job="'+esc(j.id)+'">'+esc(j.title)+'</button>'+(j.code?'<small>'+esc(j.code)+'</small>':'')+badge(j)+'</h3><p class="org">'+esc(j.org)+'</p><div class="meta">'+[j.city,j.field,j.degree,j.people?'计划 '+j.people+' 人':'人数未列'].map(t=>'<span>'+esc(t)+'</span>').join('')+'</div></div><div class="when"><b class="'+cls+'">'+esc(head)+'</b>'+esc(tail)+'</div><div class="limit">'+esc(j.major)+'</div><div class="actions">'+mark(j)+'<button data-job="'+esc(j.id)+'" class="primary">要求与报名</button></div></article>';
 }
+const topicKeys=['all','qingxuan','zaozhuang','shandong','linyi','updated'];
+let topic='all',scope='all';
+const isPublic=r=>!['国企','国企校招','就业见习','专家征集'].includes(r.kind)&&r.status!=='国企性质';
+function included(r){
+ if(topic==='qingxuan')return r.title.includes('青选计划');
+ if(topic==='zaozhuang')return r.region?.includes('枣庄');
+ if(topic==='linyi')return r.title.includes('临沂');
+ if(topic==='shandong')return r.region?.includes('山东')&&isPublic(r);
+ if(topic==='updated')return !!r.change;
+ return true;
+}
+function stage(r){
+ if(r.status==='已截止'||clock>=end(r))return '已截止';
+ if(r.status==='见习')return '见习报名';
+ if(['余量待核','岗位待核'].includes(r.status))return r.status;
+ if(r.start&&clock<time(r.start))return '即将报名';
+ if(r.end)return '报名中';
+ return r.status;
+}
+function matchAd(r,v){
+ const terms=v.trim().toLowerCase().replaceAll('事业编制','事业单位').replaceAll('事业编','事业单位').replaceAll('“','').replaceAll('”','').split(/\s+/);
+ const combined=[r.title,r.kind,r.region,r.reason,r.origin,r.status,r.kind==='事业编'?'事业单位':'',r.kind==='人才选聘'?'事业单位':''].join('').replace(/[·\s“”]/g,'').toLowerCase();
+ return terms.every(t=>combined.includes(t)||combined.includes(t.replace('市直','').replace('市事业','事业')));
+}
+function auditCard(r){
+ const tag=stage(r),when=r.start&&r.end?r.start+' 至 '+r.end:r.end?'截止 '+r.end:'';
+ const count=[r.positions?r.positions+' 岗':'',r.plan?(r.revised!=null?'原计划 '+r.plan+' 人，调整后 '+r.revised+' 人':'计划 '+r.plan+' 人'):''].filter(Boolean).join(' · ');
+ const badgeClass=tag==='报名中'?'confirm':tag==='已截止'?'other':'review';
+ return '<article class="record"><span class="tag '+badgeClass+'">'+esc(tag)+'</span><div><h3>'+esc(r.title)+'</h3><div class="facts">'+[r.region,r.kind,count,when].filter(Boolean).map(x=>'<span>'+esc(x)+'</span>').join('')+'</div><p>'+esc(r.reason)+'</p>'+(r.origin?'<small>线索与核验　'+esc(r.origin)+'</small>':'')+'</div><div class="noticeLinks">'+link(r.source,'官方原文')+link(r.change,'变更公告')+link(r.sheet,r.change&&r.title.includes('青选')?'取消明细':'岗位表')+'</div></article>';
+}
+function drawAudit(){
+ $('auditItems').dataset.minute=String(Math.floor(clock/60000));
+ const f=$('astage').value,q=$('aq').value;
+ const rk=r=>r.change&&topic!=='all'?0:stage(r)==='报名中'?1:stage(r)==='即将报名'||stage(r)==='见习报名'?2:stage(r)==='已截止'?4:3;
+ const found=data.audit.filter(r=>included(r)&&matchAd(r,q)&&(!f||stage(r)===f||f==='其他与待核'&&!['报名中','即将报名','已截止'].includes(stage(r))));
+ found.sort((a,b)=>rk(a)-rk(b)||(rk(a)===4?(b.end||'').localeCompare(a.end||''):(a.end||'9999').localeCompare(b.end||'9999')));
+ document.querySelectorAll('#topics button').forEach(b=>{b.classList.toggle('selected',b.dataset.topic===topic);b.setAttribute('aria-pressed',String(b.dataset.topic===topic))});
+ const amount=name=>found.filter(r=>stage(r)===name).length;
+ $('auditCount').textContent=found.length+' 条记录　'+amount('报名中')+' 批正式招聘在报名　'+amount('即将报名')+' 批将开报'+(amount('见习报名')?'　另有 '+amount('见习报名')+' 批见习在报名':'')+(amount('余量待核')?'　'+amount('余量待核')+' 批余量待核':'')+'。整批人数单列，不加入岗位总数。';
+ $('auditItems').innerHTML=found.map(auditCard).join('')||'<div class="empty">没有符合筛选条件的公告。<button data-topic="all" class="primary">查看全部公告</button></div>';
+}
+function openAudit(which,query=''){
+ if(!data)return;
+ topic=topicKeys.includes(which)?which:'all';$('aq').value=query;$('astage').value='';
+ go('audit');
+}
+$('aq').oninput=()=>{if(data)drawAudit()};$('astage').onchange=()=>{if(data)drawAudit()};
+$('clearAudit').onclick=()=>openAudit('all');
+
+
 function readRoute(){
  const [section,code]=location.hash.slice(1).split('/');
  if(!section)return;
@@ -87,21 +137,30 @@ function readRoute(){
  reset();offset=0;
  view=['sources','audit'].includes(section)?section:'board';
  tab=['open','soon','button','verify','closed'].includes(section)?section:'open';
+ topic=view==='audit'&&topicKeys.includes(code)?code:'all';
+ scope=code==='extended'?'extra':code==='core'?'core':'all';
+ $('aq').value='';$('astage').value='';
  if(view==='board')type=types[typeCodes.indexOf(code)]||'';
 }
 function syncRoute(){
  const list=tab==='saved'||picked?'open':tab;
  const category=type&&tab!=='saved'&&!picked?'/'+typeCodes[types.indexOf(type)]:'';
- const target=view!=='board'?view:list==='open'&&!category?'':list+category;
+ const flag=category||(!picked&&tab!=='saved'&&scope!=='all'?'/'+(scope==='extra'?'extended':'core'):'');
+ const target=view==='audit'&&topic!=='all'?'audit/'+topic:view!=='board'?view:list==='open'&&!flag?'':list+flag;
  if(location.hash.slice(1)!==target)history.replaceState(null,'',location.pathname+location.search+(target?'#'+target:''));
 }
 window.addEventListener('hashchange',()=>{if(data){reset();view='board';tab='open';offset=0;readRoute();render();window.scrollTo(0,0)}});
 function render(){
  syncRoute();
- clock=Date.now();drawHeader();if(view!=='board')return;
+ clock=Date.now();drawHeader();if(view==='audit')drawAudit();if(view!=='board')return;
+ $('auditN').textContent='全部 '+data.audit.length+' 条 ↗';
  calendar();
  $('tabs').innerHTML=Object.keys(statuses).filter(k=>k!=='saved'||tab==='saved').map(k=>selectButton(k,statuses[k],inTab(k).length,tab===k&&!picked)).join('');
- const pool=picked?data.jobs.filter(j=>['soon','open'].includes(state(j))&&eventDay(j)===picked):inTab(tab);
+ const allRows=picked?data.jobs.filter(j=>['soon','open'].includes(state(j))&&eventDay(j)===picked):inTab(tab);
+ const extra=allRows.filter(j=>j.extension).length;
+ $('scope').innerHTML=[['all','全部',allRows.length],['core','专业相关与综合岗',allRows.length-extra],['extra','不限专业拓展岗',extra]].map(([k,n,c])=>'<button data-scope="'+k+'" aria-pressed="'+(scope===k)+'" class="'+(scope===k?'selected':'')+'">'+n+' '+c+'</button>').join('');
+ $('scope').hidden=!extra&&scope==='all';
+ const pool=allRows.filter(j=>scope==='all'||(scope==='extra')===!!j.extension);
  const subset=pool.filter(j=>matches(j,'type')),local=pool.filter(j=>matches(j,'area'));
  $('types').innerHTML=['',...types].map(t=>selectButton(t,t||'全部性质',subset.filter(j=>!t||j.nature===t).length,t===type)).join('');
  $('areas').innerHTML=['',...regions].map(a=>selectButton(a,a||'全部',local.filter(j=>!a||j.regions.includes(a)).length,a===area)).join('');
@@ -116,11 +175,14 @@ function render(){
  const sum=rows.reduce((v,j)=>v+(j.people||0),0);
  const note=picked?'该日开报或截止，重置可返回列表':tab==='button'?'仅核对入口，未验证剩余名额':tab==='verify'?'未计入报名中':tab==='saved'?'仅本浏览器可见':'多地岗位只计一次，部分批次限报一岗';
  $('counts').innerHTML='<span>'+esc([picked||statuses[tab],type,area,rows.length+' 岗',sum?'已公布 '+sum+' 人':'',n?n+' 岗未列人数':''].filter(Boolean).join('　'))+'</span><span>'+note+'</span>';
- $('results').innerHTML=rows.length?rows.map(article).join(''):'<div class="empty"><p>'+(tab==='saved'&&!pool.length?'点击岗位旁的书签可收藏岗位。':'当前条件下暂未收录岗位。')+'</p><button class="primary" data-view="'+(type==='公务员与选调'||type==='明确事业编'?'audit':'board')+'">'+(type==='公务员与选调'||type==='明确事业编'?'查看公招核验':'返回报名列表')+'</button></div>';
+ $('results').innerHTML=rows.length?rows.map(article).join(''):'<div class="empty"><p>'+(tab==='saved'&&!pool.length?'点击岗位旁的书签可收藏岗位。':'当前条件下暂未收录岗位。')+'</p><button class="primary" data-view="'+(type==='公务员与选调'||type==='明确事业编'?'audit':'board')+'">'+(type==='公务员与选调'||type==='明确事业编'?'查看招考公告':'返回报名列表')+'</button></div>';
+ const query=$('search').value.trim(),others=query?data.audit.filter(r=>matchAd(r,query)).length:0;
+ $('also').hidden=!others;
+ $('also').innerHTML=others?'<button id="openMatches">另有 '+others+' 条招考公告，查看报名与变更记录 ↗</button>':'';
  $('export').disabled=!rows.length;
 }
 function drawInfo(){
- $('auditItems').innerHTML=data.audit.map(r=>'<article class="record"><span class="tag '+(r.status==='已截止'?'other':'review')+'">'+esc(r.status)+'</span><div><h3>'+esc(r.title)+'</h3><p>'+esc(r.reason)+'</p></div>'+link(r.source,'官方原文')+'</article>').join('');
+ drawAudit();
  $('sourceItems').innerHTML=[...new Set(data.sources.map(s=>s.region))].map(r=>'<section><h3>'+esc(r)+'</h3>'+data.sources.filter(s=>s.region===r).map(s=>link(s.url,s.name)).join('')+'</section>').join('');
 }
 function show(j){
@@ -137,10 +199,14 @@ function show(j){
  }
  if(!modal.open)modal.showModal();modal.scrollTop=0;
 }
-function reset(){area=type=picked='';$('field').value=$('search').value='';$('order').value='time'}
-function go(v,k='open'){if(!data)return;view=v;tab=k;offset=0;reset();render();window.scrollTo(0,0)}
+function reset(){scope='all';area=type=picked='';$('field').value=$('search').value='';$('order').value='time'}
+function go(v,k='open'){if(!data)return;view=v;if(v!=='audit')topic='all';tab=k;offset=0;reset();render();window.scrollTo(0,0)}
 document.addEventListener('click',e=>{
  const b=e.target.closest('button');if(!b)return;
+ if(b.dataset.topic){openAudit(b.dataset.topic);return}
+ if(b.id==='openMatches'){openAudit('all',$('search').value);return}
+ if(b.dataset.scope){scope=b.dataset.scope;type=area='';$('search').value=$('field').value='';render();return}
+ if(b.dataset.view==='audit'){openAudit('all');return}
  if(b.dataset.view){go(b.dataset.view);return}
  if(b.dataset.job){show(data.jobs.find(j=>j.id===b.dataset.job));return}
  if(b.id==='dismiss'){$('details').close();return}
@@ -194,7 +260,7 @@ function tick(){
  if(!data)return;
  const key=()=>date(clock)+String(clock-time(data.updated)>=DAY)+data.jobs.map(state).join();
  const old=key();clock=Date.now();
- if(old!==key()){picked='';render();if(dialogJob&&$('details').open)show(data.jobs.find(j=>j.id===dialogJob))}
+ if(old!==key()||view==='audit'&&$('auditItems').dataset.minute!==String(Math.floor(clock/60000))){picked='';render();if(dialogJob&&$('details').open)show(data.jobs.find(j=>j.id===dialogJob))}
 }
 load();setInterval(tick,30000);setInterval(()=>{if(!document.hidden)load()},600000);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden){tick();load()}});

@@ -8,19 +8,20 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; object-src 'none'; form-action 'none'">
 <title>招录日历｜公招与企业岗位</title>
 <link rel="icon" type="image/svg+xml" href="mark.svg">
-<link rel="stylesheet" href="style.css">
-<script defer src="app.js?v=2"></script>
+<link rel="stylesheet" href="style.css?v=3">
+<script defer src="app.js?v=3"></script>
 </head>
 <body>
 <header><div class="frame header">
 <div class="brand"><img src="mark.svg" width="34" height="34" alt="">招录日历</div>
-<nav aria-label="站内导航"><button data-view="board" aria-current="page">岗位目录</button><button data-view="audit">公招核验</button><button data-view="sources">官方入口</button></nav>
+<nav aria-label="站内导航"><button data-view="board" aria-current="page">岗位目录</button><button data-view="audit">招考公告</button><button data-view="sources">官方入口</button></nav>
 <button id="favorites"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4q0-1 1-1h12q1 0 1 1v17l-7-5-7 5z"/></svg>收藏 <span id="favCount">0</span></button>
 </div></header>
 <main class="frame"><div id="fatal" role="status">正在读取岗位目录…</div>
 <div id="app" hidden>
 <div class="intro"><div><div class="headingLine"><h1 id="heading">近期报名</h1><div id="range"><button id="prevDates" aria-label="前十天">‹</button><span id="dateRange"></span><button id="nextDates" aria-label="后十天">›</button></div></div><p id="summary"></p></div><span id="stamp"></span></div>
 <section id="board">
+<div class="quick" id="shortcuts"><strong>招考专题</strong><button data-topic="qingxuan">青选计划</button><button data-topic="zaozhuang">枣庄招考</button><button data-topic="shandong">山东公招</button><button data-view="audit" id="auditN"></button></div>
 <div id="calendar" aria-label="十天内的开报和截止日期"></div>
 <p id="warning" hidden></p>
 <div class="tabbar"><div id="tabs" aria-label="报名状态"></div><button id="export">导出结果 ↓</button></div>
@@ -31,16 +32,20 @@
 <section class="legend"><h2>如何判断编制</h2><p>只有公告或岗位表明确写明纳入事业编制，才标为“明确事业编”。单位名称、办公地点和签订聘用合同均不能单独作为依据。</p><button data-view="audit">查看公招核验记录 ↗</button></section>
 </aside>
 <div class="list">
+<div id="scope" class="quick" aria-label="岗位范围"></div>
 <div class="tools">
 <label id="searchbox"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></svg><input type="search" id="search" maxlength="100" aria-label="搜索岗位、单位、专业、城市" placeholder="搜索岗位、单位、专业、城市" autocomplete="off"></label>
 <select id="field" aria-label="岗位方向"></select>
 <select id="order" aria-label="排序"><option value="time">按报名时间</option><option value="capacity">按招聘人数</option><option value="nature">按招录性质</option></select>
 <button id="reset">重置</button></div>
-<div id="counts" aria-live="polite"></div><div id="results"></div>
+<div id="counts" aria-live="polite"></div><div id="also" hidden></div><div id="results"></div>
 </div></div>
 </section>
-<section id="audit" hidden><div id="auditItems"></div></section>
-<section id="sources" hidden><div id="sourceItems"></div></section>
+<section id="audit" hidden>
+<div class="audittools"><input id="aq" type="search" placeholder="搜地区、计划名称或招录单位" aria-label="搜索整批公告" autocomplete="off"><select id="astage" aria-label="公告状态"><option value="">全部阶段</option><option>报名中</option><option>即将报名</option><option>已截止</option><option>其他与待核</option></select><button id="clearAudit">重置</button></div>
+<div class="quick" id="topics"><button data-topic="all">全部公告</button><button data-topic="qingxuan">青选计划</button><button data-topic="zaozhuang">枣庄招考</button><button data-topic="shandong">山东公招</button><button data-topic="linyi">临沂三区</button><button data-topic="updated">计划变更</button></div>
+<div id="auditCount" aria-live="polite"></div><div id="auditItems"></div></section>
+<section id="sources" hidden><div class="channelNote"><strong>线索怎么核实</strong><p>从枣庄人社、青岛人社等公众号的公开文章，以及大众网、山东中公等媒体和招考栏目查找线索。回到主办单位的公告、岗位表和变更通知核实。公众号文章按可访问范围检索，无法保证全量收录。</p></div><div id="sourceItems"></div></section>
 </div>
 </main>
 <footer class="frame"><p>本站汇集公开招聘信息，与招聘单位无隶属关系。报名时间均为北京时间，请以最新官方公告为准。</p><p>搜索和筛选在浏览器中完成。收藏只保存在本机，可随时取消。<button id="privacy">使用说明</button></p></footer>
