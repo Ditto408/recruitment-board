@@ -65,7 +65,7 @@ function matches(j,skip=''){
  if(skip!=='area'&&area&&!j.regions.includes(area))return false;
  if(skip!=='type'&&type&&type!==j.nature)return false;
  if($('field').value&&$('field').value!==j.field)return false;
- const haystack=[j.title,j.org,j.city,j.extension?'中国广电山东网络有限公司 拓展 不限专业':'',j.regions.join(' '),j.nature,j.field,j.degree,j.major,j.rule,j.code,j.batch].join(' ').toLowerCase();
+ const haystack=[j.title,j.org,j.city,j.extension?'拓展 不限专业':'',j.regions.join(' '),j.nature,j.field,j.degree,j.major,j.rule,j.code,j.batch].join(' ').toLowerCase();
  return $('search').value.toLowerCase().trim().split(/\s+/).every(w=>haystack.includes(w));
 }
 function timing(j){
