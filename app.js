@@ -82,7 +82,7 @@ function article(j){
 }
 const topicKeys=['all','counties','public','talent','selection','delta','qingxuan','zaozhuang','shandong','linyi','updated'];
 let topic='all',scope='public';
-const isPublic=r=>!/(?:国企|企业招聘|就业见习|专家征集)/.test(r.kind||'')&&r.status!=='国企性质';
+const isPublic=r=>!/(?:国企|央企|企业招聘|民办学校|就业见习|专家征集)/.test(r.kind||'')&&r.status!=='国企性质';
 const focus=r=>isPublic(r)&&/山东|江苏|上海|浙江/.test(r.region||'');
 const talent=r=>focus(r)&&/选调生|选调$|选育计划|选聘|优选|泉优|菁英|优才|青选|人才引进|紧缺人才|储备人才|储备计划|引进.{0,12}(人才|毕业生)/.test(r.title+' '+r.kind);
 const publicJob=j=>types.indexOf(j.nature)>=0&&types.indexOf(j.nature)<4;
